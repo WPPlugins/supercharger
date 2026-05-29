@@ -1,0 +1,70 @@
+// GLOBAL VARIABLES FOR MINIMAL PRESET
+
+@use "../abstracts/dark-mode" as dark;
+
+.supercharger-module {
+  &[data-preset="minimal"] {
+    // Reset colors.
+    --supercharger-color-background: #fff;
+    --supercharger-color-layout: #f6f6f6;
+    --supercharger-color-primary: #000;
+
+    --supercharger-widget-bg: var(--supercharger-color-background);
+    --supercharger-layout-bg: var(--supercharger-color-layout);
+    --supercharger-heading-color: var(--supercharger-color-primary);
+    --supercharger-text-color: var(--supercharger-color-primary);
+
+    --supercharger-border-color: #d6d6d6;
+    --supercharger-card-border-color: transparent;
+    --supercharger-outline-color: #d6d6d6;
+    --supercharger-shadow-color: #12008212;
+    --supercharger-secondary-color: #6a6a6a;
+    --supercharger-accent-color: #555;
+    --supercharger-accent-contrast-color: #fff;
+    --supercharger-accent-color-light: #d6d6d6;
+    --supercharger-button-color: #000;
+    --supercharger-button-bg: #fff;
+    --supercharger-gradient-start-color: #000;
+    --supercharger-gradient-end-color: #000;
+    --supercharger-gradient-contrast: #fff;
+    --supercharger-gradient-secondary-contrast: rgba(255, 255, 255, 0.7);
+
+    --supercharger-post-meta-badge-color: #555;
+    --supercharger-post-meta-badge-bg: #eaeaea;
+
+    --supercharger-ai-badge-color: #555;
+    --supercharger-ai-badge-bg: #eaeaea;
+
+    @include dark.dark-mode($add-data-attr: true) {
+      --supercharger-color-background: var(--supercharger-color-background-dark, #222);
+      --supercharger-color-layout: var(--supercharger-color-layout-dark, #3f3f3f);
+      --supercharger-color-primary: var(--supercharger-color-primary-dark, #fff);
+
+      --supercharger-widget-bg: var(--supercharger-color-layout);
+      --supercharger-layout-bg: var(--supercharger-color-background);
+      --supercharger-heading-color: var(--supercharger-heading-color-dark, var(--supercharger-color-primary));
+      --supercharger-text-color: var(--supercharger-text-color-dark, var(--supercharger-color-primary));
+      --supercharger-border-color: var(--supercharger-border-color-dark, #3f3f3f);
+      --supercharger-shadow-color: var(--supercharger-shadow-color-dark, #00000024);
+      --supercharger-secondary-color: var(--supercharger-secondary-color-dark, #cbcbcb);
+      --supercharger-accent-color: var(--supercharger-accent-color-dark, #fff);
+      --supercharger-accent-contrast-color: var(--supercharger-accent-contrast-color-dark, #222);
+      --supercharger-accent-color-light: var(--supercharger-accent-color-light-dark, #cbcbcb);
+      --supercharger-button-color: var(--supercharger-button-color-dark, #fff);
+      --supercharger-button-bg: var(--supercharger-button-bg-dark, #222);
+      --supercharger-gradient-start-color: var(--supercharger-gradient-start-color-dark, #3f3f3f);
+      --supercharger-gradient-end-color: var(--supercharger-gradient-end-color-dark, #3f3f3f);
+      --supercharger-gradient-contrast: var(--supercharger-gradient-contrast-dark, #fff);
+      --supercharger-gradient-secondary-contrast: var(
+        --supercharger-gradient-secondary-contrast-dark,
+        rgba(255, 255, 255, 0.7)
+      );
+
+      --supercharger-post-meta-badge-color: var(--supercharger-post-meta-badge-color-dark, #cbcbcb);
+      --supercharger-post-meta-badge-bg: var(--supercharger-post-meta-badge-bg-dark, #3a3a3a);
+
+      --supercharger-ai-badge-color: var(--supercharger-ai-badge-color-dark, #cbcbcb);
+      --supercharger-ai-badge-bg: var(--supercharger-ai-badge-bg-dark, #292929);
+    }
+  }
+}

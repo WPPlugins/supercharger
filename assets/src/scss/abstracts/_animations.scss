@@ -1,0 +1,102 @@
+//
+// SCSS Animations (Keyframes)
+//
+// Global keyframe animations.
+// These are imported only in main.scss to avoid duplication in modules.
+//
+
+// =============================================================================
+// FADE ANIMATIONS
+// =============================================================================
+
+@keyframes supercharger-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes supercharger-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+// =============================================================================
+// SLIDE ANIMATIONS
+// =============================================================================
+
+@keyframes supercharger-slide-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes supercharger-slide-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes supercharger-slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes supercharger-slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// =============================================================================
+// BOUNCE & RIPPLE ANIMATIONS
+// =============================================================================
+
+@keyframes supercharger-bounce {
+  0%,
+  100%,
+  80% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(0.75);
+  }
+}
+
+@keyframes supercharger-ripple {
+  0% {
+    opacity: 0.5;
+    box-shadow: 0 0 0 0 var(--supercharger-button-bg);
+  }
+  100% {
+    opacity: 0;
+    box-shadow: 0 0 0 10px transparent;
+  }
+}

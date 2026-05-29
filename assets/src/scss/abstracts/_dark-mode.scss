@@ -1,0 +1,147 @@
+//
+// Dark Mode Utilities
+// Supports multiple detection methods with PHP configuration
+//
+// Supports theme patterns:
+// 1. html[data-scheme="dark|light|auto"] - attribute on html
+// 2. body[data-scheme="dark|light|auto"] - attribute on body (common in themes)
+// 3. html[data-theme="dark|light"] - alternative attribute
+// 4. .dark, .dark-mode, .is-dark-theme - class-based
+// 5. prefers-color-scheme media query - system preference
+//
+
+// =============================================================================
+// DARK MODE DETECTION METHODS
+// =============================================================================
+
+/// Apply dark mode styles based on detection method
+/// @param {String} $selector       - Optional selector to wrap (default: current selector)
+/// @param {String} $method         - Detection method ('all', 'attribute', 'media', 'class', 'system')
+/// @param {Boolean} $add-data-attr - Whether to add data-dark-mode attribute to selector
+///
+/// @output Dark mode wrapper selector
+@mixin dark-mode($selector: null, $method: "all", $add-data-attr: false) {
+  // Define final selectors
+  $auto-selector: if($selector, $selector, "&");
+  $system-selector: $auto-selector;
+
+  // Add data-dark-mode only if explicitly requested
+  @if $add-data-attr {
+    $auto-selector: '#{$auto-selector}[data-dark-mode="auto"]';
+    $system-selector: '#{$system-selector}[data-dark-mode="system"]';
+  }
+
+  // ==========================================================================
+  // EXPLICIT DARK MODE (highest priority)
+  // Triggered by data-scheme="dark" or data-theme="dark" on html OR body
+  // ==========================================================================
+  @if $method == "all" or $method == "attribute" {
+    // Attribute on html element
+    :where(html[data-scheme="dark"], html[data-theme="dark"]) #{$auto-selector} {
+      @content;
+    }
+    // Attribute on body element (theme pattern)
+    :where(body[data-scheme="dark"], body[data-theme="dark"]) #{$auto-selector} {
+      @content;
+    }
+  }
+
+  // ==========================================================================
+  // SYSTEM PREFERENCE + AUTO MODE
+  // Only applies when:
+  // - prefers-color-scheme: dark (system is in dark mode)
+  // - AND no explicit light override (data-scheme="light" on html or body)
+  // - AND either no scheme set OR scheme is "auto"
+  // ==========================================================================
+  @if $method == "all" or $method == "media" {
+    @media (prefers-color-scheme: dark) {
+      // Pattern 1: data-scheme="auto" on body (common theme pattern)
+      :where(body[data-scheme="auto"]) #{$auto-selector} {
+        @content;
+      }
+
+      // Pattern 2: data-scheme="auto" on html
+      :where(html[data-scheme="auto"], html[data-theme="auto"]) #{$auto-selector} {
+        @content;
+      }
+
+      // Pattern 3: No scheme attribute at all (follows system)
+      // But only if no explicit light override anywhere
+      :where(html:not([data-scheme]):not([data-theme]))
+        body:not([data-scheme="light"]):not([data-scheme="dark"]):not([data-scheme="default"])
+        #{$auto-selector} {
+        @content;
+      }
+    }
+  }
+
+  // ==========================================================================
+  // CLASS-BASED DARK MODE
+  // Only when no explicit light override
+  // ==========================================================================
+  @if $method == "all" or $method == "class" {
+    :where(
+        html.dark:not([data-scheme="light"]),
+        html.dark-mode:not([data-scheme="light"]),
+        html.is-dark-theme:not([data-scheme="light"])
+      )
+      body:not([data-scheme="light"])
+      #{$auto-selector} {
+      @content;
+    }
+
+    :where(body.dark:not([data-scheme="light"])) #{$auto-selector} {
+      @content;
+    }
+  }
+
+  // ==========================================================================
+  // SYSTEM MODE (for modules with dark_mode="system")
+  // Follows system preference, respects explicit overrides
+  // ==========================================================================
+  @if $method == "all" or $method == "system" {
+    @media (prefers-color-scheme: dark) {
+      // Follow system preference when no light override on html or body
+      // Using :not(:has()) to check body doesn't have light scheme
+      html:not([data-scheme="light"]):not([data-theme="light"]):not(:has(body[data-scheme="light"]))
+        #{$system-selector} {
+        @content;
+      }
+    }
+  }
+}
+
+// =============================================================================
+// ADAPTIVE COLOR HELPER
+// =============================================================================
+
+/// Color that automatically adapts to dark mode
+/// @param {String} $property - CSS property name
+/// @param {Color} $light - Light mode value
+/// @param {Color} $dark - Dark mode value
+/// @param {String} $method - Detection method
+@mixin adaptive-color($property, $light, $dark, $method: "auto") {
+  #{$property}: $light;
+
+  @include dark-mode($method) {
+    #{$property}: $dark;
+  }
+}
+
+// =============================================================================
+// CSS VARIABLE WITH DARK MODE FALLBACK
+// =============================================================================
+
+/// CSS variable with automatic dark mode fallback
+/// @param {String} $property - CSS property
+/// @param {String} $var-name - CSS variable name (without --)
+/// @param {Color} $light-fallback - Light mode fallback
+/// @param {Color} $dark-fallback - Dark mode fallback
+/// @param {String} $method - Detection method
+@mixin var-with-dark($property, $var-name, $light-fallback, $dark-fallback, $method: "auto") {
+  #{$property}: var(--#{$var-name}, #{$light-fallback});
+
+  @include dark-mode($method) {
+    #{$property}: var(--#{$var-name}-dark, #{$dark-fallback});
+  }
+}

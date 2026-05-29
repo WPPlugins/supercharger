@@ -1,0 +1,85 @@
+//
+// AI Badge Component
+// Universal AI-generated badge display styles
+//
+
+@use "../shared" as supercharger;
+
+.supercharger-ai-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--supercharger-spacing-xs);
+  color: var(--supercharger-ai-badge-color);
+  border-radius: var(--supercharger-ai-badge-corner);
+
+  span {
+    font-size: var(--supercharger-ai-badge-font-size, 0.6875em);
+    line-height: var(--supercharger-ai-badge-line-height, 1);
+    font-weight: var(--supercharger-ai-badge-font-weight, 400);
+    letter-spacing: var(--supercharger-ai-badge-letter-spacing, -0.04em);
+    white-space: nowrap;
+    cursor: default;
+  }
+
+  &-header {
+    padding: var(--supercharger-spacing-xs) var(--supercharger-spacing-sm);
+    background: var(--supercharger-ai-badge-bg);
+  }
+
+  &-inside {
+    position: absolute;
+    bottom: var(--supercharger-spacing-sm);
+    right: var(--supercharger-spacing-sm);
+    z-index: 2;
+    display: flex;
+    justify-self: flex-end;
+    padding: 0;
+    opacity: var(--supercharger-ai-badge-opacity);
+
+    [dir="rtl"] & {
+      left: var(--supercharger-spacing-sm);
+      right: unset;
+    }
+  }
+
+  &-outside {
+    position: absolute;
+    top: 50%;
+    left: 100%;
+    z-index: 1;
+    transform: translateY(-50%) translateX(var(--supercharger-ai-badge-offset));
+    flex-direction: column-reverse;
+    padding: calc(var(--supercharger-spacing-sm) * 0.5) calc(var(--supercharger-spacing-xs) * 0.5);
+    background: var(--supercharger-ai-badge-bg);
+    border-start-start-radius: 0;
+    border-end-start-radius: 0;
+
+    @include supercharger.container-query("larger") {
+      padding: var(--supercharger-spacing-sm) var(--supercharger-spacing-xs);
+    }
+
+    svg {
+      transform: rotate(-90deg);
+    }
+
+    span {
+      writing-mode: sideways-lr;
+    }
+
+    [dir="rtl"] & {
+      left: unset;
+      right: 100%;
+      transform: translateY(-50%) translateX(calc(var(--supercharger-ai-badge-offset) * -1));
+      flex-direction: column;
+
+      svg {
+        transform: rotate(90deg);
+      }
+
+      span {
+        writing-mode: sideways-rl;
+      }
+    }
+  }
+}

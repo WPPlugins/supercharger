@@ -1,0 +1,21 @@
+/**
+ * Container Layout
+ *
+ * Container context for modules using Container Queries
+ */
+
+@use "../abstracts/mixins" as *;
+
+.supercharger-container {
+  @include container-context;
+  width: 100%;
+}
+
+// Section spacing with fluid scaling
+.supercharger-section {
+  padding-block: clamp(var(--supercharger-spacing-lg), 5vw, var(--supercharger-spacing-2xl));
+
+  &--compact {
+    padding-block: var(--supercharger-spacing-md);
+  }
+}

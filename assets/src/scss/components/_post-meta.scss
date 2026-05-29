@@ -1,0 +1,199 @@
+//
+// Post Meta Component
+// Universal meta information display styles
+//
+
+@use "../abstracts/dark-mode" as dark;
+
+// Taxonomies container
+.supercharger-post-meta__taxonomies {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--supercharger-post-meta-gap, var(--supercharger-spacing-sm));
+  margin-top: var(--supercharger-post-meta-margin-top, 0);
+  color: var(--supercharger-post-meta-color, inherit);
+  font-size: var(--supercharger-post-meta-font-size, 0.75em);
+
+  &:empty {
+    display: none;
+  }
+
+  .supercharger-post-meta__item {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--supercharger-spacing-xs);
+  }
+}
+
+// Meta container
+.supercharger-post-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--supercharger-post-meta-gap, var(--supercharger-spacing-sm));
+  margin-top: var(--supercharger-post-meta-margin-top, 0);
+  color: var(--supercharger-post-meta-color, inherit);
+  font-size: var(--supercharger-post-meta-font-size, 0.875em);
+
+  &:first-child {
+    margin-top: 0;
+  }
+
+  // Dark mode
+  @include dark.dark-mode() {
+    color: var(--supercharger-post-meta-color-dark, var(--supercharger-post-meta-color, inherit));
+  }
+
+  .supercharger-post-meta__item {
+    &:not(:first-child) {
+      &::before {
+        content: "";
+        width: var(--supercharger-spacing-xs);
+        height: var(--supercharger-spacing-xs);
+        margin-inline-end: calc(
+          var(--supercharger-post-meta-gap, var(--supercharger-spacing-sm)) - var(
+              --supercharger-post-meta-icon-gap,
+              0.25em
+            )
+        );
+        border-radius: 50%;
+        background: var(--supercharger-post-meta-color, inherit);
+      }
+    }
+  }
+}
+
+// Meta item
+.supercharger-post-meta__item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--supercharger-post-meta-icon-gap, 0.25em);
+  color: inherit;
+  font-size: inherit;
+
+  object {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--supercharger-post-meta-icon-gap, 0.25em);
+  }
+}
+
+// Meta icon
+.supercharger-post-meta__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--supercharger-post-meta-icon-color, currentColor);
+  font-size: 1rem;
+
+  svg {
+    display: block;
+    width: 1em;
+    height: 1em;
+  }
+}
+
+// Meta value
+.supercharger-post-meta__value {
+  color: var(--supercharger-post-meta-value-color, inherit);
+}
+
+// Meta link
+.supercharger-post-meta__link {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover,
+  &:focus {
+    color: var(--supercharger-post-meta-link-hover-color, var(--supercharger-accent-color));
+  }
+}
+
+// Similarity badge
+.supercharger-post-meta__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--supercharger-post-meta-badge-padding, 0.125em 0.5em);
+  background-color: var(--supercharger-post-meta-badge-bg, #f3f2ff);
+  color: var(--supercharger-post-meta-badge-color, #5338ff);
+  border-radius: var(--supercharger-post-meta-badge-radius, var(--supercharger-border-radius-sm, 4px));
+
+  // Badge style variations
+  &--default {
+    background-color: var(--supercharger-post-meta-badge-bg, #f3f2ff);
+    color: var(--supercharger-post-meta-badge-color, #5338ff);
+  }
+
+  &--success {
+    background-color: var(--supercharger-post-meta-badge-success-bg, #dcfce7);
+    color: var(--supercharger-post-meta-badge-success-color, #22c55e);
+  }
+
+  &--warning {
+    background-color: var(--supercharger-post-meta-badge-warning-bg, #fef9c3);
+    color: var(--supercharger-post-meta-badge-warning-color, #eab308);
+  }
+
+  // Dark mode
+  @include dark.dark-mode() {
+    background-color: var(--supercharger-post-meta-badge-bg-dark, var(--supercharger-post-meta-badge-bg, #3a3a3a));
+    color: var(--supercharger-post-meta-badge-color-dark, var(--supercharger-post-meta-badge-color, #cbcbcb));
+
+    &--default {
+      background-color: var(--supercharger-post-meta-badge-bg-dark, #3a3a3a);
+      color: var(--supercharger-post-meta-badge-color-dark, #cbcbcb);
+    }
+
+    &--success {
+      background-color: var(
+        --supercharger-post-meta-badge-success-bg-dark,
+        var(--supercharger-post-meta-badge-success-bg, #166534)
+      );
+      color: var(
+        --supercharger-post-meta-badge-success-color-dark,
+        var(--supercharger-post-meta-badge-success-color, #86efac)
+      );
+    }
+
+    &--warning {
+      background-color: var(
+        --supercharger-post-meta-badge-warning-bg-dark,
+        var(--supercharger-post-meta-badge-warning-bg, #713f12)
+      );
+      color: var(
+        --supercharger-post-meta-badge-warning-color-dark,
+        var(--supercharger-post-meta-badge-warning-color, #fde047)
+      );
+    }
+  }
+}
+
+// Categories & Tags
+.supercharger-post-meta__item--categories,
+.supercharger-post-meta__item--tags {
+  .supercharger-post-meta__link {
+    text-decoration: none;
+  }
+}
+
+// Author & Comments
+.supercharger-post-meta__item--author,
+.supercharger-post-meta__item--comments {
+  .supercharger-post-meta__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--supercharger-spacing-xs);
+    text-decoration: none;
+  }
+}
+
+.supercharger-post-meta__item--reading-time {
+  object {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--supercharger-spacing-xs);
+  }
+}

@@ -1,0 +1,1825 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"X-Generator: babel-plugin-makepot\n"
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:117
+msgid "Updating..."
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:129
+msgid "Cache"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:131
+#. %s: formatted number of cache entries
+msgid "%s entries"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:141
+msgid "Select scope"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:144
+msgid "All Plugin"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:191
+#: src/components/navigation.tsx:32
+#: src/components/pages/dashboard/WelcomeHeader.tsx:50
+#: src/components/pages/statistics.tsx:189
+msgid "Statistics"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:227
+#: src/components/pages/logs/Header.tsx:33
+msgid "Logs"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:229
+#. %s: formatted number of log records
+msgid "%s records"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:235
+#. %s: formatted date of the oldest log record
+msgid "Since %s"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:250
+msgid "Clearing..."
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:250
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:234
+#: src/components/pages/tools/ContentGenerationSection.tsx:718
+msgid "Clear"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:260
+msgid "Next scheduled cleanup:"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:265
+#. %s: formatted date and time of the next daily cleanup
+msgid "Cache & Logs: %s (daily)"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:269
+#. %s: formatted date and time of the next weekly cleanup
+msgid "Statistics: %s (weekly)"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:33
+msgid "N/A"
+msgstr ""
+
+#: src/components/form/cleanup-stats-field-renderer.tsx:39
+msgid "Not scheduled"
+msgstr ""
+
+#: src/components/form/custom-field-renderer.tsx:102
+msgid "Loading custom field..."
+msgstr ""
+
+#: src/components/form/custom-field-renderer.tsx:112
+msgid "Error rendering custom field:"
+msgstr ""
+
+#: src/components/form/custom-field-renderer.tsx:22
+msgid "No callback specified for custom field"
+msgstr ""
+
+#: src/components/form/dimension.tsx:129
+msgid ""
+"Enter one or more CSS dimension values separated by spaces (e.g., 1rem "
+"2rem, 10px 20px 10px 20px)"
+msgstr ""
+
+#: src/components/form/dimension.tsx:130
+msgid "Enter a CSS dimension value (e.g., 16px, 2rem, 1.5em, 100%)"
+msgstr ""
+
+#: src/components/form/dimension.tsx:23
+#: src/components/form/field-renderer.tsx:456
+msgid "Use global styles"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:125
+msgid "Changing this setting will trigger content regeneration"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:144
+msgid "PRO feature — upgrade to unlock"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:150
+#: src/components/pages/modules/ModuleCard.tsx:128
+#: src/components/pages/statistics.tsx:575
+#: src/components/preview/design-preview.tsx:268
+msgid "PRO feature — click to upgrade"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:162
+msgid "Hide password"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:162
+msgid "Show password"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:340
+msgid "Select an option"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:407
+msgid "Select multiple options (hold Ctrl/Cmd to select multiple):"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:579
+msgid "Switch to dark mode color"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:579
+msgid "Switch to light mode color"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:585
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:160
+msgid "PRO feature"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:585
+msgid "Set dark mode color"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:585
+msgid "Set light mode color"
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:591
+msgid "Editing dark mode color. Click the moon icon to return to light mode."
+msgstr ""
+
+#: src/components/form/field-renderer.tsx:663
+msgid "Unsupported field type:"
+msgstr ""
+
+#: src/components/form/markdown-field-renderer.tsx:24
+msgid "No markdown file specified"
+msgstr ""
+
+#: src/components/form/markdown-field-renderer.tsx:56
+#: src/components/interface-modal.tsx:355
+#. %1$s: tab/settings label name, %2$s: error message
+msgid "Unknown error occurred"
+msgstr ""
+
+#: src/components/form/markdown-field-renderer.tsx:70
+msgid "Loading documentation..."
+msgstr ""
+
+#: src/components/form/markdown-field-renderer.tsx:80
+msgid "Error loading documentation:"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:108
+msgid "Engagement Statistics"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:13
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:21
+#: src/components/pages/statistics.tsx:53
+msgid "Today"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:132
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:198
+#: src/components/pages/statistics.tsx:610
+msgid "CTR"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:137
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:209
+#: src/components/pages/statistics.tsx:619
+msgid "Avg. Time"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:142
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:217
+#: src/components/pages/statistics.tsx:625
+msgid "Time"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:16
+msgid "All"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:206
+#: src/components/pages/statistics.tsx:440
+msgid "Impressions"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:206
+#: src/components/pages/statistics.tsx:440
+msgid "views"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:214
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:102
+#: src/components/pages/statistics.tsx:449
+msgid "Read Time"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:214
+#: src/components/pages/statistics.tsx:449
+msgid "sec"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:217
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:190
+#: src/components/pages/statistics.tsx:604
+msgid "Clicks"
+msgstr ""
+
+#: src/components/form/module-stats-field-renderer.tsx:227
+#: src/components/pages/statistics.tsx:500
+msgid "No data"
+msgstr ""
+
+#: src/components/form/typography.tsx:116
+msgid "Select font"
+msgstr ""
+
+#: src/components/form/typography.tsx:133
+msgid "Use global typography"
+msgstr ""
+
+#: src/components/form/typography.tsx:414
+msgid "Search fonts..."
+msgstr ""
+
+#: src/components/form/typography.tsx:446
+msgid "System & Web-Safe Fonts"
+msgstr ""
+
+#: src/components/form/typography.tsx:473
+#. %d: number of font search results
+msgid "Google Fonts (%d results)"
+msgstr ""
+
+#: src/components/form/typography.tsx:474
+msgid "Google Fonts"
+msgstr ""
+
+#: src/components/form/typography.tsx:477
+msgid "Loading fonts..."
+msgstr ""
+
+#: src/components/form/typography.tsx:479
+msgid "No fonts found"
+msgstr ""
+
+#: src/components/form/typography.tsx:507
+#. %1$d: number of fonts currently displayed, %2$d: total number of matching fonts
+msgid "Showing %1$d of %2$d - scroll for more"
+msgstr ""
+
+#: src/components/form/typography.tsx:521
+msgid "Variant"
+msgstr ""
+
+#: src/components/form/typography.tsx:528
+msgid "Select variant"
+msgstr ""
+
+#: src/components/form/typography.tsx:542
+msgid "Font weight"
+msgstr ""
+
+#: src/components/form/typography.tsx:551
+msgid "Font style"
+msgstr ""
+
+#: src/components/form/typography.tsx:560
+msgid "Normal"
+msgstr ""
+
+#: src/components/form/typography.tsx:561
+msgid "Italic"
+msgstr ""
+
+#: src/components/form/typography.tsx:562
+msgid "Oblique"
+msgstr ""
+
+#: src/components/form/typography.tsx:570
+msgid "Font size"
+msgstr ""
+
+#: src/components/form/typography.tsx:579
+msgid "Line height"
+msgstr ""
+
+#: src/components/form/typography.tsx:591
+msgid "Letter spacing"
+msgstr ""
+
+#: src/components/form/typography.tsx:600
+msgid "Text transform"
+msgstr ""
+
+#: src/components/form/typography.tsx:611
+msgid "Default"
+msgstr ""
+
+#: src/components/form/typography.tsx:625
+msgid "Preview"
+msgstr ""
+
+#: src/components/form/typography.tsx:627
+msgid "The quick brown fox jumps over the lazy dog"
+msgstr ""
+
+#: src/components/form/typography.tsx:635
+msgid "Close"
+msgstr ""
+
+#: src/components/form/typography.tsx:639
+msgid "Apply"
+msgstr ""
+
+#: src/components/form/typography.tsx:651
+msgid "Clear typography"
+msgstr ""
+
+#: src/components/form/typography.tsx:93
+msgid "Regular 400"
+msgstr ""
+
+#: src/components/form/typography.tsx:96
+msgid "Regular 400 Italic"
+msgstr ""
+
+#: src/components/form/utilities-field-renderer.tsx:17
+msgid "No utilities configured."
+msgstr ""
+
+#: src/components/interface-modal.tsx:207
+#. %1$s: settings type name (e.g. module name), %2$s: error message
+msgid "Failed to load %1$s settings: %2$s"
+msgstr ""
+
+#: src/components/interface-modal.tsx:275
+msgid "Please fix the highlighted fields before saving."
+msgstr ""
+
+#: src/components/interface-modal.tsx:333
+#: src/components/pages/logs.tsx:68
+msgid "Success"
+msgstr ""
+
+#: src/components/interface-modal.tsx:335
+#. %s: tab/settings label name
+msgid "%s settings saved successfully"
+msgstr ""
+
+#: src/components/interface-modal.tsx:342
+msgid "Validation errors found"
+msgstr ""
+
+#: src/components/interface-modal.tsx:343
+msgid "Please fix the highlighted fields."
+msgstr ""
+
+#: src/components/interface-modal.tsx:353
+#: src/components/pages/dashboard/StatCards.tsx:21
+#: src/components/pages/logs.tsx:76
+#: src/components/pages/tools/ContentGenerationSection.tsx:294
+#: src/components/pages/tools/IndexingSection.tsx:284
+#: src/components/pages/tools/RecentActivity.tsx:98
+msgid "Error"
+msgstr ""
+
+#: src/components/interface-modal.tsx:355
+#. %1$s: tab/settings label name, %2$s: error message
+msgid "Failed to save %1$s settings: %2$s"
+msgstr ""
+
+#: src/components/interface-modal.tsx:355
+#. %1$s: tab/settings label name, %2$s: error message
+msgid "tab"
+msgstr ""
+
+#: src/components/interface-modal.tsx:372
+msgid "You have unsaved changes. Are you sure you want to close?"
+msgstr ""
+
+#: src/components/interface-modal.tsx:406
+msgid "Loading settings..."
+msgstr ""
+
+#: src/components/interface-modal.tsx:414
+msgid "No settings data available"
+msgstr ""
+
+#: src/components/interface-modal.tsx:467
+#. %d: number of unsaved changes in tab
+msgid "%d change"
+msgid_plural "%d changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/interface-modal.tsx:558
+msgid "No visible fields in this tab"
+msgstr ""
+
+#: src/components/interface-modal.tsx:605
+#: src/components/pages/settings.tsx:291
+msgid "Saving..."
+msgstr ""
+
+#: src/components/interface-modal.tsx:610
+#: src/components/pages/settings.tsx:291
+msgid "Save Changes"
+msgstr ""
+
+#: src/components/interface-modal.tsx:652
+#: src/components/navigation-blocker.tsx:87
+msgid "Process in Progress"
+msgstr ""
+
+#: src/components/interface-modal.tsx:654
+msgid ""
+"Indexing or content generation is currently running. If you close this "
+"modal, the process will be stopped. Are you sure you want to continue?"
+msgstr ""
+
+#: src/components/interface-modal.tsx:658
+msgid "Stay in Modal"
+msgstr ""
+
+#: src/components/interface-modal.tsx:660
+msgid "Stop and Close"
+msgstr ""
+
+#: src/components/navigation-blocker.tsx:57
+msgid "Process is in progress. Are you sure you want to leave?"
+msgstr ""
+
+#: src/components/navigation-blocker.tsx:89
+msgid ""
+"Indexing or content generation is currently running. If you leave this "
+"page, the process will be stopped. Are you sure you want to continue?"
+msgstr ""
+
+#: src/components/navigation-blocker.tsx:96
+msgid "Stay on Page"
+msgstr ""
+
+#: src/components/navigation-blocker.tsx:98
+msgid "Leave Page"
+msgstr ""
+
+#: src/components/navigation.tsx:170
+msgid "Need Help?"
+msgstr ""
+
+#: src/components/navigation.tsx:186
+msgid "View Logs"
+msgstr ""
+
+#: src/components/navigation.tsx:203
+msgid "Documentation"
+msgstr ""
+
+#: src/components/navigation.tsx:220
+msgid "Contact Support"
+msgstr ""
+
+#: src/components/navigation.tsx:27
+msgid "Dashboard"
+msgstr ""
+
+#: src/components/navigation.tsx:31
+#: src/components/pages/dashboard/WelcomeHeader.tsx:46
+#: src/components/pages/modules.tsx:162
+msgid "Modules"
+msgstr ""
+
+#: src/components/navigation.tsx:35
+#: src/components/pages/dashboard/WelcomeHeader.tsx:54
+#: src/components/pages/modules/ModuleCard.tsx:137
+#: src/components/pages/settings.tsx:260
+msgid "Settings"
+msgstr ""
+
+#: src/components/navigation.tsx:41
+#: src/components/pages/tools.tsx:41
+msgid "Tools"
+msgstr ""
+
+#: src/components/navigation.tsx:57
+msgid "Toggle menu"
+msgstr ""
+
+#: src/components/pages/dashboard.tsx:58
+msgid "Failed to load configuration data."
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:102
+#. %d: number of chat requests
+msgid "%d chat"
+msgid_plural "%d chats"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:113
+msgid "AI Usage & Costs"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:118
+msgid "Dry Run"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:133
+msgid "Today's Cost"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:134
+msgid "simulated"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:146
+#. %s: usage percentage value (e.g. 42.5)
+msgid "%s%% of daily limit used"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:165
+msgid "Tokens processed today"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:183
+msgid "OpenAI API not configured"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:56
+msgid "Failed to load AI statistics"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:79
+msgid "Critical"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:81
+msgid "Warning"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:83
+msgid "Moderate"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:85
+msgid "Healthy"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:91
+msgid "No API requests today"
+msgstr ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:95
+#. %d: number of API requests
+msgid "%d API request"
+msgid_plural "%d API requests"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/dashboard/AIStatsCard.tsx:98
+#. %d: number of embedding requests
+msgid "%d embedding"
+msgid_plural "%d embeddings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/dashboard/ActiveModulesCard.tsx:44
+msgid "Active Modules"
+msgstr ""
+
+#: src/components/pages/dashboard/ContentGenerationCard.tsx:52
+#: src/components/pages/tools/ContentGenerationSection.tsx:463
+msgid "Content Generation"
+msgstr ""
+
+#: src/components/pages/dashboard/ContentGenerationCard.tsx:53
+msgid "Generated content records vs Total generation tasks"
+msgstr ""
+
+#: src/components/pages/dashboard/ContentIndexingCard.tsx:42
+#: src/components/pages/tools/IndexingSection.tsx:295
+msgid "Content Indexing"
+msgstr ""
+
+#: src/components/pages/dashboard/ContentIndexingCard.tsx:43
+msgid "Indexed posts vs Total posts"
+msgstr ""
+
+#: src/components/pages/dashboard/CronStatusCards.tsx:71
+msgid "Active"
+msgstr ""
+
+#: src/components/pages/dashboard/CronStatusCards.tsx:71
+msgid "Inactive"
+msgstr ""
+
+#: src/components/pages/dashboard/CronStatusCards.tsx:75
+msgid "Next Run:"
+msgstr ""
+
+#: src/components/pages/dashboard/CronStatusCards.tsx:89
+msgid "Indexing Cron"
+msgstr ""
+
+#: src/components/pages/dashboard/CronStatusCards.tsx:90
+msgid "Generation Cron"
+msgstr ""
+
+#: src/components/pages/dashboard/InsightsBanner.tsx:53
+msgid "Today's Summary"
+msgstr ""
+
+#: src/components/pages/dashboard/InsightsBanner.tsx:55
+msgid "Weekly Summary"
+msgstr ""
+
+#: src/components/pages/dashboard/InsightsBanner.tsx:57
+msgid "Monthly Summary"
+msgstr ""
+
+#: src/components/pages/dashboard/InsightsBanner.tsx:59
+msgid "All-Time Summary"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:122
+msgid "No module data available yet."
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:123
+msgid "Stats will appear once modules receive traffic."
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:173
+msgid "Disabled"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:180
+#: src/components/pages/statistics.tsx:596
+msgid "Views"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:22
+#: src/components/pages/statistics.tsx:54
+msgid "7 Days"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:23
+#: src/components/pages/statistics.tsx:55
+msgid "30 Days"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:24
+#: src/components/pages/statistics.tsx:56
+msgid "All Time"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:41
+msgid "Failed to load performance metrics."
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:49
+msgid "Module Performance"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:78
+#: src/components/pages/statistics.tsx:255
+msgid "Total Impressions"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:86
+#: src/components/pages/statistics.tsx:263
+msgid "Unique Visitors"
+msgstr ""
+
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:94
+#: src/components/pages/statistics.tsx:279
+msgid "Total Clicks"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:21
+msgid "12 Powerful AI Modules"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:22
+msgid "Advanced Analytics & Stats"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:23
+msgid "Real-Time Interactive Preview"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:24
+msgid "Elegant Dark Mode"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:25
+msgid "24/7 Priority Support"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:42
+msgid "Unlimited PRO"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:42
+msgid "Upgrade to PRO"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:49
+msgid "Thank you for being with us! Enjoy all the benefits of PRO version."
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:50
+msgid "Unlock the full power of Supercharger"
+msgstr ""
+
+#: src/components/pages/dashboard/ProSidebarCard.tsx:71
+msgid "Get PRO Access"
+msgstr ""
+
+#: src/components/pages/dashboard/Sidebar.tsx:26
+msgid "What's New"
+msgstr ""
+
+#: src/components/pages/dashboard/Sidebar.tsx:33
+msgid "Plugin launch - April 15, 2026"
+msgstr ""
+
+#: src/components/pages/dashboard/StatCards.tsx:14
+msgid "Connected"
+msgstr ""
+
+#: src/components/pages/dashboard/StatCards.tsx:16
+msgid "Not Configured"
+msgstr ""
+
+#: src/components/pages/dashboard/StatCards.tsx:34
+msgid "OpenAI Status"
+msgstr ""
+
+#: src/components/pages/dashboard/StatusNotice.tsx:17
+msgid "OpenAI API Key Required"
+msgstr ""
+
+#: src/components/pages/dashboard/StatusNotice.tsx:19
+msgid "Please configure your OpenAI API key in Settings to enable AI features."
+msgstr ""
+
+#: src/components/pages/dashboard/StatusNotice.tsx:27
+msgid "Go to Settings"
+msgstr ""
+
+#: src/components/pages/dashboard/WelcomeHeader.tsx:19
+msgid "Good morning"
+msgstr ""
+
+#: src/components/pages/dashboard/WelcomeHeader.tsx:21
+msgid "Good afternoon"
+msgstr ""
+
+#: src/components/pages/dashboard/WelcomeHeader.tsx:23
+msgid "Good evening"
+msgstr ""
+
+#: src/components/pages/dashboard/WelcomeHeader.tsx:32
+msgid "How can I help you today?"
+msgstr ""
+
+#: src/components/pages/dashboard/WelcomeHeader.tsx:42
+msgid "AI Generate"
+msgstr ""
+
+#: src/components/pages/logs.tsx:32
+msgid "All logs have been cleared successfully"
+msgstr ""
+
+#: src/components/pages/logs.tsx:40
+msgid "Failed to clear logs"
+msgstr ""
+
+#: src/components/pages/logs.tsx:70
+#. %s: export file format (e.g. CSV, JSON)
+msgid "Logs exported successfully as %s"
+msgstr ""
+
+#: src/components/pages/logs.tsx:77
+msgid "Failed to export logs"
+msgstr ""
+
+#: src/components/pages/logs/Entry.tsx:46
+msgid "Context"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:107
+msgid "Search"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:111
+msgid "Search messages..."
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:122
+#. %d: total number of log entries
+msgid "%d total log entries"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:125
+msgid "Clear Filters"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:33
+msgid "Filters"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:39
+msgid "Levels"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:44
+msgid "All levels"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:45
+#. %d: number of selected log levels
+msgid "%d selected"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:73
+msgid "Component"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:79
+msgid "All components"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:90
+msgid "Module"
+msgstr ""
+
+#: src/components/pages/logs/Filters.tsx:96
+msgid "All modules"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:37
+msgid "Refresh"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:44
+msgid "Export"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:50
+msgid "Export as CSV"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:53
+msgid "Export as JSON"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:66
+#: src/components/pages/statistics.tsx:240
+#: src/components/pages/tools/ContentGenerationSection.tsx:610
+msgid "Clear All"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:71
+msgid "Clear all logs?"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:73
+msgid "This action will permanently delete all log entries. This cannot be undone."
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:77
+#: src/components/pages/settings.tsx:308
+#: src/components/pages/statistics.tsx:238
+#: src/components/pages/tools/ContentGenerationSection.tsx:729
+#: src/components/pages/tools/IndexingSection.tsx:411
+#: src/components/pages/tools/RecentActivity.tsx:128
+msgid "Cancel"
+msgstr ""
+
+#: src/components/pages/logs/Header.tsx:78
+msgid "Clear All Logs"
+msgstr ""
+
+#: src/components/pages/logs/List.tsx:31
+msgid "Failed to load logs. Please try again."
+msgstr ""
+
+#: src/components/pages/logs/List.tsx:42
+msgid "No logs found"
+msgstr ""
+
+#: src/components/pages/logs/Pagination.tsx:22
+msgid "Previous"
+msgstr ""
+
+#: src/components/pages/logs/Pagination.tsx:25
+#. %1$d: current page number, %2$d: total number of pages
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: src/components/pages/logs/Pagination.tsx:33
+msgid "Next"
+msgstr ""
+
+#: src/components/pages/modules.tsx:119
+#. %s: module title
+msgid "Failed to enable %s"
+msgstr ""
+
+#: src/components/pages/modules.tsx:125
+#. %d: number of modules enabled
+msgid "Enabled %d module"
+msgid_plural "Enabled %d modules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/modules.tsx:146
+#. %s: module title
+msgid "Failed to disable %s"
+msgstr ""
+
+#: src/components/pages/modules.tsx:152
+#. %d: number of modules disabled
+msgid "Disabled %d module"
+msgid_plural "Disabled %d modules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/modules.tsx:163
+msgid "Manage your AI-powered website features"
+msgstr ""
+
+#: src/components/pages/modules.tsx:166
+msgid "Failed to load modules."
+msgstr ""
+
+#: src/components/pages/modules.tsx:59
+#. %d: number of disabled modules
+msgid "Enable %d disabled module"
+msgid_plural "Enable %d disabled modules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/modules.tsx:62
+msgid "All available modules are already enabled"
+msgstr ""
+
+#: src/components/pages/modules.tsx:66
+#. %d: number of enabled modules
+msgid "Disable %d enabled module"
+msgid_plural "Disable %d enabled modules"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/modules.tsx:68
+msgid "No modules available in this category"
+msgstr ""
+
+#: src/components/pages/modules.tsx:69
+msgid "All available modules are already disabled"
+msgstr ""
+
+#: src/components/pages/modules.tsx:83
+#. %s: module title
+msgid "%s disabled"
+msgstr ""
+
+#: src/components/pages/modules.tsx:83
+#. %s: module title
+msgid "Module has been disabled."
+msgstr ""
+
+#: src/components/pages/modules.tsx:87
+#. %s: module title
+msgid "%s enabled"
+msgstr ""
+
+#: src/components/pages/modules.tsx:87
+#. %s: module title
+msgid "Module has been enabled."
+msgstr ""
+
+#: src/components/pages/modules/FiltersBar.tsx:31
+msgid "Enable all modules"
+msgstr ""
+
+#: src/components/pages/modules/FiltersBar.tsx:32
+msgid "Disable all modules"
+msgstr ""
+
+#: src/components/pages/modules/FiltersBar.tsx:60
+msgid "Enable All"
+msgstr ""
+
+#: src/components/pages/modules/FiltersBar.tsx:78
+msgid "Disable All"
+msgstr ""
+
+#: src/components/pages/modules/ModulesGrid.tsx:15
+msgid "No modules found in this category."
+msgstr ""
+
+#: src/components/pages/settings.tsx:123
+msgid "Settings saved with warnings"
+msgstr ""
+
+#: src/components/pages/settings.tsx:125
+#. %d: number of fields with validation issues
+msgid "%d field(s) have validation issues. Please check highlighted fields."
+msgstr ""
+
+#: src/components/pages/settings.tsx:131
+msgid "Settings saved successfully"
+msgstr ""
+
+#: src/components/pages/settings.tsx:132
+msgid "Your configuration has been updated."
+msgstr ""
+
+#: src/components/pages/settings.tsx:145
+msgid "Failed to save settings"
+msgstr ""
+
+#: src/components/pages/settings.tsx:146
+msgid "Please try again or check your configuration."
+msgstr ""
+
+#: src/components/pages/settings.tsx:175
+msgid "Changes reset"
+msgstr ""
+
+#: src/components/pages/settings.tsx:176
+msgid "All unsaved changes have been discarded."
+msgstr ""
+
+#: src/components/pages/settings.tsx:198
+msgid "Tab configuration not found."
+msgstr ""
+
+#: src/components/pages/settings.tsx:261
+msgid "Configure your Supercharger plugin"
+msgstr ""
+
+#: src/components/pages/settings.tsx:275
+#: src/components/pages/settings/SidebarTabs.tsx:18
+msgid "Privacy"
+msgstr ""
+
+#: src/components/pages/settings.tsx:276
+#: src/components/pages/settings/SidebarTabs.tsx:19
+msgid "Import/Export"
+msgstr ""
+
+#: src/components/pages/settings.tsx:302
+msgid "Reset all changes?"
+msgstr ""
+
+#: src/components/pages/settings.tsx:304
+msgid ""
+"This action will discard all unsaved changes and restore the original "
+"settings. This cannot be undone."
+msgstr ""
+
+#: src/components/pages/settings.tsx:309
+msgid "Reset Changes"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:106
+msgid "Invalid file type"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:107
+msgid "Please select a JSON file."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:131
+msgid "Import/Export Settings"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:132
+msgid "Backup and restore your Supercharger configuration."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:142
+msgid ""
+"Export your current settings configuration as JSON. This includes plugin "
+"settings and all module configurations."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:147
+msgid "Export Settings"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:147
+msgid "Exporting..."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:155
+msgid "Exporting settings..."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:164
+msgid "Settings exported successfully"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:169
+msgid "Download JSON"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:172
+msgid "Copy to Clipboard"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:180
+msgid "Exported settings will appear here..."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:193
+msgid ""
+"Import settings from a JSON configuration. This will merge with your "
+"current settings."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:212
+msgid "Choose JSON File"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:222
+msgid "Paste your settings JSON here or use the file chooser above..."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:231
+msgid "Import Settings"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:231
+msgid "Importing..."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:243
+msgid "Important Notes"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:246
+msgid "Always backup your current settings before importing"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:247
+msgid "Export includes both plugin settings and all module configurations"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:248
+msgid "Import will merge settings, not completely replace them"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:31
+msgid ""
+"Your settings have been exported. You can now copy the JSON or download the "
+"file."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:37
+msgid "Export failed"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:38
+msgid "Failed to export settings. Please try again."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:72
+msgid "Settings imported successfully"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:74
+#. %d: number of settings successfully imported
+msgid "Successfully imported %d settings."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:79
+msgid "Settings partially imported"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:81
+#. %1$d: number of settings imported, %2$d: number of import failures
+msgid "Imported %1$d settings with %2$d failures. Check console for details."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:90
+msgid "Import failed"
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:93
+msgid "Invalid JSON format. Please check your data."
+msgstr ""
+
+#: src/components/pages/settings/tabs/ImportExportTab.tsx:94
+msgid "Failed to import settings. Please try again."
+msgstr ""
+
+#: src/components/pages/settings/tabs/PrivacyTab.tsx:14
+msgid "Data Processing"
+msgstr ""
+
+#: src/components/pages/settings/tabs/PrivacyTab.tsx:16
+msgid ""
+"All AI processing is done using your own OpenAI API key. No data is sent to "
+"third-party services beyond OpenAI's infrastructure. Content embeddings are "
+"stored locally in your WordPress database."
+msgstr ""
+
+#: src/components/pages/settings/tabs/PrivacyTab.tsx:21
+msgid "Data Retention"
+msgstr ""
+
+#: src/components/pages/settings/tabs/PrivacyTab.tsx:23
+msgid ""
+"AI-generated recommendations and search results may be cached to improve "
+"performance. Cache expiration can be configured in Settings."
+msgstr ""
+
+#: src/components/pages/statistics.tsx:172
+msgid "Statistics cleared"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:173
+msgid "All statistics data has been removed."
+msgstr ""
+
+#: src/components/pages/statistics.tsx:181
+msgid "Failed to clear statistics"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:190
+msgid "Detailed engagement analytics for your AI modules"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:211
+msgid "Refresh statistics"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:228
+msgid "Clear all statistics"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:232
+msgid "Clear all statistics?"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:234
+msgid ""
+"This action will permanently delete all engagement statistics for all "
+"modules. This cannot be undone."
+msgstr ""
+
+#: src/components/pages/statistics.tsx:287
+msgid "Overall CTR"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:300
+msgid "Module Breakdown"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:337
+#. %s: module title/name
+msgid "%s Engagement"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:338
+msgid "Overall Engagement"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:354
+msgid "Detailed analytics is a PRO feature — upgrade to unlock"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:359
+msgid "Detailed per-module analytics available in PRO — click to upgrade"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:365
+msgid "Show All Modules"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:431
+msgid "No data available for this period"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:584
+msgid "Remove from dashboard"
+msgstr ""
+
+#: src/components/pages/statistics.tsx:584
+msgid "Add to dashboard"
+msgstr ""
+
+#: src/components/pages/tools.tsx:42
+msgid "Utilities and maintenance tools for your AI features"
+msgstr ""
+
+#: src/components/pages/tools.tsx:52
+msgid "Content & Indexing"
+msgstr ""
+
+#: src/components/pages/tools.tsx:60
+#: src/components/pages/tools/RecentActivity.tsx:108
+msgid "Recent Activity"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:134
+msgid "Failed to generate content"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:146
+#: src/components/pages/tools/IndexingSection.tsx:140
+msgid "Already Running"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:147
+msgid "Generation is already in progress."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:171
+msgid "All content is already up to date."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:177
+msgid "Generation Started"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:178
+msgid "Starting full content generation..."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:178
+msgid "Starting incremental content generation..."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:221
+msgid "Generation Stopped"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:223
+#: src/components/pages/tools/IndexingSection.tsx:218
+#. %d: number of posts processed before stopping
+msgid "Processed %d post before stopping."
+msgid_plural "Processed %d posts before stopping."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:229
+msgid "Nothing to Generate"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:230
+msgid "No posts found to generate."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:230
+msgid "All content is already generated."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:234
+msgid "Generation Complete"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:236
+#. %d: number of posts successfully processed
+msgid "Successfully processed %d post."
+msgid_plural "Successfully processed %d posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:245
+#: src/components/pages/tools/IndexingSection.tsx:240
+msgid "Stopping..."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:246
+msgid "Generation will stop after current post."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:253
+msgid "Clearing Content"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:254
+msgid "Starting content clearing..."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:263
+msgid "Content Cleared"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:266
+#. %d: number of content records cleared
+msgid "Successfully cleared %d content record."
+msgid_plural "Successfully cleared %d content records."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:274
+msgid "Failed to clear content"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:285
+#: src/components/pages/tools/IndexingSection.tsx:275
+msgid "Skipped Posts Cleared"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:287
+#: src/components/pages/tools/IndexingSection.tsx:277
+#. %d: number of skipped posts reset for re-processing
+msgid "Reset %d posts for re-processing."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:295
+#: src/components/pages/tools/IndexingSection.tsx:285
+msgid "Failed to clear skipped data"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:311
+#: src/components/pages/tools/IndexingSection.tsx:336
+#. %d: number of skipped posts
+msgid "Clear Skipped (%d)"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:338
+msgid "Module not found or has no generation tasks."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:390
+msgid ""
+"This will permanently delete all generated content for this module. This "
+"action cannot be undone."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:470
+msgid "Total Posts"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:486
+msgid "Skipped posts"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:501
+msgid "Excluded posts"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:510
+msgid "Posts available for generation"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:516
+msgid "Generated Records"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:523
+msgid "Generation records completed"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:529
+msgid "Completion"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:534
+msgid "Overall progress by records"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:540
+msgid "Actions"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:556
+msgid "Generate All"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:615
+msgid "Clear All Generated Content?"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:617
+#. %d: number of content records to be deleted
+msgid ""
+"This will permanently delete all generated content (%d records). This "
+"action cannot be undone."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:626
+msgid "Clear All Content"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:643
+msgid "Stop Generation"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:656
+#: src/components/pages/tools/IndexingSection.tsx:373
+msgid "Processing:"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:670
+msgid "Generation Tasks by Module"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:673
+#. %1$d: number of modules, %2$d: number of registered tasks
+msgid "%1$d modules with %2$d tasks registered"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:692
+msgid "Generate"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:699
+msgid "Incremental Generation"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:703
+msgid "Full Generation"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:723
+msgid "Clear Module Content?"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:725
+#. %s: module title/name
+msgid ""
+"This will permanently delete all generated content for the \"%s\" module. "
+"This action cannot be undone."
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:734
+msgid "Clear Module Content"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:749
+msgid "Stop"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:785
+msgid "No generation tasks registered yet"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:786
+msgid "Modules will appear here once they register generation tasks"
+msgstr ""
+
+#: src/components/pages/tools/ContentGenerationSection.tsx:92
+msgid ""
+"Content generation is in progress. If you leave, the process will stop. Are "
+"you sure?"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:128
+msgid "Failed to index post"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:141
+msgid "Indexing is already in progress."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:168
+msgid "Starting Full Indexing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:168
+msgid "Starting Incremental Indexing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:170
+#. %d: number of posts to process
+msgid "Processing %d posts..."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:216
+msgid "Indexing Stopped"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:224
+msgid "Nothing to Index"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:225
+msgid "No posts found to index."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:225
+msgid "All posts are already indexed."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:229
+msgid "Indexing Completed"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:231
+#. %d: number of posts successfully indexed
+msgid "Successfully indexed %d post."
+msgid_plural "Successfully indexed %d posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/pages/tools/IndexingSection.tsx:241
+msgid "Indexing will stop after current post."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:251
+msgid "Data Cleared"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:253
+#. %d: number of vectors removed
+msgid "Removed %d vectors."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:261
+msgid "Failed to clear data"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:305
+msgid "Start Indexing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:312
+msgid "Incremental Index"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:316
+msgid "Full Index"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:359
+msgid "Stop Indexing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:362
+msgid "Full indexing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:362
+msgid "Incremental indexing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:362
+msgid "in progress..."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:405
+msgid "Clear All Indexing Data?"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:407
+msgid ""
+"This will remove all vectors and cached data from the database. This action "
+"cannot be undone."
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:413
+msgid "Clear All Data"
+msgstr ""
+
+#: src/components/pages/tools/IndexingSection.tsx:75
+msgid "Indexing is in progress. If you leave, the process will stop. Are you sure?"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:33
+msgid "Indexing Status"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:36
+msgid "Processing"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:43
+msgid "Total Indexable"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:47
+msgid "Indexed"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:52
+msgid "Excluded"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:58
+msgid "Skipped"
+msgstr ""
+
+#: src/components/pages/tools/IndexingStatus.tsx:65
+msgid "Unindexed"
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:122
+msgid "Clear All Activity?"
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:124
+msgid ""
+"This will permanently delete all recent activity records. This action "
+"cannot be undone."
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:133
+msgid "Clear Activity"
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:164
+msgid "No recent activity"
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:92
+msgid "Activity Cleared"
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:93
+msgid "All recent activity has been cleared successfully."
+msgstr ""
+
+#: src/components/pages/tools/RecentActivity.tsx:99
+msgid "Failed to clear activity"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:212
+msgid "No preview modes configured."
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:237
+msgid "Design Preview"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:25
+msgid "Desktop"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:255
+msgid "Real Preview is a PRO feature — upgrade to unlock"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:26
+msgid "Tablet"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:263
+msgid "Real Preview"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:27
+msgid "Mobile"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:300
+msgid "Post:"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:331
+msgid "Using dummy data for preview"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:382
+msgid "Choose a post"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:399
+msgid "Scroll"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:430
+msgid "Error loading preview"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:448
+msgid "Select a post to preview"
+msgstr ""
+
+#: src/components/preview/design-preview.tsx:448
+msgid "No preview available"
+msgstr ""
+
+#: src/main.tsx:40
+msgid "Something went wrong with Supercharger Admin."
+msgstr ""
+
+#: src/main.tsx:41
+msgid "Please refresh the page or contact support."
+msgstr ""

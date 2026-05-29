@@ -1,0 +1,65 @@
+/*!
+ * AI Paragraph Highlights Module - Structure Only
+ *
+ * Contains only structural/layout CSS with no visual styles.
+ * Visual styles should use CSS variables or come from presets.
+ *
+ * @package Supercharger\Modules\AiParagraphHighlights
+ */
+.ai-highlight--structure {
+  position: relative;
+  display: block;
+  margin-block: var(--sc-highlight-margin, var(--supercharger-widget-margin-block)) !important;
+  background: var(--sc-highlight-bg, transparent);
+  border-radius: var(--sc-highlight-border-radius, var(--supercharger-widget-corner));
+  padding: var(--sc-highlight-padding, var(--supercharger-widget-padding-sm));
+}
+@media (min-width: 576px) {
+  .ai-highlight--structure {
+    padding: var(--sc-highlight-padding, var(--supercharger-widget-padding));
+  }
+}
+.ai-highlight--structure[data-border=accent] {
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+}
+.ai-highlight--structure[data-border=accent]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--sc-highlight-accent-border-width, 2px);
+  height: 100%;
+  background: linear-gradient(131.6deg, var(--sc-highlight-border-gradient-start) 0%, var(--sc-highlight-border-gradient-end) 47.03%);
+}
+[dir=rtl] .ai-highlight--structure[data-border=accent]::before {
+  left: unset;
+  right: 0;
+}
+.ai-highlight--structure[data-preset=outline], .ai-highlight--structure[data-border=border] {
+  border-width: var(--sc-highlight-border-width, var(--supercharger-border-width));
+  border-style: var(--supercharger-border-style);
+  border-color: var(--sc-highlight-border-color);
+}
+.ai-highlight--structure[data-shadow=true] {
+  box-shadow: var(--supercharger-shadow-h-offset) var(--supercharger-shadow-v-offset) var(--supercharger-shadow-blur) var(--supercharger-shadow-spread) var(--sc-highlight-shadow-color);
+}
+.ai-highlight--structure.alignwide .ai-highlight__inner {
+  max-width: var(--sc-highlight-max-width, var(--supercharger-global-content-max-width, var(--supercharger-content-max-width, 100%)));
+}
+.ai-highlight--structure .ai-highlight__inner {
+  display: block;
+  max-width: var(--sc-highlight-max-width, var(--supercharger-global-content-max-width, 100%));
+  margin-block: 0;
+  margin-inline: auto;
+  padding: 0;
+  font-size: var(--sc-highlight-text-size, inherit);
+  color: var(--sc-highlight-text-color, inherit);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-highlight--structure {
+    transition: none;
+  }
+}
+/*# sourceMappingURL=module-structure.css.map */

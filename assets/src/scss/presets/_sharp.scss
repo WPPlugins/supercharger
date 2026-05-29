@@ -1,0 +1,20 @@
+// GLOBAL VARIABLES FOR SHARP PRESET
+
+@use "../abstracts/dark-mode" as dark;
+
+.supercharger-module {
+  &[data-preset="sharp"] {
+    // Reset shadows.
+    --supercharger-shadow-h-offset: 0;
+    --supercharger-shadow-v-offset: 0;
+    --supercharger-shadow-blur: 0;
+    --supercharger-shadow-spread: 0;
+
+    // Reset border radius.
+    --supercharger-widget-corner: 0;
+    --supercharger-card-corner: 0;
+    --supercharger-thumbnail-corner: 0;
+    --supercharger-button-corner: 0;
+    --supercharger-ai-badge-corner: 0;
+  }
+}

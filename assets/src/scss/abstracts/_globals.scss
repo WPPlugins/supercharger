@@ -1,0 +1,109 @@
+// GLOBAL VARIABLES FOR STYLE PRESETS
+
+@use "dark-mode" as dark;
+
+.supercharger-module {
+  // Layout
+  --supercharger-widget-margin-block: 2.5rem;
+  --supercharger-widget-padding-sm: 1.5rem;
+  --supercharger-widget-padding: 2.5rem;
+  --supercharger-thumbnail-ratio: 16/9;
+
+  // Border radius
+  --supercharger-widget-corner: 10px;
+  --supercharger-card-corner: 10px;
+  --supercharger-thumbnail-corner: 6px;
+  --supercharger-button-corner: 6px;
+
+  // Misc
+  --supercharger-border-width: 1px;
+  --supercharger-border-style: solid;
+  --supercharger-card-border-width: 0;
+  --supercharger-outline-width: 2px;
+  --supercharger-outline-offset: -2px;
+  --supercharger-shadow-h-offset: 0;
+  --supercharger-shadow-v-offset: 10px;
+  --supercharger-shadow-blur: 30px;
+  --supercharger-shadow-spread: 0;
+
+  // AI Badge
+  --supercharger-ai-badge-corner: 4px;
+  --supercharger-ai-badge-font-size: 0.6875em;
+  --supercharger-ai-badge-line-height: 1.2;
+  --supercharger-ai-badge-font-weight: 400;
+  --supercharger-ai-badge-letter-spacing: -0.04em;
+  --supercharger-ai-badge-opacity: 0.4;
+  --supercharger-ai-badge-offset: 1px;
+
+  // Colors
+  --supercharger-color-background: #fff;
+  --supercharger-color-layout: #f6f6ff;
+  --supercharger-color-primary: #000;
+
+  --supercharger-widget-bg: var(--supercharger-color-background);
+  --supercharger-layout-bg: var(--supercharger-color-layout);
+  --supercharger-heading-color: var(--supercharger-color-primary);
+  --supercharger-text-color: var(--supercharger-color-primary);
+  --supercharger-secondary-color: #6a6a6a;
+  --supercharger-accent-color: #5338ff;
+  --supercharger-accent-contrast-color: #fff;
+  --supercharger-accent-color-light: #d5d8ff;
+  --supercharger-button-color: #5338ff;
+  --supercharger-button-bg: #fff;
+
+  --supercharger-border-color: #d5d8ff;
+  --supercharger-card-border-color: transparent;
+  --supercharger-outline-color: #d5d8ff;
+  --supercharger-shadow-color: #12008212;
+
+  --supercharger-gradient-start-color: #6c79ff;
+  --supercharger-gradient-end-color: #efa2ff;
+  --supercharger-gradient-contrast: #fff;
+  --supercharger-gradient-secondary-contrast: rgba(255, 255, 255, 0.7);
+  --supercharger-gradient-bg-start-color: #f8f8ff;
+  --supercharger-gradient-bg-end-color: #fff;
+
+  --supercharger-post-meta-badge-color: #5338ff;
+  --supercharger-post-meta-badge-bg: #f3f2ff;
+
+  --supercharger-ai-badge-color: #5338ff;
+  --supercharger-ai-badge-bg: #f2eaff;
+
+  @include dark.dark-mode($add-data-attr: true) {
+    --supercharger-color-background: var(--supercharger-color-background-dark, #222);
+    --supercharger-color-layout: var(--supercharger-color-layout-dark, #3f3f3f);
+    --supercharger-color-primary: var(--supercharger-color-primary-dark, #fff);
+
+    --supercharger-widget-bg: var(--supercharger-color-layout);
+    --supercharger-layout-bg: var(--supercharger-color-background);
+    --supercharger-heading-color: var(--supercharger-heading-color-dark, var(--supercharger-color-primary));
+    --supercharger-text-color: var(--supercharger-text-color-dark, var(--supercharger-color-primary));
+    --supercharger-secondary-color: var(--supercharger-secondary-color-dark, #cbcbcb);
+    --supercharger-accent-color: var(--supercharger-accent-color-dark, #fff);
+    --supercharger-accent-contrast-color: var(--supercharger-accent-contrast-color-dark, #222);
+    --supercharger-accent-color-light: var(--supercharger-accent-color-light-dark, #cbcbcb);
+    --supercharger-button-color: var(--supercharger-button-color-dark, #5338ff);
+    --supercharger-button-bg: var(--supercharger-button-bg-dark, #fff);
+
+    --supercharger-border-color: var(--supercharger-border-color-dark, #3f3f3f);
+    --supercharger-card-border-color: var(--supercharger-card-border-color-dark, transparent);
+    --supercharger-outline-color: var(--supercharger-outline-color-dark, #3f3f3f);
+    --supercharger-shadow-color: var(--supercharger-shadow-color-dark, #00000024);
+
+    --supercharger-gradient-start-color: var(--supercharger-gradient-start-color-dark, #6c79ff);
+    --supercharger-gradient-end-color: var(--supercharger-gradient-end-color-dark, #efa2ff);
+    --supercharger-gradient-contrast: var(--supercharger-gradient-contrast-dark, #fff);
+    --supercharger-gradient-secondary-contrast: var(
+      --supercharger-gradient-secondary-contrast-dark,
+      rgba(255, 255, 255, 0.7)
+    );
+    --supercharger-gradient-bg-start-color: var(--supercharger-gradient-bg-start-color-dark, #222);
+    --supercharger-gradient-bg-end-color: var(--supercharger-gradient-bg-end-color-dark, #222);
+
+    --supercharger-post-meta-badge-color: var(--supercharger-post-meta-badge-color-dark, #cbcbcb);
+    --supercharger-post-meta-badge-bg: var(--supercharger-post-meta-badge-bg-dark, #3a3a3a);
+
+    --supercharger-ai-badge-color: var(--supercharger-ai-badge-color-dark, #cbcbcb);
+    --supercharger-ai-badge-bg: var(--supercharger-ai-badge-bg-dark, #292929);
+  }
+}

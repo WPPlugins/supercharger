@@ -1,0 +1,16 @@
+// GLOBAL VARIABLES FOR OUTLINE PRESET
+
+@use "../abstracts/dark-mode" as dark;
+
+.supercharger-module {
+  &[data-preset="outline"] {
+    // Reset colors.
+    --supercharger-widget-bg: transparent;
+    --supercharger-layout-bg: transparent;
+
+    @include dark.dark-mode($add-data-attr: true) {
+      --supercharger-widget-bg: var(--supercharger-widget-bg-dark, transparent);
+      --supercharger-layout-bg: var(--supercharger-layout-bg-dark, transparent);
+    }
+  }
+}

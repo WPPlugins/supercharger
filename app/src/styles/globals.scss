@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.577 0.245 27.325);
+    --destructive-foreground: oklch(0.985 0 0);
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --chart-1: oklch(0.646 0.222 41.116);
+    --chart-2: oklch(0.6 0.118 184.704);
+    --chart-3: oklch(0.398 0.07 227.392);
+    --chart-4: oklch(0.828 0.189 84.429);
+    --chart-5: oklch(0.769 0.188 70.08);
+    --brand: #5338ff;
+    --brand-foreground: #fff;
+    --brand-50: #eef;
+    --brand-100: #e0deff;
+    --brand-200: #c7c2ff;
+    --brand-300: #a89eff;
+    --brand-400: #8a70ff;
+    --brand-500: #5338ff;
+    --brand-600: #4328e0;
+    --brand-700: #351fba;
+    --brand-800: #2b1a96;
+    --brand-900: #221670;
+    --brand-950: #150e45;
+    --radius: 0.625rem;
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+  }
+
+  * {
+    border-color: var(--border);
+    outline-color: var(--ring);
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+
+  /* Full height for WordPress admin integration */
+  #supercharger-admin-root {
+    height: 100%;
+    min-height: inherit;
+  }
+
+  #supercharger-admin-root > div {
+    height: 100%;
+    min-height: inherit;
+  }
+
+  /* Override WordPress styles */
+  #supercharger-admin-root,
+  div[role="dialog"] {
+    a:focus {
+      box-shadow: none !important;
+      outline: none !important;
+    }
+
+    button:focus,
+    input:focus,
+    textarea:focus,
+    select:focus {
+      box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important;
+      outline: none !important;
+    }
+
+    input[type="color"],
+    input[type="date"],
+    input[type="datetime-local"],
+    input[type="datetime"],
+    input[type="email"],
+    input[type="month"],
+    input[type="number"],
+    input[type="password"],
+    input[type="search"],
+    input[type="tel"],
+    input[type="text"],
+    input[type="time"],
+    input[type="url"],
+    input[type="week"],
+    select,
+    textarea {
+      border-color: var(--input);
+      border-radius: 8px;
+    }
+  }
+}
+
+@layer components {
+  /* React Colorful color picker styles */
+  .react-colorful {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .react-colorful__saturation {
+    border-radius: 4px 4px 0 0;
+    height: 150px;
+  }
+
+  .react-colorful__hue,
+  .react-colorful__alpha {
+    height: 14px;
+    border-radius: 0;
+  }
+
+  .react-colorful__last-control {
+    border-radius: 0 0 4px 4px;
+  }
+
+  .react-colorful__pointer {
+    width: 20px;
+    height: 20px;
+    border-width: 3px;
+  }
+
+  .react-colorful__hue-pointer,
+  .react-colorful__alpha-pointer {
+    width: 14px;
+    height: 14px;
+    border-width: 2px;
+  }
+
+  .animate-accordion-down {
+    animation: accordion-down 0.2s ease-out;
+  }
+
+  .animate-accordion-up {
+    animation: accordion-up 0.2s ease-out;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.3s ease-out;
+  }
+
+  .animate-fade-out {
+    animation: fade-out 0.2s ease-out;
+  }
+}
+
+@layer utilities {
+  /* WordPress admin height utilities */
+  .min-h-screen-wp {
+    min-height: calc(100vh - 32px);
+  }
+
+  .h-screen-wp {
+    height: calc(100vh - 32px);
+  }
+
+  /* Full height inheritance utilities */
+  .h-full-inherit {
+    height: 100%;
+    min-height: inherit;
+  }
+
+  .min-h-full-inherit {
+    min-height: inherit;
+  }
+
+  /* Flex container height utilities */
+  .flex-full-height {
+    display: flex;
+    height: 100%;
+    min-height: inherit;
+  }
+
+  .flex-col-full-height {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: inherit;
+  }
+
+  /* Page container utilities */
+  .page-container {
+    padding: 1rem;
+    min-height: inherit;
+
+    @screen md {
+      padding: 2rem;
+    }
+  }
+
+  .page-content {
+    flex: 1;
+    min-height: 0;
+  }
+}

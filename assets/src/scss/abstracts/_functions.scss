@@ -1,0 +1,37 @@
+//
+// SCSS Functions
+//
+// Helper functions for calculations and conversions
+//
+
+// =============================================================================
+// SPACING HELPERS
+// =============================================================================
+
+@function spacing($multiplier) {
+  @return calc(var(--supercharger-spacing-unit) * #{$multiplier});
+}
+
+// Usage: padding: spacing(2); // = 2rem (1rem * 2)
+
+// =============================================================================
+// COLOR HELPERS
+// =============================================================================
+
+@function alpha($color, $opacity) {
+  @return rgba($color, $opacity);
+}
+
+// =============================================================================
+// UNIT CONVERSIONS
+// =============================================================================
+
+@function rem($px) {
+  @return #{$px / 16}rem;
+}
+
+// Usage: font-size: rem(18); // = 1.125rem
+
+@function em($px, $base: 16) {
+  @return #{$px / $base}em;
+}

@@ -1,0 +1,107 @@
+/*!
+ * AI Quote Puller Module - Structure Only
+ *
+ * Contains only structural/layout CSS with no visual styles.
+ * Visual styles should use CSS variables or come from presets.
+ *
+ * @package Supercharger\Modules\AiQuotePuller
+ */
+
+@use "../../../../assets/src/scss/shared" as supercharger;
+
+// =============================================================================
+// QUOTE CONTAINER
+
+.ai-quote-puller--structure {
+  @include supercharger.container-context;
+
+  position: relative;
+  margin-block: var(--sc-quote-margin, var(--supercharger-widget-margin-block)) !important;
+  padding: 0;
+  background: var(--sc-quote-bg, transparent);
+  border-radius: var(--sc-quote-border-radius, var(--supercharger-widget-corner));
+
+  &[data-preset="outline"],
+  &[data-border="true"] {
+    border-width: var(--sc-quote-border-width, var(--supercharger-border-width));
+    border-style: var(--supercharger-border-style);
+    border-color: var(--sc-quote-border-color);
+  }
+
+  &[data-shadow="true"] {
+    box-shadow: var(--supercharger-shadow-h-offset) var(--supercharger-shadow-v-offset) var(--supercharger-shadow-blur)
+      var(--supercharger-shadow-spread) var(--sc-quote-shadow-color);
+  }
+
+  &.alignwide {
+    .ai-quote-puller__inner {
+      margin-inline: auto;
+    }
+
+    .ai-quote-puller__blockquote {
+      max-width: var(
+        --sc-quote-max-width,
+        var(--supercharger-global-content-max-width, var(--supercharger-content-max-width, 100%))
+      );
+    }
+  }
+
+  .ai-quote-puller__inner {
+    display: flex;
+    flex-direction: column;
+    padding: var(--sc-quote-padding);
+  }
+
+  // =============================================================================
+  // BLOCKQUOTE WRAPPER
+
+  .ai-quote-puller__blockquote {
+    display: flex;
+    flex-direction: row;
+    gap: var(--sc-quote-icon-gap, var(--supercharger-spacing-md, 1rem));
+    width: 100%;
+    max-width: var(--sc-quote-max-width, var(--supercharger-global-content-max-width, 100%));
+    margin-block: 0;
+    margin-inline: auto;
+    border: none;
+    background: none;
+  }
+
+  // =============================================================================
+  // ICON
+
+  .ai-quote-puller__icon {
+    display: block;
+    width: var(--sc-quote-icon-size);
+    height: var(--sc-quote-icon-size);
+    min-width: var(--sc-quote-icon-size);
+    min-height: var(--sc-quote-icon-size);
+    margin-block-start: var(--supercharger-spacing-sm);
+
+    svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  // =============================================================================
+  // TEXT
+
+  .ai-quote-puller__text {
+    display: block;
+    margin: 0;
+    font-size: var(--sc-quote-font-size, 1em);
+    color: var(--sc-quote-text-color);
+  }
+}
+
+// =============================================================================
+// ACCESSIBILITY
+// =============================================================================
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-quote-puller--structure {
+    transition: none;
+  }
+}

@@ -1,0 +1,259 @@
+/* Supercharger status indicator + popup styles for the post-list column. */
+
+.column-supercharger_status {
+  width: 50px;
+  text-align: center;
+}
+
+.supercharger-column-header {
+  font-weight: 600;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.supercharger-status-indicator {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: help;
+  transition: transform 0.15s ease;
+}
+
+.supercharger-status-indicator svg {
+  width: 16px;
+  height: 16px;
+}
+
+.supercharger-status-indicator:hover {
+  transform: scale(1.2);
+}
+
+.supercharger-status--complete {
+  background: #5ec16a;
+  color: #fff;
+}
+
+.supercharger-status--partial {
+  background: #f5bd1e;
+  color: #fff;
+}
+
+.supercharger-status--pending {
+  background: #999fa9;
+  color: #fff;
+}
+
+.supercharger-status--excluded {
+  background: #b87efe;
+  color: #fff;
+}
+
+.supercharger-status--partial-excluded {
+  background: #e39f39;
+  color: #fff;
+}
+
+.supercharger-status--skipped {
+  background: #e74341;
+  color: #fff;
+}
+
+.supercharger-status--override {
+  background: #447dfc;
+  color: #fff;
+}
+
+.supercharger-status--override svg {
+  width: 12px;
+  height: 12px;
+}
+
+.supercharger-status-clickable {
+  cursor: pointer;
+}
+
+.supercharger-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 100000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.supercharger-popup.is-open {
+  display: flex;
+}
+
+.supercharger-popup-content {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  max-width: 400px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+  padding: 20px;
+}
+
+.supercharger-popup-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #787c82;
+  line-height: 1;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+}
+
+.supercharger-popup-close:hover {
+  color: #1d2327;
+}
+
+.supercharger-popup-title {
+  margin: 0 0 15px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.supercharger-popup-section {
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #dcdcde;
+}
+
+.supercharger-popup-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.supercharger-popup-section h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d2327;
+}
+
+.supercharger-popup-section p {
+  margin: 0;
+  font-size: 13px;
+  color: #50575e;
+}
+
+.supercharger-popup-status-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.supercharger-popup-status-row:last-child {
+  margin-bottom: 0;
+}
+
+.supercharger-popup-status-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.supercharger-popup-status-icon svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+}
+
+.supercharger-popup-status-icon.complete {
+  color: #00a32a;
+}
+.supercharger-popup-status-icon.partial {
+  color: #dba617;
+}
+.supercharger-popup-status-icon.pending {
+  color: #787c82;
+}
+.supercharger-popup-status-icon.skipped {
+  color: #bd5b00;
+}
+.supercharger-popup-status-icon.excluded {
+  color: #a78bfa;
+}
+.supercharger-popup-status-icon.override {
+  color: #2271b1;
+}
+.supercharger-popup-status-icon.partial-excluded {
+  color: #9a6700;
+}
+.supercharger-popup-status-icon.error {
+  color: #d63638;
+}
+
+.supercharger-popup-override-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: 500;
+  color: #2271b1;
+  background: rgba(34, 113, 177, 0.1);
+  border-radius: 3px;
+}
+
+.supercharger-popup-task-list {
+  margin: 8px 0 0 26px;
+  padding: 0;
+  list-style: none;
+  font-size: 12px;
+}
+
+.supercharger-popup-task-list li {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+  color: #50575e;
+}
+
+.supercharger-popup-task-list li .supercharger-popup-status-icon {
+  margin-top: 2px;
+}
+
+.supercharger-popup-task-title {
+  flex: 1;
+}
+
+.supercharger-popup-skip-reason {
+  width: 100%;
+  margin-left: 24px;
+  font-size: 11px;
+  color: #bd5b00;
+  font-style: italic;
+}
+
+.supercharger-popup-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}

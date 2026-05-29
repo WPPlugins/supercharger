@@ -1,0 +1,13 @@
+// GLOBAL VARIABLES FOR FLAT PRESET
+
+@use "../abstracts/dark-mode" as dark;
+
+.supercharger-module {
+  &[data-preset="flat"] {
+    // Reset shadows.
+    --supercharger-shadow-h-offset: 0;
+    --supercharger-shadow-v-offset: 0;
+    --supercharger-shadow-blur: 0;
+    --supercharger-shadow-spread: 0;
+  }
+}

@@ -1,0 +1,73 @@
+/*!
+ * AI Recommendations Module - Flat Preset
+ *
+ * Theme variables for the flat preset.
+ * Values match interface.php defaults for consistency.
+ *
+ * @package Supercharger\Modules\AiRecommendations
+ */
+
+@use "../../../../assets/src/scss/shared" as supercharger;
+@use "../../../../assets/src/scss/abstracts/dark-mode" as dark;
+
+.ai-recommendations--flat {
+  // CARD
+  --sc-rec-thumbnail-ratio: var(--supercharger-thumbnail-ratio);
+  --sc-rec-card-padding: 0px;
+
+  // BORDERS & CORNERS
+  --sc-rec-border-width: var(--supercharger-border-width);
+  --sc-rec-border-radius: var(--supercharger-widget-corner);
+  --sc-rec-thumb-radius: var(--supercharger-thumbnail-corner);
+  --sc-rec-card-border-radius: var(--supercharger-card-border-width, 0);
+
+  // META
+  --supercharger-post-meta-font-size: 0.625em;
+
+  // COLORS
+  --sc-rec-bg: var(--supercharger-widget-bg);
+  --sc-rec-heading-color: var(--supercharger-heading-color);
+  --sc-rec-title-color: var(--supercharger-text-color);
+  --sc-rec-title-hover-color: var(--supercharger-accent-color);
+  --sc-rec-text-color: var(--supercharger-text-color);
+
+  --sc-rec-card-bg: transparent;
+  --sc-rec-card-border-color: var(--supercharger-card-border-color, transparent);
+
+  --supercharger-post-meta-color: var(--supercharger-secondary-color);
+  --sc-rec-border-color: var(--supercharger-border-color);
+  --sc-rec-shadow-color: var(--supercharger-shadow-color);
+
+  // DARK MODE
+  @include dark.dark-mode($add-data-attr: true) {
+    --sc-rec-bg: var(--sc-rec-bg-dark, var(--supercharger-widget-bg));
+    --sc-rec-heading-color: var(--sc-rec-heading-color-dark, var(--supercharger-heading-color));
+    --sc-rec-title-color: var(--sc-rec-title-color-dark, var(--supercharger-text-color));
+    --sc-rec-title-hover-color: var(--sc-rec-title-hover-color-dark, var(--supercharger-secondary-color));
+    --sc-rec-text-color: var(--sc-rec-text-color-dark, var(--supercharger-text-color));
+
+    --sc-rec-card-bg: var(--sc-rec-card-bg-dark, transparent);
+    --sc-rec-card-border-color: var(--sc-rec-card-border-color-dark, transparent);
+
+    --supercharger-post-meta-color: var(--supercharger-post-meta-color-dark, rgba(255, 255, 255, 0.875));
+    --sc-rec-border-color: var(--sc-rec-border-color-dark, var(--supercharger-border-color));
+    --sc-rec-shadow-color: var(--sc-rec-shadow-color-dark, var(--supercharger-shadow-color));
+  }
+
+  // AI BADGE
+  --supercharger-ai-badge-offset: var(--sc-rec-border-width);
+
+  // SPACING
+  .ai-recommendations__inner {
+    --sc-rec-padding: var(--supercharger-widget-padding-sm);
+    --sc-rec-gap: var(--supercharger-spacing-sm);
+    --sc-rec-item-gap: var(--supercharger-spacing-lg);
+
+    // RESPONSIVE
+    @include supercharger.container-query("larger") {
+      --sc-rec-padding: var(--supercharger-widget-padding);
+      --sc-rec-gap: var(--supercharger-spacing-md);
+      --sc-rec-item-gap: var(--supercharger-spacing-md);
+    }
+  }
+}

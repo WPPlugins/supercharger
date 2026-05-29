@@ -1,0 +1,75 @@
+/*!
+ * Supercharger - Core Styles
+ *
+ * Minimal, theme-friendly structural styles.
+ * Version: 1.0.0
+ *
+ * PHILOSOPHY:
+ * - Only structural/layout CSS here
+ * - NO visual styles (colors, typography, etc.)
+ * - Theme styles take precedence
+ * - Component styles live in modules
+ */
+
+// =============================================================================
+// ABSTRACTS (Variables & Mixins)
+// =============================================================================
+
+// Mixins and functions (no CSS output)
+@use "abstracts/mixins" as *;
+@use "abstracts/functions" as *;
+
+// CSS variables (has CSS output)
+@use "abstracts/variables";
+@use "abstracts/globals";
+
+// Style Presets
+@use "presets/presets";
+
+// Keyframe animations (has CSS output)
+@use "abstracts/animations";
+
+// =============================================================================
+// LAYOUT (Container & Grid system only)
+// =============================================================================
+
+@use "layout/container";
+@use "layout/grid";
+
+// =============================================================================
+// COMPONENTS (Universal components)
+// =============================================================================
+
+@use "components/post-meta";
+@use "components/ai-badge";
+
+// =============================================================================
+// UTILITY CLASSES (Minimal set for accessibility)
+// =============================================================================
+
+.supercharger-module {
+  box-sizing: border-box;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+// Visually hidden but accessible to screen readers
+.supercharger-sr-only {
+  @include visually-hidden;
+}
+
+// Hide from all
+.supercharger-hidden {
+  display: none !important;
+}
+
+// Print utilities
+@media print {
+  .supercharger-no-print {
+    display: none !important;
+  }
+}

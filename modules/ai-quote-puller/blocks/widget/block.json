@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "supercharger/ai-quote-puller",
+  "version": "1.0.0",
+  "title": "AI Quote Puller",
+  "category": "supercharger-modules",
+  "description": "Display an AI-extracted pull quote from the post content.",
+  "textdomain": "supercharger",
+  "attributes": {},
+  "usesContext": ["postId", "postType"],
+  "supports": {
+    "html": false,
+    "align": ["wide", "full", "left", "right"],
+    "spacing": {
+      "margin": true,
+      "padding": false
+    }
+  },
+  "editorScript": "supercharger-blocks"
+}

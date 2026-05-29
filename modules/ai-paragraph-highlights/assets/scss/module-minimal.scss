@@ -1,0 +1,36 @@
+/*!
+ * AI Paragraph Highlights Module - Minimal Preset
+ *
+ * Theme variables for the minimal preset.
+ * Values match interface.php defaults for consistency.
+ *
+ * @package Supercharger\Modules\AiParagraphHighlights
+ */
+
+@use "../../../../assets/src/scss/abstracts/dark-mode" as dark;
+
+.ai-highlight--minimal {
+  // COLORS - Light mode
+  --sc-highlight-bg: var(--supercharger-layout-bg);
+  --sc-highlight-text-color: currentColor;
+  --sc-highlight-border-gradient-start: var(--supercharger-color-primary);
+  --sc-highlight-border-gradient-end: var(--supercharger-color-primary);
+  --sc-highlight-border-color: var(--supercharger-border-color);
+  --sc-highlight-shadow-color: var(--supercharger-shadow-color);
+
+  // DARK MODE
+  @include dark.dark-mode($add-data-attr: true) {
+    --sc-highlight-bg: var(--sc-highlight-bg-dark, var(--supercharger-widget-bg));
+    --sc-highlight-text-color: currentColor;
+    --sc-highlight-border-gradient-start: var(
+      --sc-highlight-border-gradient-start-dark,
+      var(--supercharger-color-primary)
+    );
+    --sc-highlight-border-gradient-end: var(
+      --sc-highlight-border-gradient-end-dark,
+      var(--supercharger-color-primary)
+    );
+    --sc-highlight-border-color: var(--sc-highlight-border-color-dark, var(--supercharger-border-color));
+    --sc-highlight-shadow-color: var(--sc-highlight-shadow-color-dark, var(--supercharger-shadow-color));
+  }
+}

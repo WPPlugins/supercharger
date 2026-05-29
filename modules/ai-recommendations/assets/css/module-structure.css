@@ -1,0 +1,176 @@
+/*!
+ * AI Recommendations Module - Structure Only
+ *
+ * Contains only structural/layout CSS with no visual styles.
+ * Visual styles should use CSS variables or come from presets.
+ *
+ * @package Supercharger\Modules\AiRecommendations
+ */
+.ai-recommendations--structure {
+  container-type: inline-size;
+  container-name: supercharger-module;
+  position: relative;
+  margin-block: var(--sc-rec-margin, var(--supercharger-widget-margin-block)) !important;
+  background: var(--sc-rec-bg, transparent);
+  border-radius: var(--sc-rec-border-radius);
+}
+.ai-recommendations--structure[data-preset=outline], .ai-recommendations--structure[data-border=true] {
+  border-width: var(--sc-rec-border-width);
+  border-style: var(--supercharger-border-style);
+  border-color: var(--sc-rec-border-color);
+}
+.ai-recommendations--structure[data-shadow=true] {
+  box-shadow: var(--supercharger-shadow-h-offset) var(--supercharger-shadow-v-offset) var(--supercharger-shadow-blur) var(--supercharger-shadow-spread) var(--sc-rec-shadow-color);
+}
+.ai-recommendations--structure.alignwide .ai-recommendations__inner {
+  margin-inline: auto;
+}
+.ai-recommendations--structure.alignwide .ai-recommendations__header,
+.ai-recommendations--structure.alignwide .ai-recommendations__grid,
+.ai-recommendations--structure.alignwide .ai-recommendations__list {
+  max-width: var(--sc-rec-max-width, var(--supercharger-global-content-max-width, var(--supercharger-content-max-width, 100%)));
+}
+.ai-recommendations--structure .ai-recommendations__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-rec-gap, var(--supercharger-spacing-md, 1rem));
+  padding: var(--sc-rec-padding);
+}
+.ai-recommendations--structure .ai-recommendations__header {
+  display: flex;
+  align-items: center;
+  gap: var(--sc-rec-header-gap, 0.5em);
+  width: 100%;
+  max-width: var(--sc-rec-max-width, var(--supercharger-global-content-max-width, 100%));
+  margin-inline: auto;
+}
+.ai-recommendations--structure .ai-recommendations__heading {
+  font-size: var(--sc-rec-heading-size, 1.125em);
+  color: var(--sc-rec-heading-color);
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.editor-styles-wrapper .ai-recommendations--structure .ai-recommendations__heading {
+  font-size: var(--sc-rec-heading-size, 1.125em);
+}
+.ai-recommendations--structure .ai-recommendations__grid {
+  display: grid;
+  gap: var(--sc-rec-item-gap, var(--supercharger-spacing-md));
+  grid-template-columns: 1fr;
+  width: 100%;
+  max-width: var(--sc-rec-max-width, var(--supercharger-global-content-max-width, 100%));
+  margin-inline: auto;
+}
+@container (min-width: 500px) {
+  .ai-recommendations--structure .ai-recommendations__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@container (min-width: 900px) {
+  .ai-recommendations--structure .ai-recommendations__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+.ai-recommendations--structure .ai-recommendations__grid .ai-recommendations__item {
+  flex-direction: column;
+}
+.ai-recommendations--structure .ai-recommendations__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-rec-item-gap, var(--supercharger-spacing-md, 1rem));
+  width: 100%;
+  max-width: var(--sc-rec-max-width, var(--supercharger-global-content-max-width, 100%));
+  margin-inline: auto;
+}
+.ai-recommendations--structure .ai-recommendations__list .ai-recommendations__item {
+  flex-direction: column;
+}
+@container (min-width: 500px) {
+  .ai-recommendations--structure .ai-recommendations__list .ai-recommendations__item {
+    flex-direction: row;
+  }
+}
+.ai-recommendations--structure .ai-recommendations__list .ai-recommendations__item > * {
+  flex: 1;
+}
+.ai-recommendations--structure .ai-recommendations__list .ai-recommendations__thumbnail {
+  flex: 1;
+}
+.ai-recommendations--structure .ai-recommendations__item {
+  display: flex;
+  flex-direction: row;
+  gap: var(--sc-rec-item-gap);
+  padding: var(--sc-rec-card-padding);
+  background: var(--sc-rec-card-bg, transparent);
+  border: var(--sc-rec-card-border-width) solid var(--sc-rec-card-border-color);
+  border-radius: var(--sc-rec-card-border-radius, var(--supercharger-card-corner));
+  transition: border-color var(--supercharger-transition-base);
+}
+.ai-recommendations--structure .ai-recommendations__thumbnail {
+  position: relative;
+  display: block;
+  aspect-ratio: var(--sc-rec-thumbnail-ratio);
+  border-radius: var(--sc-rec-thumb-radius, var(--supercharger-thumbnail-corner));
+  overflow: hidden;
+}
+.ai-recommendations--structure .ai-recommendations__thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  transition: transform var(--supercharger-transition-base);
+}
+.ai-recommendations--structure .ai-recommendations__item:hover .ai-recommendations__thumbnail img {
+  transform: scale(1.05);
+}
+.ai-recommendations--structure .ai-recommendations__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sc-rec-content-gap, var(--supercharger-spacing-sm, 0.25rem));
+  flex: 1;
+  min-width: 0;
+}
+.ai-recommendations--structure .ai-recommendations__title {
+  font-size: var(--sc-rec-title-size, 1.125em);
+  color: var(--sc-rec-title-color, inherit);
+  margin: 0;
+  transition: color 0.2s ease;
+}
+.editor-styles-wrapper .ai-recommendations--structure .ai-recommendations__title {
+  font-size: var(--sc-rec-title-size, 1.125em);
+}
+.ai-recommendations--structure .ai-recommendations__link {
+  color: inherit;
+  text-decoration: none;
+  transition: color var(--supercharger-transition-base);
+}
+.ai-recommendations--structure .ai-recommendations__link:hover {
+  color: var(--sc-rec-title-hover-color, currentColor);
+}
+.ai-recommendations--structure .ai-recommendations__excerpt {
+  display: block;
+  margin: 0;
+  color: var(--sc-rec-text-color, inherit);
+  font-size: var(--sc-rec-text-size, 0.775em);
+  line-height: 1.7;
+}
+.ai-recommendations--structure .supercharger-post-meta__taxonomies,
+.ai-recommendations--structure .supercharger-post-meta {
+  margin-top: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-recommendations--structure .ai-recommendations__item,
+  .ai-recommendations--structure .ai-recommendations__thumbnail img,
+  .ai-recommendations--structure .ai-recommendations__link {
+    transition: none;
+  }
+  .ai-recommendations--structure .ai-recommendations__item:hover .ai-recommendations__thumbnail img {
+    transform: none;
+  }
+  .ai-recommendations--structure--loading .ai-recommendations__item::after {
+    animation: none;
+  }
+}
+/*# sourceMappingURL=module-structure.css.map */

@@ -1,0 +1,52 @@
+/*!
+ * AI Quote Puller Module - Embedded Preset
+ *
+ * Theme variables for the embedded preset.
+ * Values match interface.php defaults for consistency.
+ *
+ * @package Supercharger\Modules\AiQuotePuller
+ */
+
+@use "../../../../assets/src/scss/shared" as supercharger;
+@use "../../../../assets/src/scss/abstracts/dark-mode" as dark;
+
+.ai-quote-puller--embedded {
+  // Reset global styles
+  --supercharger-shadow-h-offset: 0px;
+  --supercharger-shadow-v-offset: 0px;
+  --supercharger-shadow-blur: 0px;
+  --supercharger-shadow-spread: 0px;
+  --sc-quote-border-radius: 0px;
+  --sc-quote-border-width: 0px;
+
+  // ICON
+  --sc-quote-icon-size: 2rem;
+
+  // COLORS
+  --sc-quote-bg: var(--supercharger-layout-bg);
+  --sc-quote-text-color: var(--supercharger-text-color);
+  --sc-quote-icon-color-start: var(--supercharger-gradient-start-color);
+  --sc-quote-icon-color-end: var(--supercharger-gradient-end-color);
+  --sc-quote-border-color: transparent;
+  --sc-quote-shadow-color: transparent;
+
+  // DARK MODE
+  @include dark.dark-mode($add-data-attr: true) {
+    --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-layout-bg));
+    --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
+    --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-gradient-start-color));
+    --sc-quote-icon-color-end: var(--sc-quote-icon-color-end-dark, var(--supercharger-gradient-end-color));
+    --sc-quote-border-color: var(--sc-quote-border-color-dark, transparent);
+    --sc-quote-shadow-color: var(--sc-quote-shadow-color-dark, transparent);
+  }
+
+  // SPACING
+  .ai-quote-puller__inner {
+    --sc-quote-padding: var(--supercharger-widget-padding-sm);
+
+    // RESPONSIVE
+    @include supercharger.container-query("larger") {
+      --sc-quote-padding: var(--supercharger-widget-padding);
+    }
+  }
+}

@@ -1,0 +1,43 @@
+/*!
+ * AI Paragraph Highlights Module - Sharp Preset
+ *
+ * Theme variables for the sharp preset.
+ * Values match interface.php defaults for consistency.
+ *
+ * @package Supercharger\Modules\AiParagraphHighlights
+ */
+
+@use "../../../../assets/src/scss/abstracts/dark-mode" as dark;
+
+.ai-highlight--sharp {
+  // Reset global styles
+  --supercharger-shadow-h-offset: 0px;
+  --supercharger-shadow-v-offset: 0px;
+  --supercharger-shadow-blur: 0px;
+  --supercharger-shadow-spread: 0px;
+  --supercharger-widget-corner: 0px;
+
+  // COLORS - Light mode
+  --sc-highlight-bg: var(--supercharger-layout-bg);
+  --sc-highlight-text-color: currentColor;
+  --sc-highlight-border-gradient-start: var(--supercharger-gradient-start-color);
+  --sc-highlight-border-gradient-end: var(--supercharger-gradient-end-color);
+  --sc-highlight-border-color: var(--supercharger-border-color);
+  --sc-highlight-shadow-color: transparent;
+
+  // DARK MODE
+  @include dark.dark-mode($add-data-attr: true) {
+    --sc-highlight-bg: var(--sc-highlight-bg-dark, var(--supercharger-widget-bg));
+    --sc-highlight-text-color: currentColor;
+    --sc-highlight-border-gradient-start: var(
+      --sc-highlight-border-gradient-start-dark,
+      var(--supercharger-gradient-start-color)
+    );
+    --sc-highlight-border-gradient-end: var(
+      --sc-highlight-border-gradient-end-dark,
+      var(--supercharger-gradient-end-color)
+    );
+    --sc-highlight-border-color: var(--sc-highlight-border-color-dark, var(--supercharger-border-color));
+    --sc-highlight-shadow-color: var(--sc-highlight-shadow-color-dark, transparent);
+  }
+}

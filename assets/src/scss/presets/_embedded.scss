@@ -1,0 +1,62 @@
+// GLOBAL VARIABLES FOR EMBEDDED PRESET
+
+@use "../abstracts/dark-mode" as dark;
+
+.supercharger-module {
+  &[data-preset="embedded"] {
+    // Reset global styles
+
+    // Reset layout.
+    --supercharger-content-max-width: 100%;
+
+    &:not(.ai-footer-recirculation--embedded, .ai-highlight--embedded) {
+      --supercharger-widget-padding-sm: 0;
+      --supercharger-widget-padding: 0;
+    }
+
+    // Reset shadows.
+    &:not(.ai-exit-intent-recirculation--embedded, .ai-smart-up-next--embedded) {
+      --supercharger-shadow-h-offset: 0;
+      --supercharger-shadow-v-offset: 0;
+      --supercharger-shadow-blur: 0;
+      --supercharger-shadow-spread: 0;
+    }
+
+    // Reset borders.
+    --supercharger-border-width: 0;
+
+    // Reset colors.
+    --supercharger-widget-bg: transparent;
+    --supercharger-layout-bg: transparent;
+    --supercharger-border-color: transparent;
+
+    @include dark.dark-mode($add-data-attr: true) {
+      --supercharger-widget-bg: var(--supercharger-widget-bg-dark, transparent);
+      --supercharger-layout-bg: var(--supercharger-layout-bg-dark, transparent);
+      --supercharger-border-color: var(--supercharger-border-color-dark, transparent);
+    }
+
+    // Set inner padding.
+    &.ai-highlight--embedded {
+      --supercharger-widget-padding-sm: 0;
+      --supercharger-widget-padding: 0;
+
+      &[data-border="accent"] {
+        --supercharger-widget-padding-sm: 0 0 0 var(--supercharger-spacing-lg);
+        --supercharger-widget-padding: 0 0 0 var(--supercharger-spacing-xxl);
+      }
+    }
+
+    // Reset AI badge label.
+    .supercharger-ai-badge-inside {
+      position: relative;
+      top: unset;
+      bottom: unset;
+      left: unset;
+      right: unset;
+      transform: none;
+      justify-content: flex-end;
+      padding-block-start: var(--supercharger-spacing-xs);
+    }
+  }
+}

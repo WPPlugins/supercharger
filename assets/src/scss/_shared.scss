@@ -1,0 +1,16 @@
+//
+// Supercharger - Shared Variables & Mixins
+//
+// This file is imported by modules for consistent styling.
+// Contains only variables and mixins, no output CSS.
+//
+// Usage in modules:
+// @use "path/to/assets/src/scss/shared" as supercharger;
+//
+
+// Forward only mixins and functions (no CSS output)
+@forward "abstracts/mixins";
+@forward "abstracts/functions";
+
+// Note: Variables are NOT forwarded to avoid CSS duplication.
+// Modules should reference CSS custom properties directly in their styles.

@@ -1,0 +1,39 @@
+/**
+ * Grid Layout
+ *
+ * Responsive grid using Container Queries
+ */
+
+@use "../abstracts/mixins" as *;
+
+.supercharger-grid {
+  display: grid;
+  gap: var(--supercharger-spacing-md);
+
+  // Auto-fit grid (fluid responsive)
+  &--auto {
+    @include grid-auto-fit(min(100%, 17.5rem));
+  }
+
+  // Adaptive columns based on container width
+  &--adaptive {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+
+    @include container-query("md") {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    }
+
+    @include container-query("xl") {
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+    }
+  }
+
+  // Gap variations
+  &--gap-sm {
+    gap: var(--supercharger-spacing-sm);
+  }
+
+  &--gap-lg {
+    gap: var(--supercharger-spacing-lg);
+  }
+}

@@ -1,0 +1,70 @@
+//
+// Supercharger - CSS Custom Properties
+//
+// PHILOSOPHY:
+// - NO default values for colors/typography - let WordPress theme handle it
+// - Variables are set ONLY via inline styles from Plugin.php when user configures them
+// - Minimal structural defaults for spacing/borders only
+// - This ensures theme styles are NEVER overridden by default
+//
+
+:root {
+  // =============================================================================
+  // SPACING
+  // =============================================================================
+
+  --supercharger-spacing-unit: 1rem;
+  --supercharger-spacing-xs: calc(var(--supercharger-spacing-unit) * 0.25); // 4px
+  --supercharger-spacing-sm: calc(var(--supercharger-spacing-unit) * 0.5); // 8px
+  --supercharger-spacing-md: var(--supercharger-spacing-unit); // 16px
+  --supercharger-spacing-lg: calc(var(--supercharger-spacing-unit) * 1.5); // 24px
+  --supercharger-spacing-xl: calc(var(--supercharger-spacing-unit) * 2); // 32px
+  --supercharger-spacing-xxl: calc(var(--supercharger-spacing-unit) * 2.5); // 40px
+
+  // =============================================================================
+  // BORDERS
+  // =============================================================================
+
+  --supercharger-border-radius-sm: 4px;
+  --supercharger-border-radius-md: 6px;
+  --supercharger-border-radius-lg: 10px;
+
+  // =============================================================================
+  // SHADOWS
+  // =============================================================================
+
+  --supercharger-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --supercharger-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --supercharger-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+
+  // =============================================================================
+  // TRANSITIONS
+  // =============================================================================
+
+  --supercharger-transition-fast: 150ms ease-in-out;
+  --supercharger-transition-base: 250ms ease-in-out;
+
+  // =============================================================================
+  // POST META
+  // =============================================================================
+
+  // Meta spacing
+  --supercharger-post-meta-gap: var(--supercharger-spacing-sm);
+  --supercharger-post-meta-margin-top: 0;
+  --supercharger-post-meta-icon-gap: calc(var(--supercharger-spacing-unit) * 0.125);
+
+  // Meta typography (no defaults - theme controlled)
+  // --supercharger-post-meta-color: (set by theme or user config)
+  // --supercharger-post-meta-font-size: (set by theme or user config)
+
+  // Meta icon
+  --supercharger-post-meta-icon-opacity: 0.8;
+  // --supercharger-post-meta-icon-color: (inherits from meta color)
+
+  // Badge
+  --supercharger-post-meta-badge-padding: calc(var(--supercharger-spacing-unit) * 0.125)
+    calc(var(--supercharger-spacing-unit) * 0.375);
+  --supercharger-post-meta-badge-radius: var(--supercharger-border-radius-sm);
+  // --supercharger-post-meta-badge-bg: (set by user config or defaults in component)
+  // --supercharger-post-meta-badge-color: (set by user config or defaults in component)
+}
