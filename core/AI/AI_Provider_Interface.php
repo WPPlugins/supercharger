@@ -70,6 +70,13 @@ interface AI_Provider_Interface {
 	public function get_provider_name(): string;
 
 	/**
+	 * Get provider machine id (e.g. 'openai', 'anthropic')
+	 *
+	 * @return string Provider id.
+	 */
+	public function get_provider_id(): string;
+
+	/**
 	 * Get supported capabilities
 	 *
 	 * @return array<string> Capabilities array.
@@ -83,4 +90,39 @@ interface AI_Provider_Interface {
 	 * @return int Estimated tokens.
 	 */
 	public function estimate_token_count( string $content ): int;
+
+	/**
+	 * Get the active default model id for this provider (from settings)
+	 *
+	 * @return string Model id.
+	 */
+	public function get_default_model(): string;
+
+	/**
+	 * Get a model's max token limit
+	 *
+	 * @param string $model Model id.
+	 * @return int Token limit.
+	 */
+	public function get_model_token_limit( string $model ): int;
+
+	/**
+	 * Estimate max output tokens for a model/context
+	 *
+	 * @param string               $model        Model id.
+	 * @param int|string           $input_tokens Input token count.
+	 * @param array<string, mixed> $options      Options.
+	 * @return int Estimated max output tokens.
+	 */
+	public function estimate_max_output_tokens( string $model, $input_tokens = 0, array $options = array() ): int;
+
+	/**
+	 * Truncate content to a token budget
+	 *
+	 * @param string $content    Content.
+	 * @param int    $max_tokens Budget.
+	 * @param string $context    Log context.
+	 * @return string Truncated content.
+	 */
+	public function truncate_content( string $content, int $max_tokens, string $context = 'general' ): string;
 }

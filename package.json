@@ -58,6 +58,7 @@
   "releaseFiles": [
     "**/*",
     "!.distignore",
+    "!.mcp.json",
     "!node_modules/**",
     "!app/node_modules/**",
     "!vendor/**",

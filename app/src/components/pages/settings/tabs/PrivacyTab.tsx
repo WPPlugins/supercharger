@@ -13,7 +13,7 @@ export function PrivacyTab({}: PrivacyTabProps) {
       <div className="bg-brand-50 border border-brand-200 rounded-lg p-4">
         <h4 className="text-sm font-medium text-brand-900 mb-2">{__('Data Processing', 'supercharger')}</h4>
         <p className="text-sm text-brand-700">
-          {__("All AI processing is done using your own OpenAI API key. No data is sent to third-party services beyond OpenAI's infrastructure. Content embeddings are stored locally in your WordPress database.", 'supercharger')}
+          {__('All AI processing uses your own provider API key (OpenAI, Anthropic, DeepSeek, or OpenRouter). Content is sent only to the AI provider you select; embeddings always use OpenAI. Embeddings are stored locally in your WordPress database.', 'supercharger')}
         </p>
       </div>
 

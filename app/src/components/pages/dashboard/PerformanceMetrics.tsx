@@ -17,19 +17,18 @@ import { isFeatureLocked } from '@/lib/license';
 import { cn } from '@/lib/utils';
 import { __ } from '@wordpress/i18n';
 
-const PERIOD_OPTIONS: { value: Period; label: string }[] = [
-  { value: 'today', label: __('Today', 'supercharger') },
-  { value: '7d', label: __('7 Days', 'supercharger') },
-  { value: '30d', label: __('30 Days', 'supercharger') },
-  { value: 'all', label: __('All Time', 'supercharger') },
-];
-
 interface PerformanceMetricsProps {
   period: Period;
   onPeriodChange: (period: Period) => void;
 }
 
 export function PerformanceMetrics({ period, onPeriodChange }: PerformanceMetricsProps) {
+  const periodOptions = [
+    { value: 'today' as Period, label: __('Today', 'supercharger') },
+    { value: '7d' as Period, label: __('7 Days', 'supercharger') },
+    { value: '30d' as Period, label: __('30 Days', 'supercharger') },
+    { value: 'all' as Period, label: __('All Time', 'supercharger') },
+  ];
   const { data, isLoading, error } = useGetDashboardDataQuery(period);
   const { data: config } = useGetConfigQuery();
   const currentLicense = config?.license || 'free';
@@ -45,10 +44,10 @@ export function PerformanceMetrics({ period, onPeriodChange }: PerformanceMetric
 
   return (
     <Card className="p-6 rounded-lg border border-gray-100">
-      <div className="flex items-center justify-between mb-6">
+      <div className="flex flex-col items-start gap-3 mb-6 sm:flex-row sm:items-center sm:justify-between">
         <h3 className="text-lg font-semibold">{__('Module Performance', 'supercharger')}</h3>
-        <div className="flex items-center gap-2">
-          {PERIOD_OPTIONS.map(option => (
+        <div className="flex flex-wrap items-center gap-2">
+          {periodOptions.map(option => (
             <button
               key={option.value}
               onClick={() => onPeriodChange(option.value)}

@@ -36,13 +36,13 @@ export function Tools() {
 
   return (
     <div className="page-container">
-      <StatusNotice hasApiKey={config?.hasApiKey ?? true} onNavigate={handleNavigate} />
+      <StatusNotice providerStatus={config?.providerStatus} providerName={config?.providerName} embeddingStatus={config?.embeddingStatus} onNavigate={handleNavigate} />
       <div className="mb-8">
         <h1 className="text-3xl font-bold text-gray-900 mb-2">{__('Tools', 'supercharger')}</h1>
         <p className="text-gray-600">{__('Utilities and maintenance tools for your AI features', 'supercharger')}</p>
       </div>
 
-      <div className="flex gap-2 mb-6">
+      <div className="flex flex-wrap gap-2 mb-6">
         <Button
           variant={activeTab === 'indexing' ? 'default' : 'outline'}
           size="sm"

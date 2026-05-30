@@ -34,7 +34,7 @@ class Vector_Store {
 		$table_name = supercharger_schema()->get_vectors_table_name();
 
 		$embedding_json = wp_json_encode( $embedding );
-		$model          = $metadata['model'] ?? 'text-embedding-3-small';
+		$model          = $metadata['model'] ?? 'text-embedding-3-large';
 		$language       = $metadata['language'] ?? 'en';
 		$chunk_index    = $metadata['chunk_index'] ?? 0;
 		$total_chunks   = $metadata['total_chunks'] ?? 1;
@@ -218,9 +218,10 @@ class Vector_Store {
 	 * @param int          $limit Maximum number of results.
 	 * @param array<int>   $exclude_post_ids Post IDs to exclude.
 	 * @param string       $post_type Post type filter.
+	 * @param string       $language Language filter (empty = any language).
 	 * @return array<array<string, mixed>> Similar vectors with similarity scores.
 	 */
-	public function find_similar_vectors( array $query_vector, int $limit = 10, array $exclude_post_ids = array(), string $post_type = '' ): array {
+	public function find_similar_vectors( array $query_vector, int $limit = 10, array $exclude_post_ids = array(), string $post_type = '', string $language = '' ): array {
 		$table_name = supercharger_schema()->get_vectors_table_name();
 
 		// Build WHERE clause.
@@ -237,6 +238,11 @@ class Vector_Store {
 		if ( ! empty( $post_type ) ) {
 			$where_conditions[] = 'post_type = %s';
 			$prepare_values[]   = $post_type;
+		}
+
+		if ( '' !== $language ) {
+			$where_conditions[] = 'language = %s';
+			$prepare_values[]   = $language;
 		}
 
 		$where_clause = ! empty( $where_conditions ) ? 'WHERE ' . implode( ' AND ', $where_conditions ) : '';

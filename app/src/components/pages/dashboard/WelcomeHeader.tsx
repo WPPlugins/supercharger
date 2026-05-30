@@ -27,11 +27,11 @@ export function WelcomeHeader({ onNavigate }: WelcomeHeaderProps) {
     <div className="mb-8">
       <p className="text-sm text-gray-500 mb-1">{dateString}</p>
       <h1 className="text-3xl font-bold text-gray-900 mb-1">{greeting}</h1>
-      <div className="flex items-center gap-6">
+      <div className="flex flex-col items-start gap-3 md:flex-row md:items-center md:gap-6">
         <p className="text-xl text-gray-900 font-medium">
           {__('How can I help you today?', 'supercharger')}
         </p>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <Button
             variant="default"
             size="sm"

@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-use Supercharger\Core\AI\OpenAI_Client;
+use Supercharger\Core\AI\AI_Provider_Interface;
 use Supercharger\Core\Utils\Paragraph_Helper;
 use WP_Post;
 use WP_Error;
@@ -42,11 +42,11 @@ class Content_Generator {
 	private array $tasks = array();
 
 	/**
-	 * OpenAI client instance.
+	 * AI provider instance.
 	 *
-	 * @var OpenAI_Client|null
+	 * @var AI_Provider_Interface|null
 	 */
-	private ?OpenAI_Client $openai_client = null;
+	private ?AI_Provider_Interface $ai_provider = null;
 
 	/**
 	 * Singleton instance.
@@ -79,15 +79,15 @@ class Content_Generator {
 	}
 
 	/**
-	 * Get OpenAI Client instance.
+	 * Get the active AI provider instance.
 	 *
-	 * @return OpenAI_Client
+	 * @return AI_Provider_Interface
 	 */
-	public function openai_client(): OpenAI_Client {
-		if ( null === $this->openai_client ) {
-			$this->openai_client = new OpenAI_Client();
+	public function ai_provider(): AI_Provider_Interface {
+		if ( null === $this->ai_provider ) {
+			$this->ai_provider = supercharger_ai_provider();
 		}
-		return $this->openai_client;
+		return $this->ai_provider;
 	}
 
 	/**
@@ -520,13 +520,13 @@ class Content_Generator {
 
 			// Get options from global API settings.
 			$options = array(
-				'model' => supercharger_get_setting( 'api_llm_model', 'gpt-4.1-mini' ),
+				'model' => $this->ai_provider()->get_default_model(),
 				'tasks' => $tasks, // Pass tasks for dummy response generation.
 				'post'  => $post,  // Pass post for dummy response generation.
 			);
 
 			// Make API request.
-			$response = $this->openai_client()->make_chat_completion( $messages, $options );
+			$response = $this->ai_provider()->make_chat_completion( $messages, $options );
 
 			if ( is_wp_error( $response ) ) {
 				throw new \Exception( $response->get_error_message() );
@@ -539,10 +539,12 @@ class Content_Generator {
 				throw new \Exception( 'Empty response from API' );
 			}
 
-			// Parse JSON response.
-			$parsed_content = json_decode( $content, true );
+			// Parse JSON response. Some providers (e.g. routed OpenRouter models)
+			// wrap the JSON in a ```json ... ``` code fence; strip it first.
+			$json_content   = preg_replace( '/^\s*```(?:json)?\s*|\s*```\s*$/', '', $content );
+			$parsed_content = json_decode( $json_content, true );
 
-			if ( json_last_error() !== JSON_ERROR_NONE ) {
+			if ( json_last_error() !== JSON_ERROR_NONE || ! is_array( $parsed_content ) ) {
 				supercharger_log_error(
 					'Failed to parse JSON response from AI: ' . json_last_error_msg(),
 					'content_generation',
@@ -554,6 +556,7 @@ class Content_Generator {
 						'raw_response' => substr( $content, 0, 500 ),
 					)
 				);
+				throw new \Exception( 'Invalid JSON response from AI provider' );
 			}
 
 			// Normalize keys: remove escaped slashes from JSON keys.
@@ -565,6 +568,13 @@ class Content_Generator {
 				$normalized_content[ $normalized_key ] = $value;
 			}
 			$parsed_content = $normalized_content;
+
+			// Persist the AI-detected article language so indexing/recommendations can
+			// reuse it without a separate API call (it rides along with generation).
+			$detected_language = isset( $parsed_content['language'] ) ? strtolower( substr( (string) $parsed_content['language'], 0, 2 ) ) : '';
+			if ( 1 === preg_match( '/^[a-z]{2}$/', $detected_language ) ) {
+				update_post_meta( $post->ID, '_supercharger_content_language', $detected_language );
+			}
 
 			supercharger_log_debug(
 				"Parsed JSON response from AI for post {$post->ID}",
@@ -810,6 +820,10 @@ class Content_Generator {
 		foreach ( array_keys( $task_prompts ) as $task_key ) {
 			$example_response[ $task_key ] = 'your generated content here';
 		}
+
+		// Top-level language key the AI fills with the detected article language code.
+		$example_response['language'] = 'en';
+
 		$example_json = wp_json_encode( $example_response, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE );
 
 		// Get content with filters applied, but without SUPERCHARGER modules.
@@ -821,12 +835,12 @@ class Content_Generator {
 		$content = call_user_func( 'apply_filters', 'the_content', $post->post_content );
 		$this->restore_supercharger_hooks( 'the_content', $removed_hooks );
 
-		$model = supercharger_get_setting( 'api_llm_model', 'gpt-4.1-mini' );
+		$model = $this->ai_provider()->get_default_model();
 
-		$max_tokens = $this->openai_client()->get_model_token_limit( $model );
+		$max_tokens = $this->ai_provider()->get_model_token_limit( $model );
 
-		$structure_tokens = $this->openai_client()->estimate_token_count( $basic_prompt . $tasks_json );
-		$output_tokens    = $this->openai_client()->estimate_max_output_tokens(
+		$structure_tokens = $this->ai_provider()->estimate_token_count( $basic_prompt . $tasks_json );
+		$output_tokens    = $this->ai_provider()->estimate_max_output_tokens(
 			$model,
 			0,
 			array(
@@ -840,13 +854,13 @@ class Content_Generator {
 		$content_token_budget = (int) ( ( $max_tokens - $reserved_tokens ) * 0.8 );
 
 		// Truncate content if needed using universal method.
-		$content = $this->openai_client()->truncate_content( $content, $content_token_budget, 'generation' );
+		$content = $this->ai_provider()->truncate_content( $content, $content_token_budget, 'generation' );
 
 		// Annotate elements with stable hashes so downstream tasks can reference them reliably.
 		$content = \Supercharger\Core\Utils\HTML_Element_Helper::add_hash_attribute_to_elements( $content, array( 'p', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'blockquote' ), 'data-ai-hash' );
 
 		// Build strong language instructions (AI will detect the language).
-		$language_instruction = 'CRITICAL - LANGUAGE REQUIREMENT:[BR]First, carefully detect the exact language of the article content above (English, Spanish, German, Chinese, Russian, Ukrainian, etc.). Then generate ALL your responses in that EXACT same language. This is a strict requirement - do NOT use any other language. Do NOT translate. Every single word in your generated content must be in the same language as the original article.';
+		$language_instruction = 'CRITICAL - LANGUAGE REQUIREMENT:[BR]First, carefully detect the exact language of the article content above (English, Spanish, German, Chinese, Russian, Ukrainian, etc.). Then generate ALL your responses in that EXACT same language. This is a strict requirement - do NOT use any other language. Do NOT translate. Every single word in your generated content must be in the same language as the original article.[BR]Also add a top-level "language" key to the JSON set to the detected article language as an ISO 639-1 two-letter code (e.g. en, ru, ja, de).';
 		$language_reminder    = 'ALL generated content MUST be in the EXACT same language as the original article';
 		$language_critical    = 'CRITICAL: Detect the article language precisely and generate ALL content ONLY in that language. Using a different language is an error.';
 

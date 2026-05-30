@@ -34,6 +34,7 @@ export function Settings() {
   const [activeTab, setActiveTab] = useState<SettingsTab>(tabFromUrl || '');
   const [validationErrors, setValidationErrors] = useState<ValidationErrors>({});
   const [hasChanges, setHasChanges] = useState(false);
+  const [showReindexConfirm, setShowReindexConfirm] = useState(false);
   const { toast } = useToast();
 
   const fieldMap = useMemo(() => (schema?.fields ? buildFieldMapFromTabs(schema.fields) : null), [schema]);
@@ -93,7 +94,7 @@ export function Settings() {
     return normalizeValuesForSave(v, fieldMap);
   };
 
-  const handleSave = async () => {
+  const performSave = async () => {
     try {
       const transformedSettings = transformSettingsForSave(values);
       const result = await updateSettings(transformedSettings).unwrap();
@@ -147,6 +148,21 @@ export function Settings() {
         variant: 'destructive',
       });
     }
+  };
+
+  const handleSave = async () => {
+    // Changing the embedding model invalidates existing embeddings (dimension
+    // mismatch breaks search). Confirm the clear + re-index before saving.
+    const embeddingChanged =
+      originalValues.api_embedding_model !== undefined &&
+      values.api_embedding_model !== originalValues.api_embedding_model;
+
+    if (embeddingChanged) {
+      setShowReindexConfirm(true);
+      return;
+    }
+
+    await performSave();
   };
 
   const handleFieldChange = (fieldKey: string, value: any) => {
@@ -242,11 +258,11 @@ export function Settings() {
           <h1 className="text-3xl font-bold text-gray-900 mb-2">{__('Settings', 'supercharger')}</h1>
           <p className="text-gray-600">{__('Configure your Supercharger plugin', 'supercharger')}</p>
         </div>
-        <div className="flex gap-8">
-          <div className="w-64 flex-shrink-0">
+        <div className="flex flex-col md:flex-row gap-8">
+          <div className="w-full md:w-64 md:flex-shrink-0">
             <Skeleton className="h-64 w-full" />
           </div>
-          <div className="flex-1">
+          <div className="flex-1 min-w-0">
             <Skeleton className="h-96 w-full" />
           </div>
         </div>
@@ -261,10 +277,10 @@ export function Settings() {
         <p className="text-gray-600">{__('Configure your Supercharger plugin', 'supercharger')}</p>
       </div>
 
-      <div className="flex gap-8">
+      <div className="flex flex-col md:flex-row gap-8">
         <SidebarTabs activeTab={activeTab} onChange={setActiveTab} dynamicTabs={dynamicTabs} />
 
-        <div className="flex-1">
+        <div className="flex-1 min-w-0">
           <Card className="p-6">
             {activeTab && (
               <>
@@ -307,6 +323,23 @@ export function Settings() {
                           <AlertDialogFooter>
                             <AlertDialogCancel>{__('Cancel', 'supercharger')}</AlertDialogCancel>
                             <AlertDialogAction onClick={handleReset}>{__('Reset Changes', 'supercharger')}</AlertDialogAction>
+                          </AlertDialogFooter>
+                        </AlertDialogContent>
+                      </AlertDialog>
+
+                      <AlertDialog open={showReindexConfirm} onOpenChange={setShowReindexConfirm}>
+                        <AlertDialogContent>
+                          <AlertDialogHeader>
+                            <AlertDialogTitle>{__('Re-index required', 'supercharger')}</AlertDialogTitle>
+                            <AlertDialogDescription>
+                              {__('Changing the embedding model makes existing embeddings incompatible. Saving will clear them and re-index your content. Continue?', 'supercharger')}
+                            </AlertDialogDescription>
+                          </AlertDialogHeader>
+                          <AlertDialogFooter>
+                            <AlertDialogCancel>{__('Cancel', 'supercharger')}</AlertDialogCancel>
+                            <AlertDialogAction onClick={() => { setShowReindexConfirm(false); performSave(); }}>
+                              {__('Clear & re-index', 'supercharger')}
+                            </AlertDialogAction>
                           </AlertDialogFooter>
                         </AlertDialogContent>
                       </AlertDialog>

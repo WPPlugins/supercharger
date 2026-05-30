@@ -180,7 +180,7 @@ export function AIStatsCard({ className }: AIStatsCardProps) {
             className="flex items-center gap-2 text-amber-600 bg-amber-50 p-2 rounded-md hover:bg-amber-100 transition-colors cursor-pointer"
           >
             <AlertCircle className="w-4 h-4" />
-            <span className="text-xs">{__('OpenAI API not configured', 'supercharger')}</span>
+            <span className="text-xs">{__('AI provider not configured', 'supercharger')}</span>
           </div>
         )}
       </CardContent>

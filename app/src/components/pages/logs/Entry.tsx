@@ -22,9 +22,9 @@ export function LogEntryComponent({ log }: LogEntryComponentProps) {
       <div className="flex items-start gap-3">
         <div className="flex-shrink-0 mt-1">{LOG_LEVEL_ICONS[log.level]}</div>
         <div className="flex-1 min-w-0">
-          <div className="flex items-start justify-between gap-4">
-            <div className="flex-1">
-              <div className="flex items-center gap-2 mb-1">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+            <div className="flex-1 min-w-0">
+              <div className="flex flex-wrap items-center gap-2 mb-1">
                 <Badge className={LOG_LEVEL_COLORS[log.level as keyof typeof LOG_LEVEL_COLORS]}>{log.level}</Badge>
                 <span className="text-sm font-medium">{log.component}</span>
                 {log.module && (
@@ -48,7 +48,7 @@ export function LogEntryComponent({ log }: LogEntryComponentProps) {
                 </details>
               )}
             </div>
-            <div className="text-xs text-muted-foreground text-right">
+            <div className="text-xs text-muted-foreground text-left sm:text-right shrink-0">
               <div>{formatTimestamp(log.timestamp)}</div>
               {log.ip_address && <div className="mt-1">{log.ip_address}</div>}
             </div>

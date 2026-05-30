@@ -4,7 +4,7 @@ Contributors: codesupplyco
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,7 +72,7 @@ The free version includes **AI Paragraph Highlights**, **AI Quote Puller**, **AI
 
 = Your AI, your rules =
 
-Supercharger AI uses your own OpenAI API key. Nothing runs until you connect your key and choose which modules to activate. Content is generated in the background and served pre-rendered to visitors, so your front-end stays fast.
+Supercharger AI uses your own AI provider key — OpenAI, Anthropic, DeepSeek or OpenRouter. Nothing runs until you connect your key and choose which modules to activate. Content is generated in the background and served pre-rendered to visitors, so your front-end stays fast.
 
 = Built by a Power Elite author =
 
@@ -82,14 +82,14 @@ Supercharger AI is developed by [Code Supply Co.](https://codesupply.co), a Powe
 
 1. Install Supercharger from **Plugins → Add New**, or upload the plugin ZIP via **Plugins → Add New → Upload Plugin**.
 2. Activate the plugin through the **Plugins** menu in WordPress.
-3. Go to **Supercharger → Settings** and add your OpenAI API key.
+3. Go to **Supercharger → Settings**, choose your AI provider and add its API key.
 4. Enable the modules you want and let Supercharger generate enhancements in the background.
 
 == Frequently Asked Questions ==
 
-= Do I need an OpenAI API key? =
+= Do I need an API key? =
 
-Yes. Supercharger connects to OpenAI on your behalf using a key you provide in the plugin settings, so you stay in control of usage and billing. See the External services section below for what is sent and when.
+Yes. Supercharger connects to your chosen AI provider (OpenAI, Anthropic, DeepSeek or OpenRouter) using a key you provide in the plugin settings, so you stay in control of usage and billing. Semantic indexing (embeddings) always uses OpenAI. See the External services section below for what is sent and when.
 
 = Does Supercharger slow down my site? =
 
@@ -109,9 +109,14 @@ The complete source code and build instructions are available in the [public Git
 
 == External services ==
 
-= OpenAI API =
+= AI provider API =
 
-Generates the AI content the modules display. When you run generation or indexing, the post content and metadata, the active prompt, and your OpenAI model and API key are sent to OpenAI. Provided by OpenAI, L.L.C. — [terms](https://openai.com/policies/terms-of-use/), [privacy](https://openai.com/policies/privacy-policy/).
+Generates the AI content the modules display. When you run generation, the post content and metadata, the active prompt, and your selected model and API key are sent to the AI provider you choose in Settings. Semantic indexing (embeddings) always uses OpenAI. Configure one generation provider:
+
+* OpenAI, L.L.C. — [terms](https://openai.com/policies/terms-of-use/), [privacy](https://openai.com/policies/privacy-policy/)
+* Anthropic, PBC (Claude) — [terms](https://www.anthropic.com/legal/commercial-terms), [privacy](https://www.anthropic.com/legal/privacy)
+* DeepSeek — [terms](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), [privacy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html)
+* OpenRouter — [terms](https://openrouter.ai/terms), [privacy](https://openrouter.ai/privacy)
 
 = Google Fonts =
 
@@ -126,6 +131,13 @@ When a module uses a Google-hosted font, the visitor's browser loads it directly
 5. Visual design tools for fonts, colors, shadows and presets.
 
 == Changelog ==
+
+= 1.0.1 =
+* Choose your AI generation provider — OpenAI, Anthropic (Claude), DeepSeek or OpenRouter — each with current models. Semantic indexing (embeddings) continues to use OpenAI.
+* Combined daily spending limit and usage tracking across all providers.
+* Added translations: German (de_DE), Spanish (es_ES), French (fr_FR), Russian (ru_RU).
+* Regenerated and updated the .pot template file.
+* Improved the responsive layout of the admin screens (settings, dashboard, logs, statistics and the module dialog) on tablet and mobile.
 
 = 1.0.0 =
 * Initial release.

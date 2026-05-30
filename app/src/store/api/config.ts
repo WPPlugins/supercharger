@@ -5,6 +5,10 @@ export interface AppConfig {
   hasApiKey: boolean;
   license: 'free' | 'pro';
   openaiStatus: 'connected' | 'not_configured' | 'error';
+  providerId: string;
+  providerName: string;
+  providerStatus: 'connected' | 'not_configured' | 'error';
+  embeddingStatus: 'connected' | 'not_configured' | 'error';
   /** Whether the Supercharger Pro plugin is installed and active. */
   hasPro: boolean;
 }
@@ -23,6 +27,10 @@ export const configApi = createApi({
           hasApiKey: data.hasApiKey ?? false,
           license: data.license ?? 'free',
           openaiStatus: data.openaiStatus ?? 'not_configured',
+          providerId: data.providerId ?? 'openai',
+          providerName: data.providerName ?? 'OpenAI',
+          providerStatus: data.providerStatus ?? 'not_configured',
+          embeddingStatus: data.embeddingStatus ?? 'not_configured',
           hasPro: data.hasPro === true,
         };
       },

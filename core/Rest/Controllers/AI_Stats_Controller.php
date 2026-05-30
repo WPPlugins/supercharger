@@ -9,7 +9,6 @@ declare(strict_types=1);
 
 namespace Supercharger\Core\Rest\Controllers;
 
-use Supercharger\Core\AI\OpenAI_Client;
 use Supercharger\Core\Rest\Abstract_Controller;
 use WP_REST_Request;
 use WP_REST_Response;
@@ -51,15 +50,9 @@ class AI_Stats_Controller extends Abstract_Controller {
 	 */
 	public function get_ai_stats( WP_REST_Request $request ): WP_REST_Response {
 		try {
-			$openai_client = new OpenAI_Client();
-
-			// Get current usage stats.
-			$usage_stats = $openai_client->get_usage_stats();
-
-			// Get daily limit from settings.
-			$daily_limit = (float) supercharger_get_setting( 'api_daily_limit', 10.0 );
-
-			// Ensure cost is a float and handle precision issues.
+			// Get combined usage totals across all providers.
+			$usage_stats  = supercharger_ai_usage_today();
+			$daily_limit  = (float) supercharger_get_setting( 'api_daily_limit', 10.0 );
 			$current_cost = (float) ( $usage_stats['estimated_cost'] ?? 0.0 );
 
 			// Calculate usage percentage.
@@ -75,7 +68,7 @@ class AI_Stats_Controller extends Abstract_Controller {
 				'chatRequests'      => $usage_stats['chat_requests'],
 				'totalTokens'       => $usage_stats['embedding_tokens'] + $usage_stats['chat_tokens'],
 				'status'            => $this->get_usage_status( $usage_percentage ),
-				'isConfigured'      => $openai_client->is_configured(),
+				'isConfigured'      => supercharger_ai_provider()->is_configured(),
 				'isDryRunMode'      => (bool) supercharger_get_setting( 'api_dry_run_mode', false ),
 			);
 

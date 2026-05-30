@@ -29,9 +29,9 @@ interface LogsHeaderProps {
 
 export function LogsHeader({ isLoading, onRefresh, onClearAll, onExport, isExporting = false }: LogsHeaderProps) {
   return (
-    <div className="flex justify-between items-center">
+    <div className="flex flex-col items-start gap-3 md:flex-row md:justify-between md:items-center">
       <h1 className="text-3xl font-bold">{__('Logs', 'supercharger')}</h1>
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2">
         <Button variant="outline" size="sm" onClick={onRefresh} disabled={isLoading}>
           <RefreshCw className={`h-4 w-4 mr-2 ${isLoading ? 'animate-spin' : ''}`} />
           {__('Refresh', 'supercharger')}

@@ -33,7 +33,7 @@ export function FiltersBar({
 }: FiltersBarProps) {
   return (
     <div className="mb-6 flex flex-col sm:flex-row gap-4 justify-between">
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2">
         {categories.map(category => (
           <Button
             key={category}

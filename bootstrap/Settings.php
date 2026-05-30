@@ -90,14 +90,14 @@ class Settings {
 			// API Integration tab.
 			'api'              => array(
 				'title'       => __( 'API Integration', 'supercharger' ),
-				'description' => __( 'Configure API settings for OpenAI and other services.', 'supercharger' ),
+				'description' => __( 'Configure your AI provider and API settings.', 'supercharger' ),
 				'fields'      => array(
 					'api_openai_key'       => array(
 						'type'              => 'textarea-password',
 						'title'             => __( 'OpenAI API Key', 'supercharger' ),
 						'placeholder'       => __( 'Enter your OpenAI API Key (sk-...)', 'supercharger' ),
 						'help'              => __( 'Your OpenAI API key is used to authenticate requests to OpenAI services.', 'supercharger' ),
-						'desc'              => __( 'Get your API key from OpenAI platform settings.', 'supercharger' ),
+						'desc'              => __( 'Get your API key from OpenAI platform settings. Used for chat generation when OpenAI is your provider, and always for semantic indexing (embeddings).', 'supercharger' ),
 						'default'           => '',
 						'attributes'        => array(
 							'rows'        => 3,
@@ -113,12 +113,12 @@ class Settings {
 					'api_embedding_model'  => array(
 						'type'              => 'select',
 						'title'             => __( 'Embedding Model', 'supercharger' ),
-						'help'              => __( 'Choose the embedding model for content vectorization.', 'supercharger' ),
-						'desc'              => __( 'Small model is recommended for most use cases. Large model provides higher accuracy but costs more.', 'supercharger' ),
-						'default'           => 'text-embedding-3-small',
+						'help'              => __( 'Embedding model for content vectorization. Embeddings always use OpenAI.', 'supercharger' ),
+						'desc'              => __( 'Large is the default for best accuracy. Small is cheaper and uses half the storage. Changing this requires re-indexing existing content.', 'supercharger' ),
+						'default'           => 'text-embedding-3-large',
 						'choices'           => array(
-							'text-embedding-3-small' => esc_html__( 'text-embedding-3-small (Recommended)', 'supercharger' ),
-							'text-embedding-3-large' => esc_html__( 'text-embedding-3-large (Higher accuracy)', 'supercharger' ),
+							'text-embedding-3-large' => esc_html__( 'text-embedding-3-large (Recommended)', 'supercharger' ),
+							'text-embedding-3-small' => esc_html__( 'text-embedding-3-small (Lower cost)', 'supercharger' ),
 							'text-embedding-ada-002' => esc_html__( 'text-embedding-ada-002 (Legacy)', 'supercharger' ),
 						),
 						'sanitize_callback' => 'sanitize_text_field',
@@ -130,30 +130,169 @@ class Settings {
 							),
 						),
 					),
+					'api_provider'         => array(
+						'type'              => 'select',
+						'title'             => __( 'Generation Provider', 'supercharger' ),
+						'help'              => __( 'Provider used for content generation. Embeddings (semantic indexing) always use OpenAI, configured above.', 'supercharger' ),
+						'default'           => 'openai',
+						'choices'           => array(
+							'openai'     => esc_html__( 'OpenAI', 'supercharger' ),
+							'anthropic'  => esc_html__( 'Anthropic (Claude)', 'supercharger' ),
+							'deepseek'   => esc_html__( 'DeepSeek', 'supercharger' ),
+							'openrouter' => esc_html__( 'OpenRouter', 'supercharger' ),
+						),
+						'sanitize_callback' => 'sanitize_text_field',
+					),
+					'api_anthropic_key'    => array(
+						'type'              => 'textarea-password',
+						'title'             => __( 'Anthropic API Key', 'supercharger' ),
+						'placeholder'       => __( 'sk-ant-...', 'supercharger' ),
+						'help'              => __( 'Used to authenticate requests to Anthropic (Claude).', 'supercharger' ),
+						'default'           => '',
+						'attributes'        => array(
+							'rows'        => 3,
+							'show_toggle' => true,
+						),
+						'sanitize_callback' => 'sanitize_text_field',
+						'validation'        => array(
+							'required' => false,
+							'pattern'  => '/^sk-ant-[a-zA-Z0-9_-]{20,}$/',
+							'message'  => __( 'Enter a valid Anthropic key starting with "sk-ant-"', 'supercharger' ),
+						),
+						'conditional_logic' => array(
+							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'anthropic',
+							),
+						),
+					),
+					'api_deepseek_key'     => array(
+						'type'              => 'textarea-password',
+						'title'             => __( 'DeepSeek API Key', 'supercharger' ),
+						'placeholder'       => __( 'sk-...', 'supercharger' ),
+						'help'              => __( 'Used to authenticate requests to DeepSeek.', 'supercharger' ),
+						'default'           => '',
+						'attributes'        => array(
+							'rows'        => 3,
+							'show_toggle' => true,
+						),
+						'sanitize_callback' => 'sanitize_text_field',
+						'validation'        => array(
+							'required' => false,
+							'pattern'  => '/^sk-[a-zA-Z0-9_-]{20,}$/',
+							'message'  => __( 'Enter a valid DeepSeek key starting with "sk-"', 'supercharger' ),
+						),
+						'conditional_logic' => array(
+							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'deepseek',
+							),
+						),
+					),
+					'api_openrouter_key'   => array(
+						'type'              => 'textarea-password',
+						'title'             => __( 'OpenRouter API Key', 'supercharger' ),
+						'placeholder'       => __( 'sk-or-...', 'supercharger' ),
+						'help'              => __( 'Used to authenticate requests to OpenRouter.', 'supercharger' ),
+						'default'           => '',
+						'attributes'        => array(
+							'rows'        => 3,
+							'show_toggle' => true,
+						),
+						'sanitize_callback' => 'sanitize_text_field',
+						'validation'        => array(
+							'required' => false,
+							'pattern'  => '/^sk-or-[a-zA-Z0-9_-]{20,}$/',
+							'message'  => __( 'Enter a valid OpenRouter key starting with "sk-or-"', 'supercharger' ),
+						),
+						'conditional_logic' => array(
+							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'openrouter',
+							),
+						),
+					),
 					'api_llm_model'        => array(
 						'type'              => 'select',
-						'title'             => __( 'LLM Model', 'supercharger' ),
-						'help'              => __( 'Choose the language model. Prices: input/output per 1M tokens.', 'supercharger' ),
+						'title'             => __( 'OpenAI Model', 'supercharger' ),
+						'help'              => __( 'Choose the OpenAI model. Prices: input/output per 1M tokens.', 'supercharger' ),
 						'default'           => 'gpt-4.1-mini',
 						'choices'           => array(
-							// GPT-5 Series (Latest).
-							'gpt-5'        => esc_html__( 'GPT-5 ($1.25/$10)', 'supercharger' ),
-							'gpt-5-mini'   => esc_html__( 'GPT-5 Mini ($0.25/$2)', 'supercharger' ),
-							'gpt-5-nano'   => esc_html__( 'GPT-5 Nano ($0.05/$0.40)', 'supercharger' ),
+							// GPT-5.5 / GPT-5.4 Series (Latest).
+							'gpt-5.5'      => esc_html__( 'GPT-5.5 ($5/$30)', 'supercharger' ),
+							'gpt-5.4'      => esc_html__( 'GPT-5.4 ($2.50/$15)', 'supercharger' ),
+							'gpt-5.4-mini' => esc_html__( 'GPT-5.4 Mini ($0.75/$4.50)', 'supercharger' ),
+							'gpt-5.4-nano' => esc_html__( 'GPT-5.4 Nano ($0.20/$1.25)', 'supercharger' ),
 							// GPT-4.1 Series (Recommended).
 							'gpt-4.1'      => esc_html__( 'GPT-4.1 ($2/$8)', 'supercharger' ),
 							'gpt-4.1-mini' => esc_html__( 'GPT-4.1 Mini - Recommended ($0.40/$1.60)', 'supercharger' ),
 							'gpt-4.1-nano' => esc_html__( 'GPT-4.1 Nano ($0.10/$0.40)', 'supercharger' ),
-							// GPT-4o Series.
-							'gpt-4o-mini'  => esc_html__( 'GPT-4o Mini ($0.15/$0.60)', 'supercharger' ),
-							'o4-mini'      => esc_html__( 'o4 Mini - Reasoning ($1.10/$4.40)', 'supercharger' ),
 						),
 						'sanitize_callback' => 'sanitize_text_field',
 						'conditional_logic' => array(
 							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'openai',
+							),
+							array(
 								'setting'  => 'api_openai_key',
 								'operator' => '!=',
 								'value'    => '',
+							),
+						),
+					),
+					'api_anthropic_model'  => array(
+						'type'              => 'select',
+						'title'             => __( 'Anthropic Model', 'supercharger' ),
+						'help'              => __( 'Choose the Claude model. Prices: input/output per 1M tokens.', 'supercharger' ),
+						'default'           => 'claude-haiku-4-5',
+						'choices'           => array(
+							'claude-haiku-4-5'  => esc_html__( 'Claude Haiku 4.5 ($1/$5)', 'supercharger' ),
+							'claude-sonnet-4-6' => esc_html__( 'Claude Sonnet 4.6 ($3/$15)', 'supercharger' ),
+						),
+						'sanitize_callback' => 'sanitize_text_field',
+						'conditional_logic' => array(
+							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'anthropic',
+							),
+						),
+					),
+					'api_deepseek_model'   => array(
+						'type'              => 'select',
+						'title'             => __( 'DeepSeek Model', 'supercharger' ),
+						'help'              => __( 'Choose the DeepSeek model. Prices: input/output per 1M tokens.', 'supercharger' ),
+						'default'           => 'deepseek-v4-flash',
+						'choices'           => array(
+							'deepseek-v4-flash' => esc_html__( 'DeepSeek V4 Flash ($0.14/$0.28)', 'supercharger' ),
+							'deepseek-v4-pro'   => esc_html__( 'DeepSeek V4 Pro ($1.74/$3.48)', 'supercharger' ),
+						),
+						'sanitize_callback' => 'sanitize_text_field',
+						'conditional_logic' => array(
+							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'deepseek',
+							),
+						),
+					),
+					'api_openrouter_model' => array(
+						'type'              => 'text',
+						'title'             => __( 'OpenRouter Model', 'supercharger' ),
+						'help'              => __( 'Model slug, e.g. anthropic/claude-sonnet-4.6 or openai/gpt-4.1-mini. See openrouter.ai/models.', 'supercharger' ),
+						'placeholder'       => 'anthropic/claude-sonnet-4.6',
+						'default'           => '',
+						'sanitize_callback' => 'sanitize_text_field',
+						'conditional_logic' => array(
+							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'openrouter',
 							),
 						),
 					),
@@ -171,6 +310,11 @@ class Settings {
 						'sanitize_callback' => 'sanitize_text_field',
 						'conditional_logic' => array(
 							array(
+								'setting'  => 'api_provider',
+								'operator' => '==',
+								'value'    => 'openai',
+							),
+							array(
 								'setting'  => 'api_openai_key',
 								'operator' => '!=',
 								'value'    => '',
@@ -178,14 +322,14 @@ class Settings {
 							array(
 								'setting'  => 'api_llm_model',
 								'operator' => 'in',
-								'value'    => array( 'gpt-5', 'gpt-5-mini', 'gpt-5-nano', 'gpt-4.1-nano' ),
+								'value'    => array( 'gpt-5.5', 'gpt-5.4', 'gpt-5.4-mini', 'gpt-5.4-nano', 'gpt-4.1-nano' ),
 							),
 						),
 					),
 					'api_daily_limit'      => array(
 						'type'              => 'number',
 						'title'             => __( 'Daily Spending Limit ($)', 'supercharger' ),
-						'help'              => __( 'Maximum daily spending on OpenAI API calls to prevent unexpected charges.', 'supercharger' ),
+						'help'              => __( 'Maximum daily spending on AI API calls across all providers to prevent unexpected charges.', 'supercharger' ),
 						'placeholder'       => '10.00',
 						'attributes'        => array(
 							'step' => '0.1',
@@ -203,13 +347,8 @@ class Settings {
 							'max'      => 1000.0,
 							'message'  => __( 'Daily limit must be between $0.0001 and $1000.00', 'supercharger' ),
 						),
-						'conditional_logic' => array(
-							array(
-								'setting'  => 'api_openai_key',
-								'operator' => '!=',
-								'value'    => '',
-							),
-						),
+						// Always visible: the spending limit applies across every provider
+						// and the conditional-logic evaluator does not support OR over keys.
 					),
 					'api_dry_run_mode'     => array(
 						'type'              => 'toggle',

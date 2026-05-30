@@ -345,9 +345,9 @@ export function ContentGenerationSection({ moduleSlug }: ContentGenerationSectio
     return (
       <Card className="p-6 bg-white rounded-lg border border-gray-200 shadow-sm">
         <div className="space-y-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-base font-medium">{__('Content Generation', 'supercharger')}</h3>
-            <div className="flex gap-2">
+            <div className="flex flex-wrap gap-2">
               {!isRunning ? (
                 <>
                   <DropdownMenu>

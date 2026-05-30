@@ -9,6 +9,10 @@ declare(strict_types=1);
 
 namespace Supercharger\CLI;
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 use WP_CLI;
 use Supercharger\Bootstrap\Plugin;
 

@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-use Supercharger\Core\AI\OpenAI_Client;
+use Supercharger\Core\AI\AI_Provider_Interface;
 
 use WP_Post;
 use WP_Error;
@@ -56,11 +56,11 @@ class Indexing {
 	private ?Content_Processor $processor = null;
 
 	/**
-	 * OpenAI Client instance.
+	 * Embedding provider instance.
 	 *
-	 * @var OpenAI_Client|null
+	 * @var AI_Provider_Interface|null
 	 */
-	private ?OpenAI_Client $openai_client = null;
+	private ?AI_Provider_Interface $embedding_provider = null;
 
 	/**
 	 * Singleton instance.
@@ -105,15 +105,15 @@ class Indexing {
 	}
 
 	/**
-	 * Get OpenAI Client instance.
+	 * Get the embedding provider instance.
 	 *
-	 * @return OpenAI_Client
+	 * @return AI_Provider_Interface
 	 */
-	public function openai_client(): OpenAI_Client {
-		if ( null === $this->openai_client ) {
-			$this->openai_client = new OpenAI_Client();
+	public function embedding_provider(): AI_Provider_Interface {
+		if ( null === $this->embedding_provider ) {
+			$this->embedding_provider = supercharger_embedding_provider();
 		}
-		return $this->openai_client;
+		return $this->embedding_provider;
 	}
 
 	/**
@@ -515,7 +515,7 @@ class Indexing {
 					'total_chunks' => count( $chunks ),
 					'token_count'  => $chunk['token_count'],
 					'language'     => $this->processor()->get_content_language( $post ),
-					'model'        => supercharger_get_setting( 'api_embedding_model', 'text-embedding-3-small' ),
+					'model'        => supercharger_get_setting( 'api_embedding_model', 'text-embedding-3-large' ),
 				);
 
 				$result = supercharger_db()->vector_store()->store_vector(
@@ -1286,7 +1286,7 @@ class Indexing {
 	 */
 	private function generate_embedding( string $content ): array|false|WP_Error {
 		try {
-			$embedding = $this->openai_client()->make_embedding( $content );
+			$embedding = $this->embedding_provider()->make_embedding( $content );
 
 			if ( is_wp_error( $embedding ) ) {
 				return $embedding;
@@ -1439,6 +1439,7 @@ class Indexing {
 	/**
 	 * Handle settings save event.
 	 *
+	 * @param array<string, mixed> $new_settings Submitted settings key/value pairs.
 	 * @return void
 	 */
 	public function on_settings_saved( array $new_settings = array() ): void {
@@ -1452,6 +1453,57 @@ class Indexing {
 		if ( $cron_changed ) {
 			$this->setup_cron();
 		}
+
+		// If the embedding model changed, existing vectors are stale (a different
+		// model/dimension breaks similarity search). Clear them and queue a re-index.
+		if ( array_key_exists( 'api_embedding_model', $new_settings ) ) {
+			$this->reindex_if_embedding_model_changed();
+		}
+	}
+
+	/**
+	 * Clear stale vectors and queue a re-index when the embedding model changes.
+	 *
+	 * Vectors record the model that produced them; once the active model differs,
+	 * the stored vectors are incompatible (mixed dimensions corrupt search), so the
+	 * whole index is cleared and re-indexing is kicked off.
+	 *
+	 * @return int Number of stale vectors cleared (0 if no change/nothing to do).
+	 */
+	private function reindex_if_embedding_model_changed(): int {
+		$new_model = (string) supercharger_get_setting( 'api_embedding_model', '' );
+		if ( '' === $new_model ) {
+			return 0;
+		}
+
+		$vectors_table = supercharger_db()->wpdb()->prefix . 'supercharger_vectors';
+
+		// Count vectors produced by any other model.
+		$stale = (int) supercharger_db()->wpdb()->get_var(
+			supercharger_db()->wpdb()->prepare(
+				"SELECT COUNT(*) FROM `{$vectors_table}` WHERE model != %s",
+				$new_model
+			)
+		);
+
+		if ( $stale <= 0 ) {
+			return 0;
+		}
+
+		// Drop the incompatible vectors + index status meta.
+		$this->clear_all_data();
+
+		// Kick off re-indexing soon (the recurring cron, if enabled, continues it).
+		wp_schedule_single_event( time() + 10, $this->get_cron_hook() );
+
+		supercharger_log_info(
+			sprintf( 'Embedding model changed to %s; cleared %d stale vectors and queued re-index.', $new_model, $stale ),
+			'indexing',
+			null,
+			'reindex_on_model_change'
+		);
+
+		return $stale;
 	}
 
 	/**
@@ -1487,6 +1539,12 @@ class Indexing {
 		if ( empty( $query_vector ) ) {
 			return array();
 		}
+
+		// Restrict candidates to the source post's language so multilingual sites
+		// don't mix languages in recommendations. Pass same_language=false to disable.
+		$source_language = (string) ( $current_post_vectors[0]['language'] ?? '' );
+		$match_language  = isset( $args['same_language'] ) ? (bool) $args['same_language'] : true;
+		$language_filter = ( $match_language && '' !== $source_language ) ? $source_language : '';
 
 		// Parse arguments with defaults.
 		$min_similarity     = isset( $args['min_similarity'] ) ? (float) $args['min_similarity'] : 0.25;
@@ -1574,7 +1632,8 @@ class Indexing {
 			$query_vector,
 			$query_args['limit'],
 			$query_args['exclude_post_ids'],
-			implode( ',', $query_args['post_types'] )
+			implode( ',', $query_args['post_types'] ),
+			$language_filter
 		);
 
 		// Group by post_id and take the highest similarity for each post.

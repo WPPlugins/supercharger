@@ -216,7 +216,7 @@ class Schema {
 			`post_type` VARCHAR(20) NOT NULL DEFAULT 'post',
 			`content_hash` VARCHAR(64) NOT NULL,
 			`embedding` LONGTEXT NOT NULL,
-			`model` VARCHAR(50) NOT NULL DEFAULT 'text-embedding-3-small',
+			`model` VARCHAR(50) NOT NULL DEFAULT 'text-embedding-3-large',
 			`language` VARCHAR(10) NOT NULL DEFAULT 'en',
 			`chunk_index` TINYINT UNSIGNED NOT NULL DEFAULT 0,
 			`total_chunks` TINYINT UNSIGNED NOT NULL DEFAULT 1,

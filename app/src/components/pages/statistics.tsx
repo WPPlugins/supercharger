@@ -49,12 +49,14 @@ import { cn } from '@/lib/utils';
 import { useUpgradeAction } from '@/lib/upgrade';
 import { __, sprintf } from '@wordpress/i18n';
 
-const PERIOD_OPTIONS: { value: Period; label: string }[] = [
-  { value: 'today', label: __('Today', 'supercharger') },
-  { value: '7d', label: __('7 Days', 'supercharger') },
-  { value: '30d', label: __('30 Days', 'supercharger') },
-  { value: 'all', label: __('All Time', 'supercharger') },
-];
+function getPeriodOptions(): { value: Period; label: string }[] {
+  return [
+    { value: 'today', label: __('Today', 'supercharger') },
+    { value: '7d', label: __('7 Days', 'supercharger') },
+    { value: '30d', label: __('30 Days', 'supercharger') },
+    { value: 'all', label: __('All Time', 'supercharger') },
+  ];
+}
 
 const chartConfig: ChartConfig = {
   impressions: {
@@ -100,6 +102,7 @@ function getMetricUnit(name: string): string {
 export function Statistics() {
   const [period, setPeriod] = useState<Period>('30d');
   const [selectedModule, setSelectedModule] = useState<string>('');
+  const periodOptions = getPeriodOptions();
 
   const { data: config } = useGetConfigQuery();
   const isProUser = config?.license === 'pro';
@@ -184,13 +187,13 @@ export function Statistics() {
 
   return (
     <div className="page-container">
-      <div className="flex items-center justify-between mb-8">
+      <div className="flex flex-col items-start gap-4 mb-8 sm:flex-row sm:items-center sm:justify-between">
         <div>
           <h1 className="text-3xl font-bold text-gray-900 mb-2">{__('Statistics', 'supercharger')}</h1>
           <p className="text-gray-600">{__('Detailed engagement analytics for your AI modules', 'supercharger')}</p>
         </div>
-        <div className="flex items-center gap-2">
-          {PERIOD_OPTIONS.map(option => (
+        <div className="flex flex-wrap items-center gap-2">
+          {periodOptions.map(option => (
             <Button
               key={option.value}
               variant={period === option.value ? 'default' : 'outline'}

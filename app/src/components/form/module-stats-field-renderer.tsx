@@ -104,7 +104,7 @@ export function ModuleStatsFieldRenderer({ moduleSlug }: ModuleStatsFieldRendere
 
   return (
     <div className="space-y-4">
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className="text-lg font-medium text-gray-900">{__('Engagement Statistics', 'supercharger')}</h3>
         <div className="flex items-center gap-1">
           {PERIOD_OPTIONS.map(option => (
@@ -122,9 +122,9 @@ export function ModuleStatsFieldRenderer({ moduleSlug }: ModuleStatsFieldRendere
         </div>
       </div>
 
-      <div className="flex gap-4">
+      <div className="flex flex-col lg:flex-row gap-4">
         {/* Stats cards - max 150px width, stacked vertically */}
-        <div className="w-[200px] shrink-0 flex flex-col gap-2">
+        <div className="w-full lg:w-[200px] lg:shrink-0 flex flex-col gap-2">
           <StatCard title={__('Impressions', 'supercharger')} value={moduleStats?.impressions || 0} icon={EyeIcon} color="blue" />
           {tracksClicks ? (
             <>
@@ -145,7 +145,7 @@ export function ModuleStatsFieldRenderer({ moduleSlug }: ModuleStatsFieldRendere
         </div>
 
         {/* Chart - takes remaining width */}
-        <div className="flex-1">
+        <div className="flex-1 min-w-0">
           <Card className="p-3 h-full">
             {seriesLoading ? (
               <Skeleton className="h-[140px] w-full" />

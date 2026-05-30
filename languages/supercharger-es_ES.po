@@ -1,0 +1,5443 @@
+# Copyright (C) 2026 Code Supply Co.
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Supercharger AI 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/supercharger\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Spanish <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-05-30T07:59:41+00:00\n"
+"PO-Revision-Date: 2026-05-30T08:00:00+00:00\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: supercharger\n"
+
+#. Plugin Name of the plugin
+#: supercharger.php
+#: bootstrap/Admin.php:91
+#: bootstrap/Admin.php:92
+msgid "Supercharger AI"
+msgstr "Supercharger AI"
+
+#. Plugin URI of the plugin
+#: supercharger.php
+msgid "https://wpsupercharger.com"
+msgstr "https://wpsupercharger.com"
+
+#. Description of the plugin
+#: supercharger.php
+msgid "Ultimate Engagement Toolkit for WordPress."
+msgstr "El kit de herramientas de participación definitivo para WordPress."
+
+#. Author of the plugin
+#: supercharger.php
+msgid "Code Supply Co."
+msgstr "Code Supply Co."
+
+#. Author URI of the plugin
+#: supercharger.php
+msgid "https://codesupply.co"
+msgstr "https://codesupply.co"
+
+#: bootstrap/Admin.php:123
+msgid "You do not have sufficient permissions to access this page."
+msgstr "No tiene permisos suficientes para acceder a esta página."
+
+#. translators: %s: Error message
+#: bootstrap/Plugin.php:438
+#, php-format
+msgid "Supercharger initialization error: %s"
+msgstr "Error de inicialización de Supercharger: %s"
+
+#: bootstrap/Plugin.php:457
+msgid "Supercharger could not be activated due to system requirements not being met."
+msgstr "Supercharger no pudo activarse porque no se cumplieron los requisitos del sistema."
+
+#: bootstrap/Plugin.php:458
+#: bootstrap/Plugin.php:469
+msgid "Plugin Activation Error"
+msgstr "Error de activación del plugin"
+
+#: bootstrap/Plugin.php:468
+msgid "Supercharger could not initialize database schema."
+msgstr "Supercharger no pudo inicializar el esquema de la base de datos."
+
+#: bootstrap/Plugin.php:747
+msgid "Every 15 Minutes (SUPERCHARGER)"
+msgstr "Cada 15 minutos (SUPERCHARGER)"
+
+#: bootstrap/Plugin.php:752
+msgid "Every 30 Minutes (SUPERCHARGER)"
+msgstr "Cada 30 minutos (SUPERCHARGER)"
+
+#: bootstrap/Plugin.php:757
+msgid "Every 45 Minutes (SUPERCHARGER)"
+msgstr "Cada 45 minutos (SUPERCHARGER)"
+
+#: bootstrap/Plugin.php:772
+msgid "Standard - Traditional look"
+msgstr "Estándar - Aspecto tradicional"
+
+#: bootstrap/Plugin.php:773
+msgid "Clean, professional styling with traditional design patterns"
+msgstr "Estilo limpio y profesional con patrones de diseño tradicionales"
+
+#: bootstrap/Plugin.php:776
+msgid "Minimal - Black & white"
+msgstr "Minimalista - Blanco y negro"
+
+#: bootstrap/Plugin.php:777
+msgid "Black & white colors with Standard-rounded borders and no shadows"
+msgstr "Colores blanco y negro con bordes redondeados estándar y sin sombras"
+
+#: bootstrap/Plugin.php:780
+msgid "Outline - Bordered style"
+msgstr "Contorno - Estilo con bordes"
+
+#: bootstrap/Plugin.php:781
+msgid "Standard colors with rounded borders around, white background and no shadows"
+msgstr "Colores estándar con bordes redondeados, fondo blanco y sin sombras"
+
+#: bootstrap/Plugin.php:784
+msgid "Flat - No shadows"
+msgstr "Plano - Sin sombras"
+
+#: bootstrap/Plugin.php:785
+msgid "Standard colors with no shadows"
+msgstr "Colores estándar sin sombras"
+
+#: bootstrap/Plugin.php:788
+msgid "Sharp - Square edges"
+msgstr "Nítido - Bordes cuadrados"
+
+#: bootstrap/Plugin.php:789
+msgid "Standard colors with no shadows and 0px border-radius"
+msgstr "Colores estándar sin sombras y radio de borde de 0 px"
+
+#: bootstrap/Plugin.php:792
+msgid "Embedded - Content integrated"
+msgstr "Integrado - Contenido integrado"
+
+#: bootstrap/Plugin.php:793
+msgid "Standard colors with no background, borders or shadows. No inner-padding"
+msgstr "Colores estándar sin fondo, bordes ni sombras. Sin relleno interior"
+
+#: bootstrap/Rest.php:245
+msgid "Google Fonts file not found"
+msgstr "Archivo de Google Fonts no encontrado"
+
+#: bootstrap/Rest.php:254
+msgid "Could not read Google Fonts data"
+msgstr "No se pudieron leer los datos de Google Fonts"
+
+#: bootstrap/Settings.php:92
+msgid "API Integration"
+msgstr "Integración API"
+
+#: bootstrap/Settings.php:93
+msgid "Configure API settings for OpenAI and other services."
+msgstr "Configurar los ajustes de API para OpenAI y otros servicios."
+
+#: bootstrap/Settings.php:97
+msgid "OpenAI API Key"
+msgstr "Clave API de OpenAI"
+
+#: bootstrap/Settings.php:98
+msgid "Enter your OpenAI API Key (sk-...)"
+msgstr "Introduzca su clave API de OpenAI (sk-...)"
+
+#: bootstrap/Settings.php:99
+msgid "Your OpenAI API key is used to authenticate requests to OpenAI services."
+msgstr "Su clave de API de OpenAI se utiliza para autenticar las solicitudes a los servicios de OpenAI."
+
+#: bootstrap/Settings.php:100
+msgid "Get your API key from OpenAI platform settings."
+msgstr "Obtenga su clave API en la configuración de la plataforma OpenAI."
+
+#: bootstrap/Settings.php:110
+msgid "Please enter a valid OpenAI API key starting with \"sk-\" or \"sk-proj-\""
+msgstr "Por favor, introduzca una clave API de OpenAI válida que comience con \"sk-\" o \"sk-proj-\""
+
+#: bootstrap/Settings.php:115
+msgid "Embedding Model"
+msgstr "Modelo de embeddings"
+
+#: bootstrap/Settings.php:116
+msgid "Choose the embedding model for content vectorization."
+msgstr "Elija el modelo de embeddings para la vectorización de contenido."
+
+#: bootstrap/Settings.php:117
+msgid "Small model is recommended for most use cases. Large model provides higher accuracy but costs more."
+msgstr "El modelo pequeño es recomendado para la mayoría de casos de uso. El modelo grande ofrece mayor precisión pero cuesta más."
+
+#: bootstrap/Settings.php:120
+msgid "text-embedding-3-small (Recommended)"
+msgstr "text-embedding-3-small (Recomendado)"
+
+#: bootstrap/Settings.php:121
+msgid "text-embedding-3-large (Higher accuracy)"
+msgstr "text-embedding-3-large (Mayor precisión)"
+
+#: bootstrap/Settings.php:122
+msgid "text-embedding-ada-002 (Legacy)"
+msgstr "text-embedding-ada-002 (Legado)"
+
+#: bootstrap/Settings.php:135
+msgid "LLM Model"
+msgstr "Modelo LLM"
+
+#: bootstrap/Settings.php:136
+msgid "Choose the language model. Prices: input/output per 1M tokens."
+msgstr "Elija el modelo de lenguaje. Precios: entrada/salida por 1M tokens."
+
+#: bootstrap/Settings.php:140
+msgid "GPT-5 ($1.25/$10)"
+msgstr "GPT-5 ($1.25/$10)"
+
+#: bootstrap/Settings.php:141
+msgid "GPT-5 Mini ($0.25/$2)"
+msgstr "GPT-5 Mini ($0.25/$2)"
+
+#: bootstrap/Settings.php:142
+msgid "GPT-5 Nano ($0.05/$0.40)"
+msgstr "GPT-5 Nano ($0.05/$0.40)"
+
+#: bootstrap/Settings.php:144
+msgid "GPT-4.1 ($2/$8)"
+msgstr "GPT-4.1 ($2/$8)"
+
+#: bootstrap/Settings.php:145
+msgid "GPT-4.1 Mini - Recommended ($0.40/$1.60)"
+msgstr "GPT-4.1 Mini - Recommended ($0.40/$1.60)"
+
+#: bootstrap/Settings.php:146
+msgid "GPT-4.1 Nano ($0.10/$0.40)"
+msgstr "GPT-4.1 Nano ($0.10/$0.40)"
+
+#: bootstrap/Settings.php:148
+msgid "GPT-4o Mini ($0.15/$0.60)"
+msgstr "GPT-4o Mini ($0.15/$0.60)"
+
+#: bootstrap/Settings.php:149
+msgid "o4 Mini - Reasoning ($1.10/$4.40)"
+msgstr "o4 Mini - Reasoning ($1.10/$4.40)"
+
+#: bootstrap/Settings.php:162
+msgid "Reasoning Effort"
+msgstr "Esfuerzo de razonamiento"
+
+#: bootstrap/Settings.php:163
+msgid "Control reasoning depth. Lower values = faster generation. Disabled by default for maximum speed."
+msgstr "Controla la profundidad del razonamiento. Valores más bajos = generación más rápida. Desactivado por defecto para máxima velocidad."
+
+#: bootstrap/Settings.php:166
+msgid "None - Fastest (No reasoning tokens) ⚡"
+msgstr "Ninguno - Más rápido (sin tokens de razonamiento) ⚡"
+
+#: bootstrap/Settings.php:167
+msgid "Low - Fast with light reasoning"
+msgstr "Bajo - Rápido con razonamiento ligero"
+
+#: bootstrap/Settings.php:168
+msgid "Medium - Balanced"
+msgstr "Medio - Equilibrado"
+
+#: bootstrap/Settings.php:169
+msgid "High - Deep reasoning (Slowest, may timeout) 🐢"
+msgstr "Alto - Razonamiento profundo (más lento, puede agotar el tiempo) 🐢"
+
+#: bootstrap/Settings.php:187
+msgid "Daily Spending Limit ($)"
+msgstr "Límite de gasto diario ($)"
+
+#: bootstrap/Settings.php:188
+msgid "Maximum daily spending on OpenAI API calls to prevent unexpected charges."
+msgstr "Gasto diario máximo en llamadas a la API de OpenAI para evitar cargos inesperados."
+
+#: bootstrap/Settings.php:204
+msgid "Daily limit must be between $0.0001 and $1000.00"
+msgstr "El límite diario debe estar entre $0,0001 y $1000,00"
+
+#: bootstrap/Settings.php:216
+msgid "Dry Run Mode"
+msgstr "Modo de prueba en seco"
+
+#: bootstrap/Settings.php:217
+msgid "Enable to test functionality without making actual API calls or charges."
+msgstr "Actívelo para probar la funcionalidad sin realizar llamadas reales a la API ni incurrir en cargos."
+
+#: bootstrap/Settings.php:227
+msgid "Content & Indexing"
+msgstr "Contenido e Indexación"
+
+#: bootstrap/Settings.php:228
+msgid "Configure which content types and statuses are processed for AI indexing and generation."
+msgstr "Configure qué tipos de contenido y estados se procesan para la indexación y generación con IA."
+
+#: bootstrap/Settings.php:232
+msgid "Content Selection"
+msgstr "Selección de contenido"
+
+#: bootstrap/Settings.php:236
+msgid "Content Types"
+msgstr "Tipos de contenido"
+
+#: bootstrap/Settings.php:237
+msgid "Select which post types should be processed for AI indexing and content generation."
+msgstr "Seleccione qué tipos de entradas deben procesarse para la indexación con IA y la generación de contenido."
+
+#: bootstrap/Settings.php:244
+msgid "Post Statuses"
+msgstr "Estados de las entradas"
+
+#: bootstrap/Settings.php:245
+msgid "Select which post statuses should be processed."
+msgstr "Seleccione qué estados de entradas deben procesarse."
+
+#: bootstrap/Settings.php:248
+msgid "Published"
+msgstr "Published"
+
+#: bootstrap/Settings.php:249
+msgid "Scheduled"
+msgstr "Scheduled"
+
+#: bootstrap/Settings.php:250
+msgid "Draft"
+msgstr "Draft"
+
+#: bootstrap/Settings.php:251
+msgid "Private"
+msgstr "Private"
+
+#: bootstrap/Settings.php:257
+msgid "Auto-process on Change"
+msgstr "Procesar automáticamente al cambiar"
+
+#: bootstrap/Settings.php:258
+msgid "Automatically process content when it is created, updated, or deleted."
+msgstr "Procesa el contenido automáticamente cuando se crea, actualiza o elimina."
+
+#: bootstrap/Settings.php:266
+msgid "Scheduled Processing"
+msgstr "Procesamiento programado"
+
+#: bootstrap/Settings.php:270
+msgid "Enable Scheduled Processing"
+msgstr "Activar el procesamiento programado"
+
+#: bootstrap/Settings.php:271
+msgid "Run automatic content processing on a schedule."
+msgstr "Ejecuta el procesamiento automático de contenido según un horario."
+
+#: bootstrap/Settings.php:279
+msgid "Schedule Frequency"
+msgstr "Frecuencia del horario"
+
+#: bootstrap/Settings.php:280
+msgid "How often to run the scheduled processing."
+msgstr "Con qué frecuencia ejecutar el procesamiento programado."
+
+#: bootstrap/Settings.php:283
+msgid "Every 15 Minutes"
+msgstr "Cada 15 minutos"
+
+#: bootstrap/Settings.php:284
+msgid "Every 30 Minutes"
+msgstr "Cada 30 minutos"
+
+#: bootstrap/Settings.php:285
+msgid "Every 45 Minutes"
+msgstr "Cada 45 minutos"
+
+#: bootstrap/Settings.php:286
+msgid "Hourly"
+msgstr "Hourly"
+
+#: bootstrap/Settings.php:287
+msgid "Twice Daily"
+msgstr "Dos veces al día"
+
+#: bootstrap/Settings.php:288
+msgid "Daily"
+msgstr "Daily"
+
+#: bootstrap/Settings.php:289
+msgid "Weekly"
+msgstr "Weekly"
+
+#: bootstrap/Settings.php:302
+msgid "Batch Size"
+msgstr "Tamaño del lote"
+
+#: bootstrap/Settings.php:303
+msgid "Number of items to process in each batch."
+msgstr "Número de elementos a procesar en cada lote."
+
+#: bootstrap/Settings.php:338
+msgid "Styles"
+msgstr "Estilos"
+
+#: bootstrap/Settings.php:339
+msgid "Global design tokens shared across all modules. These set the baseline look; a module can still override any value from its own Design tab, and stylized presets (Sharp, Minimal, etc.) may override some tokens by design."
+msgstr "Tokens de diseño globales compartidos entre todos los módulos. Establecen la apariencia base; un módulo puede sobreescribir cualquier valor desde su propia pestaña de Diseño, y los presets estilizados (Sharp, Minimal, etc.) pueden sobreescribir algunos tokens por diseño."
+
+#: bootstrap/Settings.php:343
+#: modules/ai-paragraph-highlights/interface.php:199
+#: modules/ai-quote-puller/interface.php:243
+#: modules/ai-recommendations/interface.php:683
+msgid "Colors"
+msgstr "Colors"
+
+#: bootstrap/Settings.php:349
+msgid "Background"
+msgstr "Background"
+
+#: bootstrap/Settings.php:352
+msgid "Primary background color used across widgets."
+msgstr "Color de fondo principal usado en todos los widgets."
+
+#: bootstrap/Settings.php:359
+msgid "Surface"
+msgstr "Surface"
+
+#: bootstrap/Settings.php:362
+msgid "Secondary surface background color."
+msgstr "Color de fondo de superficie secundaria."
+
+#: bootstrap/Settings.php:369
+msgid "Text & Headings"
+msgstr "Texto y encabezados"
+
+#: bootstrap/Settings.php:372
+msgid "Primary text and heading color."
+msgstr "Color principal de texto y encabezados."
+
+#: bootstrap/Settings.php:379
+msgid "Secondary Text"
+msgstr "Texto secundario"
+
+#: bootstrap/Settings.php:382
+msgid "Muted and secondary text color."
+msgstr "Color de texto atenuado y secundario."
+
+#: bootstrap/Settings.php:389
+#: modules/ai-paragraph-highlights/interface.php:418
+msgid "Accent"
+msgstr "Accent"
+
+#: bootstrap/Settings.php:392
+msgid "Primary accent for highlights and interactive elements."
+msgstr "Acento principal para elementos destacados e interactivos."
+
+#: bootstrap/Settings.php:399
+msgid "Accent Contrast"
+msgstr "Contraste del acento"
+
+#: bootstrap/Settings.php:402
+msgid "Text and icon color shown on top of the accent color."
+msgstr "Color del texto e iconos mostrados sobre el color de acento."
+
+#: bootstrap/Settings.php:409
+msgid "Accent Tint"
+msgstr "Tono de acento"
+
+#: bootstrap/Settings.php:412
+msgid "Subtle accent background color."
+msgstr "Color de fondo de acento sutil."
+
+#: bootstrap/Settings.php:419
+msgid "Button Text"
+msgstr "Texto del botón"
+
+#: bootstrap/Settings.php:422
+msgid "Text color used inside buttons."
+msgstr "Color del texto dentro de los botones."
+
+#: bootstrap/Settings.php:429
+msgid "Button Background"
+msgstr "Fondo del botón"
+
+#: bootstrap/Settings.php:432
+msgid "Button background color."
+msgstr "Color de fondo del botón."
+
+#: bootstrap/Settings.php:439
+#: modules/ai-paragraph-highlights/interface.php:419
+msgid "Border"
+msgstr "Border"
+
+#: bootstrap/Settings.php:442
+msgid "Default border color."
+msgstr "Color de borde predeterminado."
+
+#: bootstrap/Settings.php:450
+#: modules/ai-paragraph-highlights/interface.php:543
+msgid "Accent Gradient Start"
+msgstr "Inicio del degradado de acento"
+
+#: bootstrap/Settings.php:453
+msgid "Starting color for the main accent gradient."
+msgstr "Color inicial del degradado de acento principal."
+
+#: bootstrap/Settings.php:460
+#: modules/ai-paragraph-highlights/interface.php:583
+msgid "Accent Gradient End"
+msgstr "Fin del degradado de acento"
+
+#: bootstrap/Settings.php:463
+msgid "Ending color for the main accent gradient."
+msgstr "Color final del degradado de acento principal."
+
+#: bootstrap/Settings.php:470
+msgid "Gradient Contrast"
+msgstr "Contraste del degradado"
+
+#: bootstrap/Settings.php:473
+msgid "Text and icon color shown on top of the accent gradients."
+msgstr "Color del texto e iconos mostrados sobre los degradados de acento."
+
+#: bootstrap/Settings.php:480
+msgid "Secondary Gradient Contrast"
+msgstr "Contraste del degradado secundario"
+
+#: bootstrap/Settings.php:483
+msgid "Muted text color shown on top of accent gradients."
+msgstr "Color de texto atenuado mostrado sobre los degradados de acento."
+
+#: bootstrap/Settings.php:490
+msgid "Post Meta Badge Background"
+msgstr "Fondo de etiqueta de meta de entrada"
+
+#: bootstrap/Settings.php:493
+msgid "Default background for post meta badges."
+msgstr "Fondo predeterminado para las etiquetas de meta de entrada."
+
+#: bootstrap/Settings.php:500
+msgid "Post Meta Badge Text"
+msgstr "Texto de etiqueta de meta de entrada"
+
+#: bootstrap/Settings.php:503
+msgid "Default color for post meta badges."
+msgstr "Color predeterminado para las etiquetas de meta de entrada."
+
+#: bootstrap/Settings.php:510
+msgid "AI Badge Background"
+msgstr "Fondo de etiqueta de IA"
+
+#: bootstrap/Settings.php:513
+msgid "Default background for ai-generated badges."
+msgstr "Fondo predeterminado para las etiquetas generadas por IA."
+
+#: bootstrap/Settings.php:520
+#: modules/ai-quote-puller/interface.php:172
+#: modules/ai-recommendations/interface.php:565
+msgid "AI Badge Text"
+msgstr "Texto de etiqueta de IA"
+
+#: bootstrap/Settings.php:523
+msgid "Default color for ai-generated badges."
+msgstr "Color predeterminado para las etiquetas generadas por IA."
+
+#: bootstrap/Settings.php:529
+#: modules/ai-paragraph-highlights/interface.php:623
+#: modules/ai-quote-puller/interface.php:619
+#: modules/ai-recommendations/interface.php:1348
+msgid "Border Radius"
+msgstr "Radio de borde"
+
+#: bootstrap/Settings.php:535
+msgid "Widget Radius"
+msgstr "Radio del widget"
+
+#: bootstrap/Settings.php:537
+msgid "Corner radius of widget containers."
+msgstr "Radio de las esquinas de los contenedores de widgets."
+
+#: bootstrap/Settings.php:544
+msgid "Card Radius"
+msgstr "Radio de tarjeta"
+
+#: bootstrap/Settings.php:546
+msgid "Corner radius of cards."
+msgstr "Radio de las esquinas de las tarjetas."
+
+#: bootstrap/Settings.php:553
+msgid "Thumbnail Radius"
+msgstr "Radio de miniatura"
+
+#: bootstrap/Settings.php:555
+msgid "Corner radius of images and thumbnails."
+msgstr "Radio de las esquinas de imágenes y miniaturas."
+
+#: bootstrap/Settings.php:562
+msgid "Button Radius"
+msgstr "Radio del botón"
+
+#: bootstrap/Settings.php:564
+msgid "Corner radius of buttons."
+msgstr "Radio de las esquinas de los botones."
+
+#: bootstrap/Settings.php:570
+#: modules/ai-paragraph-highlights/interface.php:279
+#: modules/ai-quote-puller/interface.php:373
+#: modules/ai-recommendations/interface.php:865
+msgid "Spacing & Layout"
+msgstr "Espaciado y diseño"
+
+#: bootstrap/Settings.php:576
+msgid "Widget Vertical Margin"
+msgstr "Margen vertical del widget"
+
+#: bootstrap/Settings.php:578
+msgid "Top and bottom margin around widgets."
+msgstr "Margen superior e inferior alrededor de los widgets."
+
+#: bootstrap/Settings.php:585
+msgid "Widget Padding"
+msgstr "Relleno del widget"
+
+#: bootstrap/Settings.php:587
+msgid "Inner padding of widgets."
+msgstr "Relleno interior de los widgets."
+
+#: bootstrap/Settings.php:594
+msgid "Widget Padding (Mobile)"
+msgstr "Relleno del widget (móvil)"
+
+#: bootstrap/Settings.php:596
+msgid "Inner widget padding used on mobile devices."
+msgstr "Relleno interior del widget en dispositivos móviles."
+
+#: bootstrap/Settings.php:603
+#: modules/ai-paragraph-highlights/interface.php:347
+#: modules/ai-quote-puller/interface.php:441
+#: modules/ai-recommendations/interface.php:933
+msgid "Content Max Width"
+msgstr "Ancho máximo del contenido"
+
+#: bootstrap/Settings.php:605
+msgid "Maximum width of content inside widgets."
+msgstr "Ancho máximo del contenido dentro de los widgets."
+
+#: bootstrap/Settings.php:611
+msgid "Borders & Shadows"
+msgstr "Bordes y sombras"
+
+#: bootstrap/Settings.php:617
+#: modules/ai-paragraph-highlights/interface.php:443
+#: modules/ai-quote-puller/interface.php:544
+#: modules/ai-recommendations/interface.php:1273
+msgid "Border Width"
+msgstr "Grosor del borde"
+
+#: bootstrap/Settings.php:619
+msgid "Default border thickness."
+msgstr "Grosor de borde predeterminado."
+
+#: bootstrap/Settings.php:626
+#: modules/ai-paragraph-highlights/interface.php:692
+#: modules/ai-quote-puller/interface.php:688
+#: modules/ai-recommendations/interface.php:1417
+msgid "Shadow Color"
+msgstr "Color de sombra"
+
+#: bootstrap/Settings.php:629
+msgid "Color and opacity of widget shadows."
+msgstr "Color y opacidad de las sombras de los widgets."
+
+#: bootstrap/Settings.php:636
+msgid "Shadow Blur"
+msgstr "Desenfoque de sombra"
+
+#: bootstrap/Settings.php:638
+msgid "Blur amount of widget shadows."
+msgstr "Cantidad de desenfoque de las sombras de los widgets."
+
+#: bootstrap/Settings.php:645
+msgid "Shadow Horizontal Offset"
+msgstr "Desplazamiento horizontal de sombra"
+
+#: bootstrap/Settings.php:647
+msgid "Horizontal offset of widget shadows."
+msgstr "Desplazamiento horizontal de las sombras de los widgets."
+
+#: bootstrap/Settings.php:654
+msgid "Shadow Vertical Offset"
+msgstr "Desplazamiento vertical de sombra"
+
+#: bootstrap/Settings.php:656
+msgid "Vertical offset of widget shadows."
+msgstr "Desplazamiento vertical de las sombras de los widgets."
+
+#: bootstrap/Settings.php:663
+msgid "Shadow Spread"
+msgstr "Expansión de sombra"
+
+#: bootstrap/Settings.php:665
+msgid "How far widget shadows expand."
+msgstr "Hasta dónde se expanden las sombras de los widgets."
+
+#: bootstrap/Settings.php:672
+msgid "Performance"
+msgstr "Rendimiento"
+
+#: bootstrap/Settings.php:673
+msgid "Configure performance settings to optimize plugin speed, resource usage, and system reliability."
+msgstr "Configure los ajustes de rendimiento para optimizar la velocidad del plugin, el uso de recursos y la fiabilidad del sistema."
+
+#: bootstrap/Settings.php:677
+msgid "Assets"
+msgstr "Assets"
+
+#: bootstrap/Settings.php:681
+msgid "Combine Module Assets"
+msgstr "Combinar recursos de módulos"
+
+#: bootstrap/Settings.php:682
+msgid "Load all module CSS and JavaScript from single combined files instead of individual module files. Recommended when using many modules (reduces HTTP requests). If you use only a few modules, disable this to load only what you need."
+msgstr "Carga todos los archivos CSS y JavaScript de los módulos desde archivos combinados en lugar de archivos individuales. Recomendado cuando se usan muchos módulos (reduce las solicitudes HTTP). Si utiliza solo algunos módulos, desactívelo para cargar únicamente lo necesario."
+
+#: bootstrap/Settings.php:690
+msgid "Enabled Style Presets"
+msgstr "Presets de estilo activados"
+
+#: bootstrap/Settings.php:691
+msgid "Select which style presets should be available for modules."
+msgstr "Seleccione qué presets de estilo deben estar disponibles para los módulos."
+
+#: bootstrap/Settings.php:692
+msgid "Only enabled presets will be loaded, reducing CSS file size. Users will only see enabled presets in module settings."
+msgstr "Solo se cargarán los presets activados, reduciendo el tamaño del archivo CSS. Los usuarios solo verán los presets activados en la configuración del módulo."
+
+#: bootstrap/Settings.php:699
+msgid "API"
+msgstr "API"
+
+#: bootstrap/Settings.php:703
+msgid "API Timeout (seconds)"
+msgstr "Tiempo de espera de la API (segundos)"
+
+#: bootstrap/Settings.php:704
+msgid "Timeout for API requests to prevent hanging."
+msgstr "Tiempo de espera para las solicitudes de API para evitar bloqueos."
+
+#: bootstrap/Settings.php:717
+msgid "API Retry Delay (seconds)"
+msgstr "Demora de reintento de la API (segundos)"
+
+#: bootstrap/Settings.php:718
+msgid "Delay before retrying API requests when rate limited (HTTP 429 errors)."
+msgstr "Demora antes de reintentar solicitudes de API cuando se supera el límite de velocidad (errores HTTP 429)."
+
+#: bootstrap/Settings.php:731
+msgid "Rate Limit Delay (seconds)"
+msgstr "Demora por límite de velocidad (segundos)"
+
+#: bootstrap/Settings.php:732
+msgid "Minimum delay between API requests to prevent exceeding rate limits."
+msgstr "Demora mínima entre solicitudes de API para evitar superar los límites de velocidad."
+
+#: bootstrap/Settings.php:747
+msgid "Caching & Cleanup"
+msgstr "Caché y limpieza"
+
+#: bootstrap/Settings.php:748
+msgid "Configure caching and automatic data cleanup settings."
+msgstr "Configure los ajustes de caché y limpieza automática de datos."
+
+#: bootstrap/Settings.php:755
+msgid "Automatic Cleanup"
+msgstr "Limpieza automática"
+
+#: bootstrap/Settings.php:759
+msgid "Enable Automatic Cleanup"
+msgstr "Activar la limpieza automática"
+
+#: bootstrap/Settings.php:760
+msgid "Automatically clean up old statistics data to prevent database bloat."
+msgstr "Limpia automáticamente los datos de estadísticas antiguos para evitar el crecimiento excesivo de la base de datos."
+
+#: bootstrap/Settings.php:768
+msgid "Statistics Retention (days)"
+msgstr "Retención de estadísticas (días)"
+
+#: bootstrap/Settings.php:769
+msgid "How many days to keep aggregated statistics data before cleanup."
+msgstr "Cuántos días conservar los datos de estadísticas agregadas antes de la limpieza."
+
+#: bootstrap/Settings.php:789
+msgid "Logs Retention (days)"
+msgstr "Retención de registros (días)"
+
+#: bootstrap/Settings.php:790
+msgid "How many days to keep system logs before cleanup."
+msgstr "Cuántos días conservar los registros del sistema antes de la limpieza."
+
+#: bootstrap/Settings.php:810
+msgid "Expired Cache Retention (days)"
+msgstr "Retención de caché expirada (días)"
+
+#: bootstrap/Settings.php:811
+msgid "How many days to keep expired cache entries before automatic removal. Active cache entries are managed by TTL."
+msgstr "Cuántos días conservar las entradas de caché expiradas antes de su eliminación automática. Las entradas de caché activas se gestionan por TTL."
+
+#: bootstrap/Settings.php:833
+msgid "Admin Interface"
+msgstr "Interfaz de administración"
+
+#: bootstrap/Settings.php:834
+msgid "Configure admin interface elements for post management. Post types are determined by Content Types setting in Content Selection."
+msgstr "Configure los elementos de la interfaz de administración para la gestión de entradas. Los tipos de entradas están determinados por la configuración de Tipos de contenido en Selección de contenido."
+
+#: bootstrap/Settings.php:838
+msgid "Post List Column"
+msgstr "Columna de lista de entradas"
+
+#: bootstrap/Settings.php:842
+msgid "Show SUPERCHARGER Status Column"
+msgstr "Mostrar columna de estado de SUPERCHARGER"
+
+#: bootstrap/Settings.php:843
+msgid "Display SUPERCHARGER indexing and generation status column in post lists for configured content types."
+msgstr "Muestra la columna de estado de indexación y generación de SUPERCHARGER en las listas de entradas para los tipos de contenido configurados."
+
+#: bootstrap/Settings.php:851
+msgid "Post Editor"
+msgstr "Editor de entradas"
+
+#: bootstrap/Settings.php:855
+msgid "Show SUPERCHARGER Sidebar"
+msgstr "Mostrar barra lateral de SUPERCHARGER"
+
+#: bootstrap/Settings.php:856
+msgid "Display SUPERCHARGER sidebar panel in post editor (Gutenberg) for configured content types."
+msgstr "Muestra el panel de barra lateral de SUPERCHARGER en el editor de entradas (Gutenberg) para los tipos de contenido configurados."
+
+#: bootstrap/Settings.php:864
+msgid "Content Override"
+msgstr "Sobreescritura de contenido"
+
+#: bootstrap/Settings.php:868
+msgid "Enable Content Override"
+msgstr "Activar sobreescritura de contenido"
+
+#: bootstrap/Settings.php:869
+msgid "Allow manual content override for AI-generated fields in post editor."
+msgstr "Permite sobreescribir manualmente el contenido generado por IA en los campos del editor de entradas."
+
+#: bootstrap/Settings.php:877
+msgid "Collapse Override Section"
+msgstr "Contraer sección de sobreescritura"
+
+#: bootstrap/Settings.php:878
+msgid "Keep the content override section collapsed by default to reduce clutter."
+msgstr "Mantiene la sección de sobreescritura de contenido contraída de forma predeterminada para reducir el desorden."
+
+#: bootstrap/Settings.php:895
+msgid "Advanced"
+msgstr "Avanzado"
+
+#: bootstrap/Settings.php:896
+msgid "Advanced configuration options for developers and power users."
+msgstr "Opciones de configuración avanzada para desarrolladores y usuarios expertos."
+
+#: bootstrap/Settings.php:900
+msgid "Logging"
+msgstr "Logging"
+
+#: bootstrap/Settings.php:904
+msgid "Enable Logging"
+msgstr "Activar registro de actividad"
+
+#: bootstrap/Settings.php:905
+msgid "Enable logging system to track plugin activity and errors."
+msgstr "Activa el sistema de registro para hacer seguimiento de la actividad del plugin y los errores."
+
+#: bootstrap/Settings.php:913
+msgid "Log Level"
+msgstr "Nivel de registro"
+
+#: bootstrap/Settings.php:914
+msgid "Minimum level of logs to record. Lower levels include all higher levels."
+msgstr "Nivel mínimo de registros a guardar. Los niveles inferiores incluyen todos los niveles superiores."
+
+#: bootstrap/Settings.php:917
+msgid "Success (successful operations)"
+msgstr "Éxito (operaciones exitosas)"
+
+#: bootstrap/Settings.php:918
+msgid "Info (general information)"
+msgstr "Información (información general)"
+
+#: bootstrap/Settings.php:919
+msgid "Notice (skipped operations, non-critical)"
+msgstr "Aviso (operaciones omitidas, no críticas)"
+
+#: bootstrap/Settings.php:920
+msgid "Warning (potential issues)"
+msgstr "Advertencia (posibles problemas)"
+
+#: bootstrap/Settings.php:921
+msgid "Error (critical issues only)"
+msgstr "Error (solo problemas críticos)"
+
+#: bootstrap/Settings.php:922
+msgid "System (API calls, internal operations)"
+msgstr "Sistema (llamadas a la API, operaciones internas)"
+
+#: bootstrap/Settings.php:923
+msgid "Debug (detailed troubleshooting)"
+msgstr "Depuración (diagnóstico detallado)"
+
+#: bootstrap/Settings.php:936
+msgid "Max Log Entries"
+msgstr "Máximo de entradas en el registro"
+
+#: bootstrap/Settings.php:937
+msgid "Maximum number of log entries to keep in database."
+msgstr "Número máximo de entradas de registro a conservar en la base de datos."
+
+#: bootstrap/Settings.php:1135
+msgid "Use built-in default"
+msgstr "Usar valor predeterminado integrado"
+
+#: bootstrap/Settings.php:1136
+msgid "Turn this off to set a custom value applied to every module. Modules can still override it in their own Design tab."
+msgstr "Desactívelo para establecer un valor personalizado aplicado a todos los módulos. Los módulos pueden seguir sobreescribiéndolo en su propia pestaña de Diseño."
+
+#: core/Abstracts/Abstract_Module.php:1260
+msgid "Preview Error:"
+msgstr "Error de vista previa:"
+
+#: core/Abstracts/Abstract_Module.php:1297
+msgid "Preview not yet configured for this module type."
+msgstr "La vista previa aún no está configurada para este tipo de módulo."
+
+#: core/Abstracts/Abstract_Module.php:1326
+msgid "Sample generated content for preview."
+msgstr "Contenido de muestra generado para la vista previa."
+
+#: core/Abstracts/Abstract_Module.php:1333
+#: modules/ai-quote-puller/module.php:323
+#: modules/ai-recommendations/module.php:280
+msgid "No content available for preview."
+msgstr "No hay contenido disponible para la vista previa."
+
+#: core/Abstracts/Abstract_Module.php:1385
+msgid "No items available for preview."
+msgstr "No hay elementos disponibles para la vista previa."
+
+#: core/Abstracts/Abstract_Module.php:1410
+msgid "Related Article 1"
+msgstr "Artículo relacionado 1"
+
+#: core/Abstracts/Abstract_Module.php:1413
+msgid "Sample excerpt for the first related article."
+msgstr "Extracto de muestra del primer artículo relacionado."
+
+#: core/Abstracts/Abstract_Module.php:1419
+msgid "Related Article 2"
+msgstr "Artículo relacionado 2"
+
+#: core/Abstracts/Abstract_Module.php:1422
+msgid "Sample excerpt for the second related article."
+msgstr "Extracto de muestra del segundo artículo relacionado."
+
+#: core/Abstracts/Abstract_Module.php:1428
+msgid "Related Article 3"
+msgstr "Artículo relacionado 3"
+
+#: core/Abstracts/Abstract_Module.php:1431
+msgid "Sample excerpt for the third related article."
+msgstr "Extracto de muestra del tercer artículo relacionado."
+
+#: core/Abstracts/Abstract_Module.php:1437
+msgid "Related Article 4"
+msgstr "Artículo relacionado 4"
+
+#: core/Abstracts/Abstract_Module.php:1440
+msgid "Sample excerpt for the fourth related article."
+msgstr "Extracto de muestra del cuarto artículo relacionado."
+
+#: core/Abstracts/Abstract_Module.php:1446
+msgid "Related Article 5"
+msgstr "Artículo relacionado 5"
+
+#: core/Abstracts/Abstract_Module.php:1449
+msgid "Sample excerpt for the fifth related article."
+msgstr "Extracto de muestra del quinto artículo relacionado."
+
+#: core/Abstracts/Abstract_Module.php:1455
+msgid "Sample Article Title"
+msgstr "Título de artículo de muestra"
+
+#: core/Abstracts/Abstract_Module.php:1456
+msgid "This is a sample excerpt for preview purposes. It demonstrates how the module will appear with actual content."
+msgstr "Este es un extracto de muestra con fines de vista previa. Muestra cómo aparecerá el módulo con contenido real."
+
+#: core/Abstracts/Abstract_Module.php:1457
+msgid "This is sample content for the preview. The actual module will use real generated content from AI."
+msgstr "Este es contenido de muestra para la vista previa. El módulo real utilizará contenido generado por IA."
+
+#: core/Admin/Block_Assets.php:146
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/index.js:72
+#: assets/src/editor/post-sidebar/index.js:74
+msgid "Supercharger"
+msgstr "Supercharger"
+
+#: core/Admin/Post_Column_Manager.php:195
+msgid "Supercharger Status"
+msgstr "Estado de Supercharger"
+
+#: core/Admin/Post_Column_Manager.php:229
+msgid "Complete"
+msgstr "Complete"
+
+#: core/Admin/Post_Column_Manager.php:230
+#: core/Admin/Post_Column_Manager.php:360
+msgid "Override"
+msgstr "Override"
+
+#: core/Admin/Post_Column_Manager.php:231
+msgid "Partial"
+msgstr "Partial"
+
+#: core/Admin/Post_Column_Manager.php:232
+msgid "Pending"
+msgstr "Pendiente"
+
+#: core/Admin/Post_Column_Manager.php:233
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:131
+#: assets/src/editor/post-sidebar/components/StatusSection.js:156
+msgid "Excluded"
+msgstr "Excluded"
+
+#: core/Admin/Post_Column_Manager.php:234
+msgid "Partially Excluded"
+msgstr "Excluido parcialmente"
+
+#: core/Admin/Post_Column_Manager.php:235
+#: core/Helpers/utilities.php:271
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:71
+#: assets/src/editor/post-sidebar/components/StatusSection.js:139
+msgid "Skipped"
+msgstr "Skipped"
+
+#: core/Admin/Post_Column_Manager.php:273
+#: core/Admin/Post_Column_Manager.php:361
+#: core/Admin/Post_Status_Provider.php:87
+msgid "Excluded from indexing"
+msgstr "Excluido de la indexación"
+
+#: core/Admin/Post_Column_Manager.php:276
+#: core/Admin/Post_Column_Manager.php:362
+#: core/Admin/Post_Status_Provider.php:147
+msgid "Excluded from generation"
+msgstr "Excluido de la generación"
+
+#: core/Admin/Post_Column_Manager.php:283
+#: core/Admin/Post_Column_Manager.php:326
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:252
+#: assets/src/editor/post-sidebar/components/StatusSection.js:187
+msgid "Indexing"
+msgstr "Indexing"
+
+#: core/Admin/Post_Column_Manager.php:291
+#: core/Admin/Post_Column_Manager.php:331
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:285
+#: assets/src/editor/post-sidebar/components/StatusSection.js:197
+msgid "Generation"
+msgstr "Generation"
+
+#: core/Admin/Post_Column_Manager.php:322
+msgid "Close"
+msgstr "Cerrar"
+
+#: core/Admin/Post_Column_Manager.php:323
+msgid "SUPERCHARGER Status"
+msgstr "Estado de SUPERCHARGER"
+
+#: core/Admin/Post_Column_Manager.php:336
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:44
+msgid "Exclusions"
+msgstr "Exclusions"
+
+#: core/Admin/Post_Column_Manager.php:341
+msgid "Edit Post"
+msgstr "Editar entrada"
+
+#: core/Admin/Post_Column_Manager.php:363
+msgid "No exclusions"
+msgstr "Sin exclusiones"
+
+#: core/Admin/Post_Status_Provider.php:97
+msgid "Indexing system not available"
+msgstr "Sistema de indexación no disponible"
+
+#: core/Admin/Post_Status_Provider.php:108
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:134
+msgid "Indexed"
+msgstr "Indexed"
+
+#: core/Admin/Post_Status_Provider.php:130
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:146
+msgid "Not indexed"
+msgstr "No indexado"
+
+#: core/Admin/Post_Status_Provider.php:158
+msgid "Generation system not available"
+msgstr "Sistema de generación no disponible"
+
+#: core/Admin/Post_Status_Provider.php:186
+msgid "No generation tasks"
+msgstr "Sin tareas de generación"
+
+#: core/Admin/Post_Status_Provider.php:189
+msgid "All tasks complete"
+msgstr "Todas las tareas completadas"
+
+#. translators: %1$d: completed count, %2$d: total count
+#: core/Admin/Post_Status_Provider.php:194
+#, php-format
+msgid "%1$d of %2$d tasks complete"
+msgstr "%1$d de %2$d tareas completadas"
+
+#: core/Admin/Post_Status_Provider.php:200
+msgid "No tasks complete"
+msgstr "Ninguna tarea completada"
+
+#: core/Admin/Post_Status_Provider.php:234
+msgid "Using manual override"
+msgstr "Usando sobreescritura manual"
+
+#: core/Admin/Post_Status_Provider.php:248
+msgid "Generated"
+msgstr "Generated"
+
+#: core/Admin/Post_Status_Provider.php:275
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:162
+msgid "Not generated"
+msgstr "No generado"
+
+#: core/AI/OpenAI_Client.php:68
+#: core/AI/OpenAI_Client.php:154
+#: core/AI/OpenAI_Client.php:240
+msgid "OpenAI API key is not configured"
+msgstr "La clave de API de OpenAI no está configurada"
+
+#: core/AI/OpenAI_Client.php:121
+msgid "Invalid API response structure"
+msgstr "Estructura de respuesta de la API no válida"
+
+#: core/AI/OpenAI_Client.php:264
+msgid "Invalid models response"
+msgstr "Respuesta de modelos no válida"
+
+#. translators: %1$d: HTTP response code, %2$s: error message
+#: core/AI/OpenAI_Client.php:439
+#, php-format
+msgid "OpenAI API error (%1$d): %2$s"
+msgstr "Error de la API de OpenAI (%1$d): %2$s"
+
+#: core/AI/OpenAI_Client.php:445
+msgid "Invalid JSON response from API"
+msgstr "Respuesta JSON no válida de la API"
+
+#: core/AI/OpenAI_Client.php:560
+msgid "This is a dummy response from dry run mode."
+msgstr "Esta es una respuesta ficticia del modo de prueba en seco."
+
+#. translators: %1$g: daily spending limit, %2$g: current usage, %3$g: projected cost
+#: core/AI/OpenAI_Client.php:632
+#, php-format
+msgid "Daily spending limit of $%1$g would be exceeded. Current usage: $%2$g, projected: $%3$g"
+msgstr "Se superaría el límite de gasto diario de $%1$g. Uso actual: $%2$g, proyectado: $%3$g"
+
+#: core/ContentGeneration/Content_Generator.php:150
+msgid "Cron generation disabled"
+msgstr "Generación por cron desactivada"
+
+#. translators: %s: schedule frequency display name
+#: core/ContentGeneration/Content_Generator.php:197
+#, php-format
+msgid "Cron generation scheduled: %s"
+msgstr "Generación por cron programada: %s"
+
+#: core/ContentGeneration/Content_Generator.php:234
+msgid "Cron generation: No posts need generation"
+msgstr "Generación por cron: ninguna entrada necesita generación"
+
+#. translators: %d: number of posts
+#: core/ContentGeneration/Content_Generator.php:267
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:125
+#, php-format,js-format
+msgid "%d generated"
+msgid_plural "%d generated"
+msgstr[0] "%d generado"
+msgstr[1] "%d generados"
+
+#. translators: %d: number of items skipped
+#: core/ContentGeneration/Content_Generator.php:280
+#: core/Indexing/Indexing.php:297
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:128
+#, php-format,js-format
+msgid "%d skipped"
+msgid_plural "%d skipped"
+msgstr[0] "%d omitido"
+msgstr[1] "%d omitidos"
+
+#. translators: %d: number of items failed
+#: core/ContentGeneration/Content_Generator.php:293
+#: core/Indexing/Indexing.php:305
+#, php-format
+msgid "%d failed"
+msgid_plural "%d failed"
+msgstr[0] "%d fallido"
+msgstr[1] "%d fallidos"
+
+#. translators: %s: comma-separated counts
+#: core/ContentGeneration/Content_Generator.php:305
+#, php-format
+msgid "Cron generation: %s"
+msgstr "Generación por cron: %s"
+
+#. translators: 1: post ID, 2: tasks count, 3: tokens count
+#: core/ContentGeneration/Content_Generator.php:688
+#, php-format
+msgid "Generated content for post %1$d: %2$d task, %3$d tokens"
+msgid_plural "Generated content for post %1$d: %2$d tasks, %3$d tokens"
+msgstr[0] "Contenido generado para la entrada %1$d: %2$d tarea, %3$d tokens"
+msgstr[1] "Contenido generado para la entrada %1$d: %2$d tareas, %3$d tokens"
+
+#. translators: 1: post ID, 2: error message
+#: core/ContentGeneration/Content_Generator.php:730
+#, php-format
+msgid "Failed to generate content for post %1$d: %2$s"
+msgstr "No se pudo generar contenido para la entrada %1$d: %2$s"
+
+#. translators: %d: number of content records
+#: core/ContentGeneration/Content_Generator.php:1103
+#, php-format
+msgid "Cleared %d content record"
+msgid_plural "Cleared %d content records"
+msgstr[0] "%d registro de contenido eliminado"
+msgstr[1] "%d registros de contenido eliminados"
+
+#. translators: %s: exception error message
+#: core/ContentGeneration/Content_Generator.php:1148
+#, php-format
+msgid "Failed to clear content: %s"
+msgstr "No se pudo borrar el contenido: %s"
+
+#. translators: %d: number of posts
+#: core/ContentGeneration/Content_Generator.php:1224
+#: core/Indexing/Indexing.php:1246
+#, php-format
+msgid "Cleared skipped status from %d post"
+msgid_plural "Cleared skipped status from %d posts"
+msgstr[0] "Estado omitido eliminado de %d entrada"
+msgstr[1] "Estado omitido eliminado de %d entradas"
+
+#. translators: %d: post ID
+#: core/ContentGeneration/Content_Generator.php:1574
+#, php-format
+msgid "Auto-generated content for post %d on save"
+msgstr "Contenido generado automáticamente para la entrada %d al guardar"
+
+#: core/Helpers/post-meta.php:107
+msgid "ago"
+msgstr "ago"
+
+#. translators: %d: reading time in minutes
+#: core/Helpers/post-meta.php:491
+#, php-format
+msgid "%d min"
+msgid_plural "%d min"
+msgstr[0] "%d min"
+msgstr[1] "%d min"
+
+#: core/Helpers/post-meta.php:557
+msgid "Similarity score"
+msgstr "Puntuación de similitud"
+
+#. translators: %s: similarity percentage
+#: core/Helpers/post-meta.php:560
+#, php-format
+msgid "%s%% match"
+msgstr "%s%% de coincidencia"
+
+#: core/Helpers/post-meta.php:583
+msgid "AI-generated content"
+msgstr "Contenido generado por IA"
+
+#: core/Helpers/stats.php:483
+msgid "Quiet day so far"
+msgstr "Día tranquilo hasta ahora"
+
+#: core/Helpers/stats.php:484
+msgid "Fewer visitors today than usual. Traffic naturally varies — tomorrow may bring more engagement."
+msgstr "Menos visitantes hoy de lo habitual. El tráfico varía de forma natural: mañana puede haber mayor participación."
+
+#: core/Helpers/stats.php:490
+msgid "Gathering insights — check back later"
+msgstr "Recopilando datos: vuelva más tarde"
+
+#: core/Helpers/stats.php:491
+msgid "Not enough traffic data yet for meaningful trends. Stats will update throughout the day."
+msgstr "Aún no hay suficientes datos de tráfico para tendencias significativas. Las estadísticas se actualizarán a lo largo del día."
+
+#: core/Helpers/stats.php:498
+msgid "Limited activity this period"
+msgstr "Actividad limitada en este período"
+
+#: core/Helpers/stats.php:499
+msgid "Not enough traffic data for meaningful trends. Continue monitoring as visitors engage with your content."
+msgstr "No hay suficientes datos de tráfico para tendencias significativas. Continúe monitorizando a medida que los visitantes interactúen con su contenido."
+
+#: core/Helpers/stats.php:546
+#: core/Rest/Controllers/Stats_Controller.php:709
+msgid "today"
+msgstr "today"
+
+#: core/Helpers/stats.php:547
+msgid "this week"
+msgstr "esta semana"
+
+#: core/Helpers/stats.php:548
+msgid "this month"
+msgstr "este mes"
+
+#: core/Helpers/stats.php:571
+#: core/Helpers/stats.php:631
+msgid "No activity recorded yet"
+msgstr "Aún no se ha registrado actividad"
+
+#: core/Helpers/stats.php:572
+#: core/Helpers/stats.php:632
+msgid "Enable AI modules on your posts to start tracking engagement."
+msgstr "Active los módulos de IA en sus entradas para empezar a registrar la participación."
+
+#. translators: 1: impressions count, 2: visitors count
+#: core/Helpers/stats.php:582
+#, php-format
+msgid "Total: %1$s views from %2$s visitors"
+msgstr "Total: %1$s visitas de %2$s visitantes"
+
+#. translators: 1: impressions, 2: clicks, 3: CTR percentage, 4: estimated sessions
+#: core/Helpers/stats.php:589
+#, php-format
+msgid "%1$s total impressions have generated %2$s clicks (%3$s%% CTR). Your AI modules have contributed to deeper site engagement across %4$s user sessions."
+msgstr "%1$s impresiones en total han generado %2$s clics (%3$s%% CTR). Sus módulos de IA han contribuido a una mayor participación en el sitio en %4$s sesiones de usuario."
+
+#: core/Helpers/stats.php:615
+msgid "No views recorded today yet"
+msgstr "Aún no se han registrado visitas hoy"
+
+#: core/Helpers/stats.php:616
+msgid "Statistics update in real-time as visitors engage with your AI modules throughout the day."
+msgstr "Las estadísticas se actualizan en tiempo real a medida que los visitantes interactúan con sus módulos de IA a lo largo del día."
+
+#: core/Helpers/stats.php:623
+msgid "No activity recorded for this period"
+msgstr "No se ha registrado actividad en este período"
+
+#: core/Helpers/stats.php:624
+msgid "Enable AI modules on your posts to start tracking engagement and see how they impact your site."
+msgstr "Active los módulos de IA en sus entradas para empezar a registrar la participación y ver cómo impactan en su sitio."
+
+#. translators: 1: change value like +25%, 2: period like "this week"
+#: core/Helpers/stats.php:656
+#, php-format
+msgid "Growing! Views up %1$s %2$s"
+msgstr "¡Creciendo! Visitas al alza %1$s %2$s"
+
+#. translators: 1: CTR value, 2: period
+#: core/Helpers/stats.php:664
+#, php-format
+msgid "Engaging! CTR improved to %1$s%% %2$s"
+msgstr "¡Excelente participación! El CTR mejoró al %1$s%% %2$s"
+
+#. translators: 1: change value, 2: period
+#: core/Helpers/stats.php:672
+#, php-format
+msgid "Expanding! %1$s more visitors %2$s"
+msgstr "¡En expansión! %1$s visitantes más %2$s"
+
+#. translators: 1: change value, 2: period
+#: core/Helpers/stats.php:680
+#, php-format
+msgid "Deeper reading! Time up %1$s %2$s"
+msgstr "¡Lectura más profunda! Tiempo al alza %1$s %2$s"
+
+#. translators: 1: change value, 2: period
+#: core/Helpers/stats.php:693
+#, php-format
+msgid "Slowing down. Views dropped %1$s %2$s"
+msgstr "Desacelerando. Las visitas cayeron %1$s %2$s"
+
+#. translators: 1: CTR value, 2: period
+#: core/Helpers/stats.php:701
+#, php-format
+msgid "Check this. CTR dropped to %1$s%% %2$s"
+msgstr "Atención. El CTR cayó al %1$s%% %2$s"
+
+#. translators: 1: change value, 2: period
+#: core/Helpers/stats.php:709
+#, php-format
+msgid "Fewer visitors. Down %1$s %2$s"
+msgstr "Menos visitantes. Bajada de %1$s %2$s"
+
+#. translators: 1: change value, 2: period
+#: core/Helpers/stats.php:717
+#, php-format
+msgid "Less engagement. Read time down %1$s %2$s"
+msgstr "Menor participación. El tiempo de lectura bajó %1$s %2$s"
+
+#. translators: 1: impressions count, 2: period
+#: core/Helpers/stats.php:727
+#, php-format
+msgid "Steady. %1$s views %2$s"
+msgstr "Estable. %1$s visitas %2$s"
+
+#. translators: 1: module name, 2: impressions, 3: CTR percentage
+#: core/Helpers/stats.php:762
+#, php-format
+msgid "Good results overall. %1$s has %2$s views but only %3$s%% CTR — try moving it higher on the page or adjusting its display settings."
+msgstr "Buenos resultados en general. %1$s tiene %2$s visitas pero solo un %3$s%% de CTR: intente subirlo en la página o ajustar su configuración de visualización."
+
+#. translators: %s: clicks count
+#: core/Helpers/stats.php:774
+#, php-format
+msgid "More users are discovering your content. Your AI modules generated %s clicks, helping visitors explore more pages on your site."
+msgstr "Más usuarios están descubriendo su contenido. Sus módulos de IA generaron %s clics, ayudando a los visitantes a explorar más páginas de su sitio."
+
+#. translators: 1: current CTR, 2: previous CTR
+#: core/Helpers/stats.php:781
+#, php-format
+msgid "Visitors are clicking through more often — %1$s%% now vs %2$s%% before. Your recommendations are becoming more relevant to your audience."
+msgstr "Los visitantes hacen clic con más frecuencia: %1$s%% ahora frente al %2$s%% anterior. Sus recomendaciones son cada vez más relevantes para su audiencia."
+
+#. translators: %s: new visitors count
+#: core/Helpers/stats.php:790
+#, php-format
+msgid "%s new visitors discovered your AI-enhanced content this period. More exposure means more potential for return visits and engagement."
+msgstr "%s nuevos visitantes descubrieron su contenido mejorado con IA en este período. Más exposición significa mayor potencial de visitas recurrentes y participación."
+
+#. translators: %s: time difference like "30 seconds"
+#: core/Helpers/stats.php:798
+#, php-format
+msgid "Readers are spending %s longer with your content. Navigation modules like Key Moments and Summaries are helping users engage deeper."
+msgstr "Los lectores pasan %s más tiempo con su contenido. Los módulos de navegación como Momentos clave y Resúmenes ayudan a los usuarios a profundizar más."
+
+#: core/Helpers/stats.php:804
+msgid "All modules are performing well. Your AI-enhanced content is resonating with visitors — keep up the great work!"
+msgstr "Todos los módulos funcionan bien. Su contenido mejorado con IA está resonando con los visitantes. ¡Siga así!"
+
+#. translators: 1: module name, 2: impressions, 3: CTR percentage
+#: core/Helpers/stats.php:813
+#, php-format
+msgid "%1$s shows %2$s impressions but only %3$s%% CTR — significantly below average. Review its placement or consider disabling it temporarily."
+msgstr "%1$s muestra %2$s impresiones pero solo un %3$s%% de CTR, significativamente por debajo de la media. Revise su ubicación o considere desactivarlo temporalmente."
+
+#: core/Helpers/stats.php:823
+msgid "Fewer page views this period. Check if your most-viewed posts still have AI modules enabled. Traffic fluctuations can also be seasonal."
+msgstr "Menos visitas a páginas en este período. Verifique si sus entradas más visitadas aún tienen los módulos de IA activados. Las fluctuaciones de tráfico también pueden ser estacionales."
+
+#. translators: 1: previous CTR, 2: current CTR
+#: core/Helpers/stats.php:828
+#, php-format
+msgid "Click-through rate dropped from %1$s%% to %2$s%%. Recommendations may need repositioning — modules placed above the fold typically perform 2-3x better."
+msgstr "La tasa de clics cayó del %1$s%% al %2$s%%. Es posible que las recomendaciones necesiten reposicionarse: los módulos colocados en la parte visible de la página suelen rendir 2-3 veces mejor."
+
+#. translators: %s: change value like "-15%"
+#: core/Helpers/stats.php:837
+#, php-format
+msgid "Visitor count is down %s. This often correlates with search ranking changes or content freshness. Focus optimization efforts on your best-performing pages first."
+msgstr "El número de visitantes ha bajado un %s. Esto suele estar relacionado con cambios en el posicionamiento en buscadores o la frescura del contenido. Enfoque los esfuerzos de optimización primero en sus páginas de mejor rendimiento."
+
+#: core/Helpers/stats.php:842
+msgid "Readers are spending less time on pages. Check if Key Moments and Content Summaries are displaying correctly on your most popular content."
+msgstr "Los lectores pasan menos tiempo en las páginas. Verifique si los Momentos clave y los Resúmenes de contenido se muestran correctamente en su contenido más popular."
+
+#. translators: 1: impressions, 2: CTR percentage
+#: core/Helpers/stats.php:854
+#, php-format
+msgid "Consistent performance with %1$s views and %2$s%% CTR. All modules are active — your content strategy is working well."
+msgstr "Rendimiento constante con %1$s visitas y un %2$s%% de CTR. Todos los módulos están activos: su estrategia de contenido funciona bien."
+
+#. translators: %d: number of disabled modules
+#: core/Helpers/stats.php:864
+#, php-format
+msgid "Steady results. You have %d modules not yet enabled — activating them could help boost engagement."
+msgstr "Resultados estables. Tiene %d módulos aún no activados: activarlos podría ayudar a impulsar la participación."
+
+#. translators: %d: number of active modules
+#: core/Helpers/stats.php:872
+#, php-format
+msgid "Steady results with %d active modules. Traffic naturally fluctuates — continue monitoring trends over time."
+msgstr "Resultados estables con %d módulos activos. El tráfico fluctúa de forma natural: continúe monitorizando las tendencias con el tiempo."
+
+#. translators: %d: number of seconds
+#: core/Helpers/stats.php:964
+#, php-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d segundo"
+msgstr[1] "%d segundos"
+
+#. translators: %d: number of minutes
+#: core/Helpers/stats.php:972
+#, php-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuto"
+msgstr[1] "%d minutos"
+
+#: core/Helpers/style-presets.php:59
+msgid "None - I will style it myself (no CSS loaded)"
+msgstr "Ninguno - Lo diseñaré yo mismo (sin CSS cargado)"
+
+#: core/Helpers/style-presets.php:72
+msgid "Style Preset"
+msgstr "Preset de estilo"
+
+#: core/Helpers/style-presets.php:73
+msgid "Choose a style preset or use theme inheritance"
+msgstr "Elija un preset de estilo o use la herencia del tema"
+
+#: core/Helpers/style-presets.php:93
+msgid "Dark Mode"
+msgstr "Modo oscuro"
+
+#: core/Helpers/style-presets.php:94
+msgid "How to detect and apply dark mode styles"
+msgstr "Cómo detectar y aplicar los estilos del modo oscuro"
+
+#: core/Helpers/style-presets.php:98
+msgid "None - Disable dark mode support"
+msgstr "Ninguno - Desactivar el soporte de modo oscuro"
+
+#: core/Helpers/style-presets.php:99
+msgid "System - Use system preference (prefers-color-scheme)"
+msgstr "Sistema - Usar la preferencia del sistema (prefers-color-scheme)"
+
+#: core/Helpers/style-presets.php:100
+msgid "Auto - Smart detection (attribute + media + class)"
+msgstr "Automático - Detección inteligente (atributo + media + clase)"
+
+#: core/Helpers/utilities.php:276
+msgid "Content does not meet indexing requirements (too short or empty)"
+msgstr "El contenido no cumple los requisitos de indexación (demasiado corto o vacío)"
+
+#: core/Helpers/utilities.php:277
+msgid "Content is too short for indexing"
+msgstr "El contenido es demasiado corto para la indexación"
+
+#: core/Helpers/utilities.php:278
+msgid "Post has no content to index"
+msgstr "La entrada no tiene contenido para indexar"
+
+#: core/Helpers/utilities.php:279
+msgid "Post is password protected"
+msgstr "La entrada está protegida con contraseña"
+
+#: core/Helpers/utilities.php:280
+msgid "Post type is not configured for indexing"
+msgstr "El tipo de entrada no está configurado para la indexación"
+
+#: core/Helpers/utilities.php:281
+msgid "Post status is not configured for indexing"
+msgstr "El estado de la entrada no está configurado para la indexación"
+
+#: core/Helpers/utilities.php:285
+msgid "Content is too short for AI generation"
+msgstr "El contenido es demasiado corto para la generación con IA"
+
+#: core/Helpers/utilities.php:286
+msgid "Post has no content for AI to analyze"
+msgstr "La entrada no tiene contenido para que la IA analice"
+
+#: core/Helpers/utilities.php:287
+msgid "Post must be indexed first"
+msgstr "La entrada debe indexarse primero"
+
+#: core/Helpers/utilities.php:288
+msgid "Post has no embeddings data"
+msgstr "La entrada no tiene datos de incorporaciones"
+
+#: core/Helpers/utilities.php:289
+msgid "Insufficient content for this task"
+msgstr "Contenido insuficiente para esta tarea"
+
+#: core/Helpers/utilities.php:290
+msgid "No suitable paragraphs found"
+msgstr "No se encontraron párrafos adecuados"
+
+#: core/Helpers/utilities.php:291
+msgid "No highlights available"
+msgstr "No hay destacados disponibles"
+
+#: core/Helpers/utilities.php:292
+msgid "AI processing error occurred"
+msgstr "Se produjo un error en el procesamiento de IA"
+
+#: core/Helpers/utilities.php:293
+msgid "AI response validation failed"
+msgstr "La validación de la respuesta de IA falló"
+
+#: core/Helpers/utilities.php:294
+msgid "No response received from AI"
+msgstr "No se recibió respuesta de la IA"
+
+#: core/Helpers/utilities.php:295
+msgid "Failed to process AI response"
+msgstr "No se pudo procesar la respuesta de la IA"
+
+#: core/Indexing/Indexing.php:171
+msgid "Cron indexing disabled"
+msgstr "Indexación por cron desactivada"
+
+#. translators: %s: schedule frequency display name
+#: core/Indexing/Indexing.php:219
+#, php-format
+msgid "Cron indexing scheduled: %s"
+msgstr "Indexación por cron programada: %s"
+
+#: core/Indexing/Indexing.php:253
+msgid "Cron indexing: No posts need indexing"
+msgstr "Indexación por cron: ninguna entrada necesita indexación"
+
+#. translators: %d: number of items indexed
+#: core/Indexing/Indexing.php:289
+#, php-format
+msgid "%d item indexed"
+msgid_plural "%d items indexed"
+msgstr[0] "%d elemento indexado"
+msgstr[1] "%d elementos indexados"
+
+#. translators: %s: comma-separated list of counts
+#: core/Indexing/Indexing.php:312
+#, php-format
+msgid "Cron indexing: %s"
+msgstr "Indexación por cron: %s"
+
+#. translators: 1: post ID, 2: chunks count
+#: core/Indexing/Indexing.php:559
+#, php-format
+msgid "Indexed post %1$d: %2$d chunk"
+msgid_plural "Indexed post %1$d: %2$d chunks"
+msgstr[0] "Entrada %1$d indexada: %2$d fragmento"
+msgstr[1] "Entrada %1$d indexada: %2$d fragmentos"
+
+#. translators: 1: post ID, 2: error message
+#: core/Indexing/Indexing.php:618
+#, php-format
+msgid "Failed to index post %1$d: %2$s"
+msgstr "No se pudo indexar la entrada %1$d: %2$s"
+
+#. translators: %d: number of vectors
+#: core/Indexing/Indexing.php:1166
+#, php-format
+msgid "Cleared indexing data: %d vector removed"
+msgid_plural "Cleared indexing data: %d vectors removed"
+msgstr[0] "Datos de indexación eliminados: %d vector eliminado"
+msgstr[1] "Datos de indexación eliminados: %d vectores eliminados"
+
+#. translators: %d: post ID
+#: core/Indexing/Indexing.php:1415
+#, php-format
+msgid "Auto-indexed post %d on save"
+msgstr "Entrada %d indexada automáticamente al guardar"
+
+#: core/Preview/Preview_Handler.php:170
+msgid "You do not have permission to access this page."
+msgstr "No tiene permiso para acceder a esta página."
+
+#: core/Preview/Preview_Handler.php:190
+msgid "Security check failed."
+msgstr "La verificación de seguridad falló."
+
+#: core/Preview/Preview_Handler.php:194
+#: core/Rest/Controllers/Modules_Controller.php:143
+#: core/Rest/Controllers/Modules_Controller.php:203
+#: core/Rest/Controllers/Module_Interface_Controller.php:98
+#: core/Rest/Controllers/Module_Interface_Controller.php:168
+#: core/Rest/Controllers/Module_Interface_Controller.php:303
+#: core/Rest/Controllers/Stats_Controller.php:193
+#: core/Rest/Controllers/Stats_Controller.php:477
+msgid "Module slug is required."
+msgstr "El slug del módulo es obligatorio."
+
+#: core/Preview/Preview_Handler.php:200
+#: core/Rest/Controllers/Module_Interface_Controller.php:107
+#: core/Rest/Controllers/Module_Interface_Controller.php:185
+#: core/Rest/Controllers/Module_Interface_Controller.php:312
+#: core/Rest/Controllers/Preview_Controller.php:133
+#: core/Rest/Controllers/Preview_Controller.php:184
+#: core/Rest/Controllers/Preview_Controller.php:241
+#: core/Rest/Controllers/Preview_Controller.php:333
+#: core/Rest/Controllers/Settings_Controller.php:267
+#: core/Rest/Controllers/Stats_Controller.php:203
+msgid "Module not found."
+msgstr "Módulo no encontrado."
+
+#: core/Preview/Preview_Handler.php:284
+msgid "Post ID is required for real preview."
+msgstr "Se requiere el ID de entrada para la vista previa real."
+
+#: core/Preview/Preview_Handler.php:289
+#: core/Rest/Controllers/Preview_Controller.php:293
+msgid "Post not found."
+msgstr "Entrada no encontrada."
+
+#: core/Preview/Preview_Handler.php:458
+msgid "Dummy Preview"
+msgstr "Vista previa ficticia"
+
+#: core/Preview/Preview_Handler.php:458
+msgid "Real Preview"
+msgstr "Vista previa real"
+
+#: core/Preview/Preview_Handler.php:530
+msgid "Sample Article: The Future of AI in Content Creation"
+msgstr "Artículo de muestra: El futuro de la IA en la creación de contenido"
+
+#: core/Preview/Preview_Handler.php:531
+msgid "Discover how artificial intelligence is revolutionizing the way we create, curate, and consume digital content across various platforms and industries."
+msgstr "Descubra cómo la inteligencia artificial está revolucionando la forma en que creamos, cubrimos y consumimos contenido digital en diversas plataformas e industrias."
+
+#: core/Preview/Preview_Handler.php:534
+msgid "Artificial Intelligence has become an integral part of our daily lives, transforming industries from healthcare to entertainment. In the realm of content creation, AI is opening up new possibilities that were once thought impossible."
+msgstr "La inteligencia artificial se ha convertido en una parte integral de nuestra vida cotidiana, transformando industrias desde la atención sanitaria hasta el entretenimiento. En el ámbito de la creación de contenido, la IA está abriendo nuevas posibilidades que antes se consideraban imposibles."
+
+#: core/Preview/Preview_Handler.php:535
+msgid "Modern AI systems can now generate high-quality written content, create stunning visual art, and even compose music. These capabilities are not meant to replace human creativity, but rather to augment and enhance it, allowing creators to focus on what they do best."
+msgstr "Los sistemas modernos de IA ya pueden generar contenido escrito de alta calidad, crear impresionantes obras de arte visual e incluso componer música. Estas capacidades no pretenden reemplazar la creatividad humana, sino ampliarla y mejorarla, permitiendo que los creadores se centren en lo que mejor saben hacer."
+
+#: core/Preview/Preview_Handler.php:536
+msgid "The technology behind these systems involves sophisticated machine learning models that have been trained on vast amounts of data. These models can understand context, maintain consistency, and even adapt their output based on specific requirements and styles."
+msgstr "La tecnología detrás de estos sistemas implica sofisticados modelos de aprendizaje automático que han sido entrenados con enormes cantidades de datos. Estos modelos pueden comprender el contexto, mantener la coherencia e incluso adaptar su producción según requisitos y estilos específicos."
+
+#: core/Preview/Preview_Handler.php:537
+msgid "As we look to the future, the integration of AI in content creation workflows will likely become even more seamless. Tools will become more intuitive, results more impressive, and the collaboration between human creativity and artificial intelligence more productive."
+msgstr "De cara al futuro, es probable que la integración de la IA en los flujos de trabajo de creación de contenido sea aún más fluida. Las herramientas serán más intuitivas, los resultados más impresionantes y la colaboración entre la creatividad humana y la inteligencia artificial más productiva."
+
+#: core/Preview/Preview_Handler.php:538
+msgid "The key to success in this new era is not to fear the technology, but to embrace it as a powerful tool that can help us achieve more than we ever could alone. By understanding both the capabilities and limitations of AI, we can harness its potential while maintaining the human touch that makes content truly resonate with audiences."
+msgstr "La clave del éxito en esta nueva era no es temer a la tecnología, sino adoptarla como una herramienta poderosa que puede ayudarnos a lograr más de lo que podríamos solos. Al comprender tanto las capacidades como las limitaciones de la IA, podemos aprovechar su potencial manteniendo el toque humano que hace que el contenido realmente conecte con las audiencias."
+
+#: core/Rest/Abstract_Controller.php:76
+msgid "Invalid JSON data."
+msgstr "Datos JSON no válidos."
+
+#. translators: %s: field name
+#: core/Rest/Abstract_Controller.php:85
+#, php-format
+msgid "Field \"%s\" is required."
+msgstr "El campo \"%s\" es obligatorio."
+
+#: core/Rest/Controllers/AI_Stats_Controller.php:98
+msgid "Failed to retrieve AI statistics."
+msgstr "No se pudieron recuperar las estadísticas de IA."
+
+#: core/Rest/Controllers/Cleanup_Controller.php:56
+msgid "Cache group to clear. If empty, clears all cache."
+msgstr "Grupo de caché a borrar. Si está vacío, borra toda la caché."
+
+#. translators: %1$d: number of entries, %2$s: group name
+#: core/Rest/Controllers/Cleanup_Controller.php:147
+#, php-format
+msgid "Cleared %1$d cache entries from group \"%2$s\"."
+msgstr "Se han eliminado %1$d entradas de caché del grupo \"%2$s\"."
+
+#. translators: %d: number of entries
+#: core/Rest/Controllers/Cleanup_Controller.php:155
+#, php-format
+msgid "Cleared %d cache entries."
+msgstr "Se borraron %d entradas de caché."
+
+#. translators: %d: number of entries
+#: core/Rest/Controllers/Cleanup_Controller.php:191
+#, php-format
+msgid "Cleared %d statistics records."
+msgstr "Se borraron %d registros de estadísticas."
+
+#: core/Rest/Controllers/Cleanup_Controller.php:194
+#: core/Rest/Controllers/Stats_Controller.php:627
+msgid "Failed to clear statistics."
+msgstr "No se pudieron borrar las estadísticas."
+
+#. translators: %d: number of entries
+#: core/Rest/Controllers/Cleanup_Controller.php:216
+#, php-format
+msgid "Cleared %d log records."
+msgstr "Se borraron %d registros de actividad."
+
+#: core/Rest/Controllers/Config_Controller.php:90
+msgid "Failed to retrieve app config."
+msgstr "No se pudo recuperar la configuración de la aplicación."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:237
+msgid "Failed to get generation stats."
+msgstr "No se pudieron obtener las estadísticas de generación."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:292
+#: core/Rest/Controllers/Indexing_Controller.php:257
+msgid "Failed to get next post."
+msgstr "No se pudo obtener la siguiente entrada."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:313
+#: core/Rest/Controllers/Content_Generation_Controller.php:428
+msgid "Post not found"
+msgstr "Entrada no encontrada"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:324
+msgid "Content generation failed"
+msgstr "La generación de contenido falló"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:335
+msgid "Content generated successfully"
+msgstr "Contenido generado correctamente"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:338
+msgid "All tasks skipped or up to date"
+msgstr "Todas las tareas omitidas o actualizadas"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:340
+msgid "Content is up to date"
+msgstr "El contenido está actualizado"
+
+#. translators: %d: post ID
+#: core/Rest/Controllers/Content_Generation_Controller.php:358
+#, php-format
+msgid "Failed to generate content for post %d."
+msgstr "No se pudo generar contenido para la entrada %d."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:378
+msgid "Confirmation is required to clear content"
+msgstr "Se requiere confirmación para borrar el contenido"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:388
+#: core/Rest/Controllers/Content_Generation_Controller.php:438
+msgid "Failed to clear content"
+msgstr "No se pudo borrar el contenido"
+
+#. translators: %d: number of content records cleared
+#: core/Rest/Controllers/Content_Generation_Controller.php:400
+#, php-format
+msgid "Successfully cleared %d content record"
+msgid_plural "Successfully cleared %d content records"
+msgstr[0] "%d registro de contenido eliminado correctamente"
+msgstr[1] "%d registros de contenido eliminados correctamente"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:411
+msgid "Failed to clear content."
+msgstr "No se pudo borrar el contenido."
+
+#. translators: %d: Post ID
+#: core/Rest/Controllers/Content_Generation_Controller.php:452
+#, php-format
+msgid "Successfully cleared generation data for post %d."
+msgstr "Se borraron correctamente los datos de generación para la entrada %d."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:458
+msgid "Failed to clear post content."
+msgstr "No se pudo borrar el contenido de la entrada."
+
+#. translators: %d: number of posts
+#: core/Rest/Controllers/Content_Generation_Controller.php:477
+#, php-format
+msgid "Successfully cleared skipped status from %d post"
+msgid_plural "Successfully cleared skipped status from %d posts"
+msgstr[0] "Estado omitido eliminado correctamente de %d entrada"
+msgstr[1] "Estado omitido eliminado correctamente de %d entradas"
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:489
+#: core/Rest/Controllers/Content_Generation_Controller.php:501
+#: core/Rest/Controllers/Indexing_Controller.php:408
+#: core/Rest/Controllers/Indexing_Controller.php:420
+msgid "Failed to clear skipped data."
+msgstr "No se pudieron borrar los datos omitidos."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:539
+#: core/Rest/Controllers/Indexing_Controller.php:457
+msgid "Failed to get activity."
+msgstr "No se pudo obtener la actividad."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:557
+#: core/Rest/Controllers/Indexing_Controller.php:475
+msgid "Activity cleared successfully."
+msgstr "Actividad borrada correctamente."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:568
+#: core/Rest/Controllers/Indexing_Controller.php:486
+msgid "Failed to clear activity."
+msgstr "No se pudo borrar la actividad."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:601
+#: core/Rest/Controllers/Indexing_Controller.php:589
+msgid "Failed to get cron status."
+msgstr "No se pudo obtener el estado del cron."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:622
+msgid "Generation cron executed successfully."
+msgstr "El cron de generación se ejecutó correctamente."
+
+#: core/Rest/Controllers/Content_Generation_Controller.php:632
+#: core/Rest/Controllers/Indexing_Controller.php:620
+msgid "Failed to run cron."
+msgstr "No se pudo ejecutar el cron."
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:98
+#: core/Rest/Controllers/Extension_Interface_Controller.php:168
+#: core/Rest/Controllers/Extension_Interface_Controller.php:250
+msgid "Extension slug is required."
+msgstr "El slug de la extensión es obligatorio."
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:107
+#: core/Rest/Controllers/Extension_Interface_Controller.php:185
+#: core/Rest/Controllers/Extension_Interface_Controller.php:259
+msgid "Extension not found."
+msgstr "Extensión no encontrada."
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:115
+#: core/Rest/Controllers/Extension_Interface_Controller.php:193
+#: core/Rest/Controllers/Extension_Interface_Controller.php:267
+msgid "Extension has no settings."
+msgstr "La extensión no tiene configuración."
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:138
+msgid "Extension interface loaded successfully."
+msgstr "Interfaz de extensión cargada correctamente."
+
+#. translators: %s: Error message
+#: core/Rest/Controllers/Extension_Interface_Controller.php:147
+#, php-format
+msgid "Failed to load extension interface: %s"
+msgstr "No se pudo cargar la interfaz de extensión: %s"
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:176
+#: core/Rest/Controllers/Module_Interface_Controller.php:176
+msgid "Settings data is required and must be an object."
+msgstr "Los datos de configuración son obligatorios y deben ser un objeto."
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:209
+msgid "Extension interface updated successfully."
+msgstr "Interfaz de extensión actualizada correctamente."
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:220
+msgid "Settings validation failed."
+msgstr "La validación de la configuración falló."
+
+#. translators: %s: Error message
+#: core/Rest/Controllers/Extension_Interface_Controller.php:230
+#, php-format
+msgid "Failed to update extension interface: %s"
+msgstr "No se pudo actualizar la interfaz de extensión: %s"
+
+#: core/Rest/Controllers/Extension_Interface_Controller.php:282
+msgid "Extension fields loaded successfully."
+msgstr "Campos de extensión cargados correctamente."
+
+#. translators: %s: Error message
+#: core/Rest/Controllers/Extension_Interface_Controller.php:291
+#, php-format
+msgid "Failed to load extension fields: %s"
+msgstr "No se pudieron cargar los campos de extensión: %s"
+
+#: core/Rest/Controllers/Indexing_Controller.php:82
+msgid "Indexing mode. Defaults to incremental."
+msgstr "Modo de indexación. Por defecto es incremental."
+
+#: core/Rest/Controllers/Indexing_Controller.php:91
+msgid "Zero-based offset to page through posts."
+msgstr "Desplazamiento base cero para paginar entradas."
+
+#: core/Rest/Controllers/Indexing_Controller.php:196
+msgid "Failed to get indexing stats."
+msgstr "No se pudieron obtener las estadísticas de indexación."
+
+#. translators: %d: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:286
+#, php-format
+msgid "Post %d indexed successfully."
+msgstr "Entrada %d indexada correctamente."
+
+#. translators: %d: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:300
+#, php-format
+msgid "Post %d skipped"
+msgstr "Entrada %d omitida"
+
+#. translators: %d: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:309
+#, php-format
+msgid "Failed to index post %d"
+msgstr "No se pudo indexar la entrada %d"
+
+#. translators: %d: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:321
+#, php-format
+msgid "Unexpected response format for post %d"
+msgstr "Formato de respuesta inesperado para la entrada %d"
+
+#. translators: 1: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:338
+#, php-format
+msgid "Failed to index post %1$d."
+msgstr "No se pudo indexar la entrada %1$d."
+
+#. translators: 1: Count of vectors
+#: core/Rest/Controllers/Indexing_Controller.php:361
+#, php-format
+msgid "Successfully cleared %1$d vectors."
+msgstr "Se borraron correctamente %1$d vectores."
+
+#: core/Rest/Controllers/Indexing_Controller.php:368
+#: core/Rest/Controllers/Indexing_Controller.php:380
+msgid "Failed to clear indexing data."
+msgstr "No se pudieron borrar los datos de indexación."
+
+#. translators: 1: Count of posts
+#: core/Rest/Controllers/Indexing_Controller.php:401
+#, php-format
+msgid "Successfully cleared skipped status from %1$d posts."
+msgstr "Se borró correctamente el estado de omisión de %1$d entradas."
+
+#. translators: 1: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:509
+#, php-format
+msgid "Post %1$d removed from index successfully."
+msgstr "La entrada %1$d se eliminó del índice correctamente."
+
+#. translators: 1: Post ID
+#: core/Rest/Controllers/Indexing_Controller.php:518
+#: core/Rest/Controllers/Indexing_Controller.php:535
+#, php-format
+msgid "Failed to remove post %1$d from index."
+msgstr "No se pudo eliminar la entrada %1$d del índice."
+
+#: core/Rest/Controllers/Indexing_Controller.php:610
+msgid "Indexing cron executed successfully."
+msgstr "El cron de indexación se ejecutó correctamente."
+
+#: core/Rest/Controllers/Logs_Controller.php:76
+msgid "Number of days to keep logs"
+msgstr "Número de días para conservar los registros"
+
+#. translators: %s: Invalid log levels
+#: core/Rest/Controllers/Logs_Controller.php:142
+#, php-format
+msgid "Invalid log levels: %1$s. Valid levels are: %2$s"
+msgstr "Niveles de registro no válidos: %1$s. Los niveles válidos son: %2$s"
+
+#. translators: %d: Number of deleted logs
+#: core/Rest/Controllers/Logs_Controller.php:286
+#, php-format
+msgid "Deleted %1$d log entries older than %2$d days."
+msgstr "Se eliminaron %1$d entradas de registro con más de %2$d días."
+
+#. translators: %d: Number of deleted logs
+#: core/Rest/Controllers/Logs_Controller.php:318
+#, php-format
+msgid "Deleted all %d log entries."
+msgstr "Se eliminaron todas las %d entradas de registro."
+
+#: core/Rest/Controllers/Logs_Controller.php:365
+msgid "No logs found to export"
+msgstr "No se encontraron registros para exportar"
+
+#: core/Rest/Controllers/Logs_Controller.php:376
+msgid "Failed to generate export file"
+msgstr "No se pudo generar el archivo de exportación"
+
+#: core/Rest/Controllers/Logs_Controller.php:524
+msgid "Export format"
+msgstr "Formato de exportación"
+
+#: core/Rest/Controllers/Logs_Controller.php:544
+msgid "Filter by log level (comma-separated for multiple)"
+msgstr "Filtrar por nivel de registro (separados por comas para varios)"
+
+#: core/Rest/Controllers/Logs_Controller.php:548
+msgid "Filter by component"
+msgstr "Filtrar por componente"
+
+#: core/Rest/Controllers/Logs_Controller.php:552
+msgid "Filter by module"
+msgstr "Filtrar por módulo"
+
+#: core/Rest/Controllers/Logs_Controller.php:556
+msgid "Filter by user ID"
+msgstr "Filtrar por ID de usuario"
+
+#: core/Rest/Controllers/Logs_Controller.php:560
+msgid "Filter logs from this date"
+msgstr "Filtrar registros desde esta fecha"
+
+#: core/Rest/Controllers/Logs_Controller.php:565
+msgid "Filter logs until this date"
+msgstr "Filtrar registros hasta esta fecha"
+
+#: core/Rest/Controllers/Logs_Controller.php:570
+msgid "Search in log messages and operations"
+msgstr "Buscar en mensajes y operaciones de registro"
+
+#: core/Rest/Controllers/Logs_Controller.php:574
+msgid "Current page of results"
+msgstr "Página actual de resultados"
+
+#: core/Rest/Controllers/Logs_Controller.php:580
+msgid "Number of results per page"
+msgstr "Número de resultados por página"
+
+#: core/Rest/Controllers/Logs_Controller.php:587
+msgid "Sort results by field"
+msgstr "Ordenar resultados por campo"
+
+#: core/Rest/Controllers/Logs_Controller.php:593
+msgid "Sort order"
+msgstr "Orden de clasificación"
+
+#: core/Rest/Controllers/Modules_Controller.php:129
+msgid "Failed to retrieve modules."
+msgstr "No se pudieron recuperar los módulos."
+
+#: core/Rest/Controllers/Modules_Controller.php:170
+msgid "Module enabled successfully."
+msgstr "Módulo activado correctamente."
+
+#: core/Rest/Controllers/Modules_Controller.php:179
+#: core/Rest/Controllers/Modules_Controller.php:189
+msgid "Failed to enable module."
+msgstr "No se pudo activar el módulo."
+
+#: core/Rest/Controllers/Modules_Controller.php:230
+msgid "Module disabled successfully."
+msgstr "Módulo desactivado correctamente."
+
+#: core/Rest/Controllers/Modules_Controller.php:239
+#: core/Rest/Controllers/Modules_Controller.php:249
+msgid "Failed to disable module."
+msgstr "No se pudo desactivar el módulo."
+
+#: core/Rest/Controllers/Module_Interface_Controller.php:115
+#: core/Rest/Controllers/Module_Interface_Controller.php:193
+#: core/Rest/Controllers/Module_Interface_Controller.php:320
+msgid "Module has no settings."
+msgstr "El módulo no tiene configuración."
+
+#: core/Rest/Controllers/Module_Interface_Controller.php:138
+msgid "Module interface loaded successfully."
+msgstr "Interfaz del módulo cargada correctamente."
+
+#. translators: %s: Error message
+#: core/Rest/Controllers/Module_Interface_Controller.php:147
+#, php-format
+msgid "Failed to load module interface: %s"
+msgstr "No se pudo cargar la interfaz del módulo: %s"
+
+#: core/Rest/Controllers/Module_Interface_Controller.php:243
+msgid "Module interface updated successfully."
+msgstr "Interfaz del módulo actualizada correctamente."
+
+#: core/Rest/Controllers/Module_Interface_Controller.php:264
+msgid "Interface validation failed."
+msgstr "La validación de la interfaz falló."
+
+#. translators: %s: Error message
+#: core/Rest/Controllers/Module_Interface_Controller.php:283
+#, php-format
+msgid "Failed to update module interface: %s"
+msgstr "No se pudo actualizar la interfaz del módulo: %s"
+
+#: core/Rest/Controllers/Module_Interface_Controller.php:335
+msgid "Module fields loaded successfully."
+msgstr "Campos del módulo cargados correctamente."
+
+#. translators: %s: Error message
+#: core/Rest/Controllers/Module_Interface_Controller.php:344
+#, php-format
+msgid "Failed to load module fields: %s"
+msgstr "No se pudieron cargar los campos del módulo: %s"
+
+#: core/Rest/Controllers/Post_Status_Controller.php:277
+msgid "You do not have permission to edit this post."
+msgstr "No tiene permiso para editar esta entrada."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:329
+msgid "Exclusion settings updated."
+msgstr "Configuración de exclusiones actualizada."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:346
+msgid "Invalid module."
+msgstr "Módulo no válido."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:356
+msgid "Auto-insert preference updated."
+msgstr "Preferencia de inserción automática actualizada."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:373
+msgid "Post is excluded from indexing."
+msgstr "La entrada está excluida de la indexación."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:382
+msgid "Indexing system is not available."
+msgstr "El sistema de indexación no está disponible."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:401
+msgid "Indexing failed."
+msgstr "La indexación falló."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:427
+msgid "Post indexed successfully."
+msgstr "Entrada indexada correctamente."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:450
+msgid "Post is excluded from generation."
+msgstr "La entrada está excluida de la generación."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:459
+#: core/Rest/Controllers/Post_Status_Controller.php:532
+#: core/Rest/Controllers/Post_Status_Controller.php:577
+#: core/Rest/Controllers/Post_Status_Controller.php:638
+msgid "Content generator is not available."
+msgstr "El generador de contenido no está disponible."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:516
+msgid "Generation completed."
+msgstr "Generación completada."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:586
+#: core/Rest/Controllers/Post_Status_Controller.php:647
+msgid "Task not found."
+msgstr "Tarea no encontrada."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:594
+msgid "This task does not support content override."
+msgstr "Esta tarea no admite sobreescritura de contenido."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:620
+msgid "Override saved successfully."
+msgstr "Sobreescritura guardada correctamente."
+
+#: core/Rest/Controllers/Post_Status_Controller.php:661
+msgid "Override deleted successfully."
+msgstr "Sobreescritura eliminada correctamente."
+
+#: core/Rest/Controllers/Preview_Controller.php:143
+msgid "Settings are required."
+msgstr "La configuración es obligatoria."
+
+#: core/Rest/Controllers/Preview_Controller.php:196
+#: core/Rest/Controllers/Preview_Controller.php:281
+msgid "No generated content available yet."
+msgstr "Aún no hay contenido generado disponible."
+
+#: core/Rest/Controllers/Settings_Controller.php:145
+msgid "Failed to retrieve settings."
+msgstr "No se pudo recuperar la configuración."
+
+#: core/Rest/Controllers/Settings_Controller.php:198
+msgid "Settings partially saved with validation warnings."
+msgstr "Configuración guardada parcialmente con advertencias de validación."
+
+#: core/Rest/Controllers/Settings_Controller.php:220
+msgid "Settings updated successfully."
+msgstr "Configuración actualizada correctamente."
+
+#: core/Rest/Controllers/Settings_Controller.php:234
+msgid "Failed to update settings."
+msgstr "No se pudo actualizar la configuración."
+
+#: core/Rest/Controllers/Settings_Controller.php:246
+msgid "Internal error occurred."
+msgstr "Se produjo un error interno."
+
+#: core/Rest/Controllers/Settings_Controller.php:272
+msgid "Callback method not found."
+msgstr "Método de devolución de llamada no encontrado."
+
+#: core/Rest/Controllers/Settings_Controller.php:279
+msgid "Invalid callback response."
+msgstr "Respuesta de devolución de llamada no válida."
+
+#: core/Rest/Controllers/Settings_Controller.php:307
+msgid "Failed to render custom field."
+msgstr "No se pudo renderizar el campo personalizado."
+
+#: core/Rest/Controllers/Settings_Controller.php:346
+msgid "Settings exported successfully."
+msgstr "Configuración exportada correctamente."
+
+#: core/Rest/Controllers/Settings_Controller.php:358
+msgid "Failed to export settings."
+msgstr "No se pudo exportar la configuración."
+
+#: core/Rest/Controllers/Settings_Controller.php:377
+msgid "Invalid import data structure. Must contain settings or modules data."
+msgstr "Estructura de datos de importación no válida. Debe contener datos de configuración o módulos."
+
+#. translators: %d: number of failures
+#: core/Rest/Controllers/Settings_Controller.php:444
+#, php-format
+msgid "Settings imported with %d failures. Check errors for details."
+msgstr "Configuración importada con %d errores. Consulte los detalles en los mensajes de error."
+
+#: core/Rest/Controllers/Settings_Controller.php:460
+msgid "Settings imported successfully."
+msgstr "Configuración importada correctamente."
+
+#: core/Rest/Controllers/Settings_Controller.php:472
+msgid "Failed to import settings."
+msgstr "No se pudo importar la configuración."
+
+#: core/Rest/Controllers/Stats_Controller.php:46
+msgid "Module slug"
+msgstr "Slug del módulo"
+
+#: core/Rest/Controllers/Stats_Controller.php:51
+msgid "Action type: impression, click, or read_time"
+msgstr "Tipo de acción: impresión, clic o read_time"
+
+#: core/Rest/Controllers/Stats_Controller.php:57
+msgid "Unique visitor hash for deduplication"
+msgstr "Hash de visitante único para deduplicación"
+
+#: core/Rest/Controllers/Stats_Controller.php:63
+msgid "Read time duration in seconds (for read_time action)"
+msgstr "Duración del tiempo de lectura en segundos (para la acción read_time)"
+
+#: core/Rest/Controllers/Stats_Controller.php:105
+msgid "Module slug (optional, empty for all)"
+msgstr "Slug del módulo (opcional, vacío para todos)"
+
+#: core/Rest/Controllers/Stats_Controller.php:129
+msgid "Array of module slugs"
+msgstr "Array de slugs de módulos"
+
+#: core/Rest/Controllers/Stats_Controller.php:148
+msgid "Module slug to toggle"
+msgstr "Slug del módulo a alternar"
+
+#: core/Rest/Controllers/Stats_Controller.php:213
+msgid "Duration must be at least 1 second."
+msgstr "La duración debe ser de al menos 1 segundo."
+
+#: core/Rest/Controllers/Stats_Controller.php:226
+msgid "Failed to track event."
+msgstr "No se pudo registrar el evento."
+
+#: core/Rest/Controllers/Stats_Controller.php:450
+msgid "Modules must be an array."
+msgstr "Los módulos deben ser un array."
+
+#: core/Rest/Controllers/Stats_Controller.php:635
+msgid "All statistics have been cleared."
+msgstr "Todas las estadísticas han sido borradas."
+
+#: core/Rest/Controllers/Stats_Controller.php:655
+msgid "Time period: today, 7d, 30d, or all"
+msgstr "Período de tiempo: today, 7d, 30d o all"
+
+#: core/Rest/Controllers/Stats_Controller.php:671
+msgid "Total Impressions"
+msgstr "Impresiones totales"
+
+#: core/Rest/Controllers/Stats_Controller.php:672
+msgid "Number of times AI modules were displayed to visitors on your site."
+msgstr "Número de veces que los módulos de IA se mostraron a los visitantes de su sitio."
+
+#: core/Rest/Controllers/Stats_Controller.php:675
+msgid "Unique Visitors"
+msgstr "Visitantes únicos"
+
+#: core/Rest/Controllers/Stats_Controller.php:676
+msgid "Individual visitors who saw at least one AI module. Each visitor is counted once per day."
+msgstr "Visitantes individuales que vieron al menos un módulo de IA. Cada visitante se cuenta una vez al día."
+
+#: core/Rest/Controllers/Stats_Controller.php:679
+msgid "Total Clicks"
+msgstr "Clics totales"
+
+#: core/Rest/Controllers/Stats_Controller.php:680
+msgid "Number of interactions with AI module content (clicks on links, buttons, recommendations)."
+msgstr "Número de interacciones con el contenido de los módulos de IA (clics en enlaces, botones, recomendaciones)."
+
+#: core/Rest/Controllers/Stats_Controller.php:683
+msgid "Click-Through Rate"
+msgstr "Tasa de clics (CTR)"
+
+#: core/Rest/Controllers/Stats_Controller.php:684
+msgid "Percentage of impressions that resulted in a click. Higher CTR indicates more engaging content."
+msgstr "Porcentaje de impresiones que generaron un clic. Un CTR más alto indica contenido más atractivo."
+
+#: core/Rest/Controllers/Stats_Controller.php:687
+msgid "Avg. Read Time"
+msgstr "Tiempo de lectura medio"
+
+#: core/Rest/Controllers/Stats_Controller.php:688
+msgid "Average time visitors spent viewing the module content. Higher time indicates more engaging content."
+msgstr "Tiempo medio que los visitantes pasaron viendo el contenido del módulo. Un tiempo mayor indica contenido más atractivo."
+
+#: core/Rest/Controllers/Stats_Controller.php:691
+msgid "Read Time"
+msgstr "Tiempo de lectura"
+
+#: core/Rest/Controllers/Stats_Controller.php:692
+msgid "Total time visitors spent viewing the module content across all sessions."
+msgstr "Tiempo total que los visitantes pasaron viendo el contenido del módulo en todas las sesiones."
+
+#: core/Rest/Controllers/Stats_Controller.php:695
+msgid "Active Modules"
+msgstr "Módulos activos"
+
+#: core/Rest/Controllers/Stats_Controller.php:696
+msgid "Number of AI modules that received at least one impression in this period."
+msgstr "Número de módulos de IA que recibieron al menos una impresión en este período."
+
+#: core/Rest/Controllers/Stats_Controller.php:710
+msgid "last 7 days"
+msgstr "últimos 7 días"
+
+#: core/Rest/Controllers/Stats_Controller.php:711
+msgid "last 30 days"
+msgstr "últimos 30 días"
+
+#: core/Rest/Controllers/Stats_Controller.php:712
+msgid "all time"
+msgstr "todo el tiempo"
+
+#: core/Rest/Controllers/Stats_Controller.php:796
+msgid "No data recorded for this metric in either period."
+msgstr "No se han registrado datos para esta métrica en ninguno de los períodos."
+
+#: core/Rest/Controllers/Stats_Controller.php:806
+msgid "New"
+msgstr "New"
+
+#. translators: %s: previous period date range
+#: core/Rest/Controllers/Stats_Controller.php:809
+#, php-format
+msgid "First data for this metric. No previous data available%s."
+msgstr "Primeros datos para esta métrica. No hay datos anteriores disponibles%s."
+
+#: core/Rest/Controllers/Stats_Controller.php:823
+msgid "No data"
+msgstr "Sin datos"
+
+#. translators: %s: previous period value
+#: core/Rest/Controllers/Stats_Controller.php:826
+#, php-format
+msgid "No data recorded yet for this period. Previous: %s"
+msgstr "Aún no se han registrado datos para este período. Anterior: %s"
+
+#. translators: 1: change label, 2: previous value, 3: current value, 4: period label
+#: core/Rest/Controllers/Stats_Controller.php:860
+#, php-format
+msgid "%1$s compared to previous %4$s (%2$s → %3$s)"
+msgstr "%1$s comparado con el %4$s anterior (%2$s → %3$s)"
+
+#. translators: %s: resource type
+#: core/Rest/Traits/Response_Trait.php:109
+#, php-format
+msgid "%s not found."
+msgstr "%s no encontrado."
+
+#: core/Utils/Field_Validator.php:55
+msgid "This field is required."
+msgstr "Este campo es obligatorio."
+
+#: core/Utils/Field_Validator.php:61
+msgid "Invalid format."
+msgstr "Formato no válido."
+
+#: core/Utils/Field_Validator.php:100
+msgid "Invalid dimension format. Use values like 16px, 2rem, 1.5em, or 100%."
+msgstr "Formato de dimensión no válido. Use valores como 16px, 2rem, 1.5em o 100%."
+
+#. translators: %s: minimum value for validation
+#: core/Utils/Field_Validator.php:110
+#, php-format
+msgid "Value must be at least %s."
+msgstr "El valor debe ser al menos %s."
+
+#. translators: %s: maximum value for validation
+#: core/Utils/Field_Validator.php:115
+#, php-format
+msgid "Value must be at most %s."
+msgstr "El valor debe ser como máximo %s."
+
+#: modules/ai-paragraph-highlights/interface.php:16
+#: modules/ai-quote-puller/interface.php:16
+#: modules/ai-recommendations/interface.php:19
+msgid "Welcome"
+msgstr "Bienvenida"
+
+#: modules/ai-paragraph-highlights/interface.php:17
+#: modules/ai-quote-puller/interface.php:17
+#: modules/ai-recommendations/interface.php:20
+msgid "Overview, metrics, and quick utilities for this module"
+msgstr "Descripción general, métricas y utilidades rápidas de este módulo"
+
+#: modules/ai-paragraph-highlights/interface.php:22
+#: modules/ai-quote-puller/interface.php:22
+#: modules/ai-recommendations/interface.php:25
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:78
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:77
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:76
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:76
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:76
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:76
+msgid "Settings"
+msgstr "Configuración"
+
+#: modules/ai-paragraph-highlights/interface.php:23
+#: modules/ai-quote-puller/interface.php:23
+#: modules/ai-recommendations/interface.php:26
+msgid "Configure behavior, targeting, and core options"
+msgstr "Configure el comportamiento, la orientación y las opciones principales"
+
+#: modules/ai-paragraph-highlights/interface.php:28
+#: modules/ai-quote-puller/interface.php:28
+#: modules/ai-recommendations/interface.php:31
+msgid "Design"
+msgstr "Diseño"
+
+#: modules/ai-paragraph-highlights/interface.php:29
+#: modules/ai-quote-puller/interface.php:29
+#: modules/ai-recommendations/interface.php:32
+msgid "Customize layout, spacing, and visual styling"
+msgstr "Personalice el diseño, el espaciado y el estilo visual"
+
+#: modules/ai-paragraph-highlights/interface.php:35
+#: modules/ai-quote-puller/interface.php:35
+#: modules/ai-recommendations/interface.php:38
+msgid "Documentation"
+msgstr "Documentación"
+
+#: modules/ai-paragraph-highlights/interface.php:36
+#: modules/ai-quote-puller/interface.php:36
+#: modules/ai-recommendations/interface.php:39
+msgid "Access usage guides, tips, and FAQs"
+msgstr "Acceda a guías de uso, consejos y preguntas frecuentes"
+
+#: modules/ai-paragraph-highlights/interface.php:41
+#: modules/ai-quote-puller/interface.php:41
+#: modules/ai-recommendations/interface.php:44
+msgid "Integration"
+msgstr "Integración"
+
+#: modules/ai-paragraph-highlights/interface.php:42
+#: modules/ai-quote-puller/interface.php:42
+#: modules/ai-recommendations/interface.php:45
+msgid "Find developer hooks, code samples, and APIs"
+msgstr "Encuentre hooks para desarrolladores, ejemplos de código y APIs"
+
+#: modules/ai-paragraph-highlights/interface.php:54
+#: modules/ai-quote-puller/interface.php:54
+#: modules/ai-recommendations/interface.php:57
+msgid "Utilities"
+msgstr "Utilidades"
+
+#: modules/ai-paragraph-highlights/interface.php:66
+#: modules/ai-quote-puller/interface.php:65
+#: modules/ai-recommendations/interface.php:69
+msgid "General Settings"
+msgstr "Configuración general"
+
+#: modules/ai-paragraph-highlights/interface.php:71
+msgid "Auto-Apply Highlights"
+msgstr "Aplicar destacados automáticamente"
+
+#: modules/ai-paragraph-highlights/interface.php:72
+msgid "Automatically apply highlights to key paragraphs"
+msgstr "Aplica destacados automáticamente a los párrafos clave"
+
+#: modules/ai-paragraph-highlights/interface.php:78
+#: modules/ai-quote-puller/interface.php:77
+#: modules/ai-recommendations/interface.php:81
+msgid "Post Types"
+msgstr "Tipos de entradas"
+
+#: modules/ai-paragraph-highlights/interface.php:79
+#: modules/ai-quote-puller/interface.php:78
+#: modules/ai-recommendations/interface.php:82
+msgid "Select post types where this module will be displayed"
+msgstr "Seleccione los tipos de entradas donde se mostrará este módulo"
+
+#: modules/ai-paragraph-highlights/interface.php:96
+msgid "Number of Highlights"
+msgstr "Número de destacados"
+
+#: modules/ai-paragraph-highlights/interface.php:97
+msgid "How many paragraphs to highlight (2-5 recommended)"
+msgstr "Cuántos párrafos destacar (se recomiendan 2-5)"
+
+#: modules/ai-paragraph-highlights/interface.php:128
+#: modules/ai-quote-puller/interface.php:140
+#: modules/ai-recommendations/interface.php:230
+msgid "Style"
+msgstr "Estilo"
+
+#: modules/ai-paragraph-highlights/interface.php:135
+#: modules/ai-quote-puller/interface.php:147
+#: modules/ai-recommendations/interface.php:237
+msgid "Enable Wide Alignment"
+msgstr "Activar alineación amplia"
+
+#: modules/ai-paragraph-highlights/interface.php:136
+#: modules/ai-quote-puller/interface.php:148
+#: modules/ai-recommendations/interface.php:238
+msgid "Allows widget to appear wider than regular content blocks."
+msgstr "Permite que el widget aparezca más ancho que los bloques de contenido normales."
+
+#: modules/ai-paragraph-highlights/interface.php:148
+#: modules/ai-quote-puller/interface.php:192
+#: modules/ai-recommendations/interface.php:585
+msgid "Typography"
+msgstr "Typography"
+
+#: modules/ai-paragraph-highlights/interface.php:149
+#: modules/ai-quote-puller/interface.php:193
+#: modules/ai-recommendations/interface.php:586
+msgid "Configure fonts and text sizes"
+msgstr "Configure fuentes y tamaños de texto"
+
+#: modules/ai-paragraph-highlights/interface.php:165
+msgid "Highlight Text"
+msgstr "Texto destacado"
+
+#: modules/ai-paragraph-highlights/interface.php:166
+msgid "Typography for highlighted paragraph text"
+msgstr "Tipografía para el texto de párrafos destacados"
+
+#: modules/ai-paragraph-highlights/interface.php:200
+#: modules/ai-quote-puller/interface.php:244
+#: modules/ai-recommendations/interface.php:684
+msgid "Customize color scheme"
+msgstr "Personalice el esquema de colores"
+
+#: modules/ai-paragraph-highlights/interface.php:216
+#: modules/ai-quote-puller/interface.php:260
+msgid "Background Color"
+msgstr "Color de fondo"
+
+#: modules/ai-paragraph-highlights/interface.php:217
+msgid "Background color for highlighted paragraphs"
+msgstr "Color de fondo para párrafos destacados"
+
+#: modules/ai-paragraph-highlights/interface.php:241
+#: modules/ai-quote-puller/interface.php:285
+msgid "Text Color"
+msgstr "Color de texto"
+
+#: modules/ai-paragraph-highlights/interface.php:242
+msgid "Text color for highlighted paragraphs"
+msgstr "Color de texto para párrafos destacados"
+
+#: modules/ai-paragraph-highlights/interface.php:280
+#: modules/ai-quote-puller/interface.php:374
+#: modules/ai-recommendations/interface.php:866
+msgid "Adjust spacing and padding"
+msgstr "Ajuste el espaciado y el relleno"
+
+#: modules/ai-paragraph-highlights/interface.php:296
+#: modules/ai-quote-puller/interface.php:390
+#: modules/ai-recommendations/interface.php:882
+msgid "Vertical Margin"
+msgstr "Margen vertical"
+
+#: modules/ai-paragraph-highlights/interface.php:297
+#: modules/ai-quote-puller/interface.php:391
+#: modules/ai-recommendations/interface.php:883
+msgid "Adjust the top and bottom margins of the widget container"
+msgstr "Ajuste los márgenes superior e inferior del contenedor del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:321
+#: modules/ai-quote-puller/interface.php:415
+#: modules/ai-recommendations/interface.php:907
+msgid "Padding"
+msgstr "Padding"
+
+#: modules/ai-paragraph-highlights/interface.php:322
+msgid "Adjust the inner padding of the highlighted paragraphs"
+msgstr "Ajuste el relleno interior de los párrafos destacados"
+
+#: modules/ai-paragraph-highlights/interface.php:348
+#: modules/ai-quote-puller/interface.php:442
+#: modules/ai-recommendations/interface.php:934
+msgid "Set the maximum width of the widget content"
+msgstr "Establezca el ancho máximo del contenido del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:385
+#: modules/ai-quote-puller/interface.php:504
+#: modules/ai-recommendations/interface.php:1233
+msgid "Borders & Effects"
+msgstr "Bordes y efectos"
+
+#: modules/ai-paragraph-highlights/interface.php:386
+#: modules/ai-quote-puller/interface.php:505
+msgid "Configure borders and visual effects"
+msgstr "Configure bordes y efectos visuales"
+
+#: modules/ai-paragraph-highlights/interface.php:402
+msgid "Enable Widget Accent"
+msgstr "Activar acento del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:415
+msgid "Widget Border"
+msgstr "Borde del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:420
+msgid "None"
+msgstr "Ninguno"
+
+#: modules/ai-paragraph-highlights/interface.php:444
+#: modules/ai-quote-puller/interface.php:545
+#: modules/ai-recommendations/interface.php:1274
+msgid "Border width for the widget container"
+msgstr "Grosor del borde del contenedor del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:473
+#: modules/ai-quote-puller/interface.php:584
+#: modules/ai-recommendations/interface.php:1313
+msgid "Border Color"
+msgstr "Color de borde"
+
+#: modules/ai-paragraph-highlights/interface.php:474
+#: modules/ai-quote-puller/interface.php:585
+#: modules/ai-recommendations/interface.php:1314
+msgid "Border color for the widget container"
+msgstr "Color de borde del contenedor del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:503
+msgid "Accent Width"
+msgstr "Ancho del acento"
+
+#: modules/ai-paragraph-highlights/interface.php:504
+msgid "Border width for the widget accent"
+msgstr "Grosor del borde del acento del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:544
+msgid "Starting color for the accent gradient border"
+msgstr "Color inicial del borde de degradado de acento"
+
+#: modules/ai-paragraph-highlights/interface.php:584
+msgid "Ending color for the accent gradient border"
+msgstr "Color final del borde de degradado de acento"
+
+#: modules/ai-paragraph-highlights/interface.php:624
+#: modules/ai-recommendations/interface.php:1349
+msgid "Corner roundness for the widget container"
+msgstr "Redondeo de esquinas del contenedor del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:669
+#: modules/ai-quote-puller/interface.php:665
+#: modules/ai-recommendations/interface.php:1394
+msgid "Enable Widget Shadow"
+msgstr "Activar sombra del widget"
+
+#: modules/ai-paragraph-highlights/interface.php:693
+#: modules/ai-quote-puller/interface.php:689
+#: modules/ai-recommendations/interface.php:1418
+msgid "Shadow color for the widget container"
+msgstr "Color de sombra del contenedor del widget"
+
+#: modules/ai-paragraph-highlights/module.php:32
+#: modules/ai-paragraph-highlights/module.php:57
+msgid "AI Paragraph Highlights"
+msgstr "Destacados de párrafos con IA"
+
+#: modules/ai-paragraph-highlights/module.php:33
+#: modules/ai-paragraph-highlights/module.php:66
+msgid "Softly highlights 2-3 key paragraphs to improve readability and reduce scanning without reading."
+msgstr "Destaca suavemente 2-3 párrafos clave para mejorar la legibilidad y reducir el escaneo visual sin lectura."
+
+#: modules/ai-paragraph-highlights/module.php:95
+msgid "Paragraph Highlights"
+msgstr "Destacados de párrafos"
+
+#: modules/ai-paragraph-highlights/module.php:96
+msgid "Identify key paragraphs to highlight"
+msgstr "Identifica los párrafos clave para destacar"
+
+#: modules/ai-paragraph-highlights/module.php:314
+msgid "No highlights generated for this content."
+msgstr "No se generaron destacados para este contenido."
+
+#: modules/ai-quote-puller/interface.php:70
+msgid "Auto-Insert Quote"
+msgstr "Insertar cita automáticamente"
+
+#: modules/ai-quote-puller/interface.php:71
+msgid "Automatically insert pull quote in post content"
+msgstr "Inserta automáticamente una cita destacada en el contenido de la entrada"
+
+#: modules/ai-quote-puller/interface.php:95
+msgid "Smart Insertion"
+msgstr "Inserción inteligente"
+
+#: modules/ai-quote-puller/interface.php:96
+msgid "Use AI to determine the best paragraph for inserting the pull quote. When disabled, uses the fixed paragraph number below."
+msgstr "Usa la IA para determinar el mejor párrafo donde insertar la cita destacada. Cuando está desactivado, usa el número de párrafo fijo indicado abajo."
+
+#: modules/ai-quote-puller/interface.php:110
+msgid "Insert After Paragraph"
+msgstr "Insertar después del párrafo"
+
+#: modules/ai-quote-puller/interface.php:111
+msgid "Insert quote after this paragraph number"
+msgstr "Inserta la cita después de este número de párrafo"
+
+#: modules/ai-quote-puller/interface.php:160
+#: modules/ai-recommendations/interface.php:506
+msgid "AI Badge Settings"
+msgstr "Configuración de la etiqueta de IA"
+
+#: modules/ai-quote-puller/interface.php:165
+#: modules/ai-recommendations/interface.php:511
+msgid "Show AI Badge"
+msgstr "Mostrar etiqueta de IA"
+
+#: modules/ai-quote-puller/interface.php:166
+#: modules/ai-recommendations/interface.php:512
+#: modules/ai-recommendations/interface.php:519
+#: modules/ai-recommendations/interface.php:543
+msgid "Display AI-generated content indicator"
+msgstr "Muestra el indicador de contenido generado por IA"
+
+#: modules/ai-quote-puller/interface.php:173
+#: modules/ai-recommendations/interface.php:566
+msgid "Leave blank to display only badge icon"
+msgstr "Deje en blanco para mostrar solo el icono de la etiqueta"
+
+#: modules/ai-quote-puller/interface.php:174
+#: modules/ai-recommendations/interface.php:567
+msgid "AI-generated"
+msgstr "Generado por IA"
+
+#: modules/ai-quote-puller/interface.php:209
+msgid "Quote Text"
+msgstr "Texto de la cita"
+
+#: modules/ai-quote-puller/interface.php:210
+msgid "Typography for the pull quote text"
+msgstr "Tipografía para el texto de la cita destacada"
+
+#: modules/ai-quote-puller/interface.php:261
+msgid "Background color for the quote block"
+msgstr "Color de fondo del bloque de cita"
+
+#: modules/ai-quote-puller/interface.php:286
+msgid "Color for the quote text"
+msgstr "Color del texto de la cita"
+
+#: modules/ai-quote-puller/interface.php:310
+msgid "Icon Gradient Start"
+msgstr "Inicio del degradado del icono"
+
+#: modules/ai-quote-puller/interface.php:311
+msgid "Starting color for the icon gradient"
+msgstr "Color inicial del degradado del icono"
+
+#: modules/ai-quote-puller/interface.php:335
+msgid "Icon Gradient End"
+msgstr "Fin del degradado del icono"
+
+#: modules/ai-quote-puller/interface.php:336
+msgid "Ending color for the icon gradient"
+msgstr "Color final del degradado del icono"
+
+#: modules/ai-quote-puller/interface.php:416
+msgid "Adjust the inner padding of the quote block"
+msgstr "Ajuste el relleno interior del bloque de cita"
+
+#: modules/ai-quote-puller/interface.php:466
+#: modules/ai-recommendations/interface.php:958
+msgid "Container Gap"
+msgstr "Separación del contenedor"
+
+#: modules/ai-quote-puller/interface.php:467
+msgid "Set the gap between icon and the quote"
+msgstr "Establezca la separación entre el icono y la cita"
+
+#: modules/ai-quote-puller/interface.php:521
+#: modules/ai-recommendations/interface.php:1250
+msgid "Enable Widget Border"
+msgstr "Activar borde del widget"
+
+#: modules/ai-quote-puller/interface.php:620
+msgid "Corner roundness for the quote block"
+msgstr "Redondeo de esquinas del bloque de cita"
+
+#: modules/ai-quote-puller/module.php:32
+#: modules/ai-quote-puller/module.php:57
+#: assets/build/blocks/index.js:1
+#: modules/ai-quote-puller/blocks/widget/edit.js:65
+#: modules/ai-quote-puller/blocks/widget/edit.js:81
+msgid "AI Quote Puller"
+msgstr "Extractor de citas con IA"
+
+#: modules/ai-quote-puller/module.php:33
+#: modules/ai-quote-puller/module.php:66
+msgid "Picks compelling punch line from article content and displays it as pull quote for better engagement."
+msgstr "Selecciona una frase impactante del contenido del artículo y la muestra como cita destacada para mayor participación."
+
+#: modules/ai-quote-puller/module.php:95
+msgid "Pull Quote"
+msgstr "Cita destacada"
+
+#: modules/ai-quote-puller/module.php:96
+msgid "Extract compelling quote from the article"
+msgstr "Extraer una cita impactante del artículo"
+
+#: modules/ai-quote-puller/module.php:103
+msgid "Enter your custom pull quote..."
+msgstr "Introduzca su cita destacada personalizada..."
+
+#: modules/ai-quote-puller/module.php:111
+msgid "Insert Position"
+msgstr "Posición de inserción"
+
+#: modules/ai-quote-puller/module.php:112
+msgid "Determine optimal paragraph for inserting pull quote"
+msgstr "Determinar el párrafo óptimo para insertar la cita destacada"
+
+#: modules/ai-recommendations/interface.php:74
+msgid "Auto-Insert Recommendations"
+msgstr "Insertar recomendaciones automáticamente"
+
+#: modules/ai-recommendations/interface.php:75
+msgid "Automatically insert recommendations into post content"
+msgstr "Inserta automáticamente recomendaciones en el contenido de la entrada"
+
+#: modules/ai-recommendations/interface.php:99
+msgid "Auto-Insert Position"
+msgstr "Posición de inserción automática"
+
+#: modules/ai-recommendations/interface.php:100
+msgid "Where to insert recommendations in content"
+msgstr "Dónde insertar las recomendaciones en el contenido"
+
+#: modules/ai-recommendations/interface.php:103
+msgid "Before Content"
+msgstr "Antes del contenido"
+
+#: modules/ai-recommendations/interface.php:104
+msgid "After Content"
+msgstr "Después del contenido"
+
+#: modules/ai-recommendations/interface.php:123
+msgid "Performance Settings"
+msgstr "Configuración de rendimiento"
+
+#: modules/ai-recommendations/interface.php:128
+msgid "Enable Caching"
+msgstr "Activar caché"
+
+#: modules/ai-recommendations/interface.php:129
+msgid "Cache recommendations to improve performance"
+msgstr "Almacena las recomendaciones en caché para mejorar el rendimiento"
+
+#: modules/ai-recommendations/interface.php:135
+msgid "Cache Duration (minutes)"
+msgstr "Duración de la caché (minutos)"
+
+#: modules/ai-recommendations/interface.php:136
+msgid "How long to cache recommendations before refreshing"
+msgstr "Cuánto tiempo almacenar las recomendaciones en caché antes de actualizarlas"
+
+#: modules/ai-recommendations/interface.php:161
+msgid "Filter Settings"
+msgstr "Configuración de filtros"
+
+#: modules/ai-recommendations/interface.php:166
+msgid "Minimum Similarity Threshold"
+msgstr "Umbral mínimo de similitud"
+
+#: modules/ai-recommendations/interface.php:167
+msgid "Minimum similarity score (0.0 to 1.0). Lower values show more recommendations but with lower relevance."
+msgstr "Puntuación mínima de similitud (0,0 a 1,0). Los valores más bajos muestran más recomendaciones pero con menor relevancia."
+
+#: modules/ai-recommendations/interface.php:179
+msgid "Exclude Terms"
+msgstr "Excluir términos"
+
+#: modules/ai-recommendations/interface.php:180
+msgid "Comma-separated term IDs to exclude from recommendations (works with any taxonomy)"
+msgstr "IDs de términos separados por comas para excluir de las recomendaciones (funciona con cualquier taxonomía)"
+
+#: modules/ai-recommendations/interface.php:187
+msgid "Avoid Duplicate Posts"
+msgstr "Evitar entradas duplicadas"
+
+#: modules/ai-recommendations/interface.php:188
+msgid "Prevent showing posts that were already displayed by other modules on the current page"
+msgstr "Evita mostrar entradas que ya fueron mostradas por otros módulos en la página actual"
+
+#: modules/ai-recommendations/interface.php:194
+msgid "Exclude Posts"
+msgstr "Excluir entradas"
+
+#: modules/ai-recommendations/interface.php:195
+msgid "Comma-separated post IDs to exclude from recommendations"
+msgstr "IDs de entradas separados por comas para excluir de las recomendaciones"
+
+#: modules/ai-recommendations/interface.php:202
+msgid "Results Offset"
+msgstr "Desplazamiento de resultados"
+
+#: modules/ai-recommendations/interface.php:203
+msgid "Skip the first N results (useful for pagination or variety)"
+msgstr "Omite los primeros N resultados (útil para paginación o variedad)"
+
+#: modules/ai-recommendations/interface.php:215
+msgid "Filter by Time Frame"
+msgstr "Filtrar por período de tiempo"
+
+#: modules/ai-recommendations/interface.php:216
+msgid "Show only posts from a specific time period. Examples: \"2 months\", \"14 days\", \"1 year\""
+msgstr "Mostrar solo entradas de un período de tiempo específico. Ejemplos: \"2 meses\", \"14 días\", \"1 año\""
+
+#: modules/ai-recommendations/interface.php:218
+msgid "e.g., 2 months"
+msgstr "p. ej., 2 meses"
+
+#: modules/ai-recommendations/interface.php:250
+msgid "Display Settings"
+msgstr "Configuración de visualización"
+
+#: modules/ai-recommendations/interface.php:255
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:80
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:79
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:78
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:78
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:78
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:78
+msgid "Widget Title"
+msgstr "Título del widget"
+
+#: modules/ai-recommendations/interface.php:256
+msgid "Title displayed above recommendations"
+msgstr "Título que se muestra encima de las recomendaciones"
+
+#: modules/ai-recommendations/interface.php:257
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:84
+msgid "Related Posts"
+msgstr "Entradas relacionadas"
+
+#: modules/ai-recommendations/interface.php:262
+msgid "Widget Title Tag"
+msgstr "Etiqueta del título del widget"
+
+#: modules/ai-recommendations/interface.php:263
+msgid "Select the HTML tag used for the widget heading. Choose a heading level that fits your page structure."
+msgstr "Seleccione la etiqueta HTML usada para el encabezado del widget. Elija un nivel de encabezado que se ajuste a la estructura de su página."
+
+#: modules/ai-recommendations/interface.php:266
+msgid "H2"
+msgstr "H2"
+
+#: modules/ai-recommendations/interface.php:267
+msgid "H3"
+msgstr "H3"
+
+#: modules/ai-recommendations/interface.php:268
+msgid "H4"
+msgstr "H4"
+
+#: modules/ai-recommendations/interface.php:269
+msgid "H5"
+msgstr "H5"
+
+#: modules/ai-recommendations/interface.php:270
+msgid "H6"
+msgstr "H6"
+
+#: modules/ai-recommendations/interface.php:271
+msgid "div"
+msgstr "div"
+
+#: modules/ai-recommendations/interface.php:272
+msgid "p"
+msgstr "p"
+
+#: modules/ai-recommendations/interface.php:285
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:87
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:85
+msgid "Number of Recommendations"
+msgstr "Número de recomendaciones"
+
+#: modules/ai-recommendations/interface.php:286
+msgid "How many recommendations to show (3-6 recommended)"
+msgstr "Cuántas recomendaciones mostrar (se recomiendan 3-6)"
+
+#: modules/ai-recommendations/interface.php:303
+msgid "Layout Style"
+msgstr "Estilo de diseño"
+
+#: modules/ai-recommendations/interface.php:304
+msgid "How to display recommendations"
+msgstr "Cómo mostrar las recomendaciones"
+
+#: modules/ai-recommendations/interface.php:307
+msgid "List Layout"
+msgstr "Diseño de lista"
+
+#: modules/ai-recommendations/interface.php:308
+msgid "Grid Layout"
+msgstr "Diseño de cuadrícula"
+
+#: modules/ai-recommendations/interface.php:314
+msgid "Show Thumbnail"
+msgstr "Mostrar miniatura"
+
+#: modules/ai-recommendations/interface.php:315
+msgid "Display post thumbnails in recommendations"
+msgstr "Muestra las miniaturas de las entradas en las recomendaciones"
+
+#: modules/ai-recommendations/interface.php:321
+msgid "Thumbnail Orientation"
+msgstr "Orientación de la miniatura"
+
+#: modules/ai-recommendations/interface.php:322
+msgid "Select the orientation of post thumbnails"
+msgstr "Seleccione la orientación de las miniaturas de las entradas"
+
+#: modules/ai-recommendations/interface.php:325
+msgid "Square"
+msgstr "Square"
+
+#: modules/ai-recommendations/interface.php:326
+msgid "Landscape 4:3"
+msgstr "Horizontal 4:3"
+
+#: modules/ai-recommendations/interface.php:327
+msgid "Landscape 3:2"
+msgstr "Horizontal 3:2"
+
+#: modules/ai-recommendations/interface.php:328
+msgid "Landscape 16:9"
+msgstr "Horizontal 16:9"
+
+#: modules/ai-recommendations/interface.php:329
+msgid "Landscape 21:9"
+msgstr "Horizontal 21:9"
+
+#: modules/ai-recommendations/interface.php:330
+msgid "Portrait 3:4"
+msgstr "Vertical 3:4"
+
+#: modules/ai-recommendations/interface.php:331
+msgid "Portrait 2:3"
+msgstr "Vertical 2:3"
+
+#: modules/ai-recommendations/interface.php:350
+msgid "Thumbnail Size"
+msgstr "Tamaño de miniatura"
+
+#: modules/ai-recommendations/interface.php:351
+msgid "Select the size of post thumbnails"
+msgstr "Seleccione el tamaño de las miniaturas de las entradas"
+
+#: modules/ai-recommendations/interface.php:354
+msgid "Thumbnail (150px)"
+msgstr "Miniatura (150 px)"
+
+#: modules/ai-recommendations/interface.php:355
+msgid "Medium (300px)"
+msgstr "Mediana (300 px)"
+
+#: modules/ai-recommendations/interface.php:356
+msgid "Medium Large (768px)"
+msgstr "Mediana grande (768 px)"
+
+#: modules/ai-recommendations/interface.php:357
+msgid "Large (1024px)"
+msgstr "Grande (1024 px)"
+
+#: modules/ai-recommendations/interface.php:358
+msgid "Full Size"
+msgstr "Tamaño completo"
+
+#: modules/ai-recommendations/interface.php:371
+msgid "Show Date"
+msgstr "Mostrar fecha"
+
+#: modules/ai-recommendations/interface.php:372
+msgid "Display post date in recommendations"
+msgstr "Muestra la fecha de la entrada en las recomendaciones"
+
+#: modules/ai-recommendations/interface.php:378
+msgid "Date Type"
+msgstr "Tipo de fecha"
+
+#: modules/ai-recommendations/interface.php:379
+msgid "Choose which date to display"
+msgstr "Elija qué fecha mostrar"
+
+#: modules/ai-recommendations/interface.php:382
+msgid "Publication Date"
+msgstr "Fecha de publicación"
+
+#: modules/ai-recommendations/interface.php:383
+msgid "Last Modified Date"
+msgstr "Fecha de última modificación"
+
+#: modules/ai-recommendations/interface.php:396
+msgid "Date Format"
+msgstr "Formato de fecha"
+
+#: modules/ai-recommendations/interface.php:397
+msgid "Choose how to display the date"
+msgstr "Elija cómo mostrar la fecha"
+
+#: modules/ai-recommendations/interface.php:400
+msgid "WordPress Default"
+msgstr "Predeterminado de WordPress"
+
+#: modules/ai-recommendations/interface.php:401
+msgid "Relative (e.g., 2 days ago)"
+msgstr "Relativa (p. ej., hace 2 días)"
+
+#: modules/ai-recommendations/interface.php:402
+msgid "Short (e.g., Jan 15)"
+msgstr "Corta (p. ej., 15 ene)"
+
+#: modules/ai-recommendations/interface.php:403
+msgid "Long (e.g., January 15, 2024)"
+msgstr "Larga (p. ej., 15 de enero de 2024)"
+
+#: modules/ai-recommendations/interface.php:404
+msgid "Numeric (e.g., 01/15/2024)"
+msgstr "Numérica (p. ej., 15/01/2024)"
+
+#: modules/ai-recommendations/interface.php:405
+msgid "Custom Format"
+msgstr "Formato personalizado"
+
+#: modules/ai-recommendations/interface.php:418
+msgid "Custom Date Format"
+msgstr "Formato de fecha personalizado"
+
+#. translators: %s: link to PHP date format documentation
+#: modules/ai-recommendations/interface.php:421
+#, php-format
+msgid "Enter a custom PHP date format. <a href=\"%s\" target=\"_blank\">See format reference</a>"
+msgstr "Introduzca un formato de fecha PHP personalizado. <a href=\"%s\" target=\"_blank\">Ver referencia de formato</a>"
+
+#: modules/ai-recommendations/interface.php:445
+msgid "Show Similarity Score"
+msgstr "Mostrar puntuación de similitud"
+
+#: modules/ai-recommendations/interface.php:446
+msgid "Display similarity percentage for each recommendation"
+msgstr "Muestra el porcentaje de similitud para cada recomendación"
+
+#: modules/ai-recommendations/interface.php:452
+msgid "Show Excerpts"
+msgstr "Mostrar extractos"
+
+#: modules/ai-recommendations/interface.php:453
+msgid "Display post excerpts in recommendations"
+msgstr "Muestra los extractos de las entradas en las recomendaciones"
+
+#: modules/ai-recommendations/interface.php:459
+msgid "Excerpt Length (words)"
+msgstr "Longitud del extracto (palabras)"
+
+#: modules/ai-recommendations/interface.php:460
+msgid "Maximum number of words in excerpt"
+msgstr "Número máximo de palabras en el extracto"
+
+#: modules/ai-recommendations/interface.php:479
+msgid "Additional Meta Fields"
+msgstr "Campos de meta adicionales"
+
+#: modules/ai-recommendations/interface.php:480
+msgid "Select which additional meta information to display for each recommendation"
+msgstr "Seleccione qué información meta adicional mostrar para cada recomendación"
+
+#: modules/ai-recommendations/interface.php:483
+msgid "Author"
+msgstr "Author"
+
+#: modules/ai-recommendations/interface.php:484
+msgid "Categories"
+msgstr "Categories"
+
+#: modules/ai-recommendations/interface.php:485
+msgid "Tags"
+msgstr "Tags"
+
+#: modules/ai-recommendations/interface.php:486
+msgid "Comment Count"
+msgstr "Número de comentarios"
+
+#: modules/ai-recommendations/interface.php:487
+msgid "Reading Time"
+msgstr "Tiempo de lectura"
+
+#: modules/ai-recommendations/interface.php:518
+#: modules/ai-recommendations/interface.php:542
+msgid "AI Badge"
+msgstr "Etiqueta de IA"
+
+#: modules/ai-recommendations/interface.php:522
+msgid "Badge"
+msgstr "Badge"
+
+#: modules/ai-recommendations/interface.php:523
+#: modules/ai-recommendations/interface.php:546
+msgid "Label"
+msgstr "Label"
+
+#: modules/ai-recommendations/interface.php:524
+#: modules/ai-recommendations/interface.php:547
+msgid "Header"
+msgstr "Header"
+
+#: modules/ai-recommendations/interface.php:602
+msgid "Widget Heading"
+msgstr "Encabezado del widget"
+
+#: modules/ai-recommendations/interface.php:603
+msgid "Typography for the main widget heading"
+msgstr "Tipografía para el encabezado principal del widget"
+
+#: modules/ai-recommendations/interface.php:623
+msgid "Post Title"
+msgstr "Título de la entrada"
+
+#: modules/ai-recommendations/interface.php:624
+msgid "Typography for recommendation post titles"
+msgstr "Tipografía para los títulos de las entradas recomendadas"
+
+#: modules/ai-recommendations/interface.php:644
+msgid "Post Excerpt"
+msgstr "Extracto de la entrada"
+
+#: modules/ai-recommendations/interface.php:645
+msgid "Typography for recommendation post excerpts"
+msgstr "Tipografía para los extractos de las entradas recomendadas"
+
+#: modules/ai-recommendations/interface.php:700
+msgid "Widget Heading Color"
+msgstr "Color del encabezado del widget"
+
+#: modules/ai-recommendations/interface.php:701
+msgid "Color for the main widget heading"
+msgstr "Color del encabezado principal del widget"
+
+#: modules/ai-recommendations/interface.php:736
+msgid "Post Title Color"
+msgstr "Color del título de la entrada"
+
+#: modules/ai-recommendations/interface.php:737
+msgid "Color for recommendation post titles"
+msgstr "Color de los títulos de las entradas recomendadas"
+
+#: modules/ai-recommendations/interface.php:761
+msgid "Link Hover Color"
+msgstr "Color de enlace al pasar el cursor"
+
+#: modules/ai-recommendations/interface.php:762
+msgid "Color for links on hover"
+msgstr "Color de los enlaces al pasar el cursor"
+
+#: modules/ai-recommendations/interface.php:786
+msgid "Excerpt Color"
+msgstr "Color del extracto"
+
+#: modules/ai-recommendations/interface.php:787
+msgid "Color for card descriptions"
+msgstr "Color de las descripciones de las tarjetas"
+
+#: modules/ai-recommendations/interface.php:827
+msgid "Card Background"
+msgstr "Fondo de tarjeta"
+
+#: modules/ai-recommendations/interface.php:828
+msgid "Background color for recommendation cards"
+msgstr "Color de fondo de las tarjetas de recomendación"
+
+#: modules/ai-recommendations/interface.php:908
+msgid "Adjust the inner padding of the widget container"
+msgstr "Ajuste el relleno interior del contenedor del widget"
+
+#: modules/ai-recommendations/interface.php:959
+msgid "Set the gap between heading and content"
+msgstr "Establezca la separación entre el encabezado y el contenido"
+
+#: modules/ai-recommendations/interface.php:994
+msgid "Item Gap"
+msgstr "Separación entre elementos"
+
+#: modules/ai-recommendations/interface.php:995
+msgid "Gap between recommendation items"
+msgstr "Separación entre los elementos de recomendación"
+
+#: modules/ai-recommendations/interface.php:1019
+msgid "Card Padding"
+msgstr "Relleno de tarjeta"
+
+#: modules/ai-recommendations/interface.php:1020
+msgid "Inner padding for each card"
+msgstr "Relleno interior de cada tarjeta"
+
+#: modules/ai-recommendations/interface.php:1057
+msgid "Meta Information"
+msgstr "Información meta"
+
+#: modules/ai-recommendations/interface.php:1058
+msgid "Customize appearance of post meta"
+msgstr "Personalice la apariencia de la meta de la entrada"
+
+#: modules/ai-recommendations/interface.php:1074
+msgid "Meta Typography"
+msgstr "Tipografía de meta"
+
+#: modules/ai-recommendations/interface.php:1075
+msgid "Typography for recommendation post meta information"
+msgstr "Tipografía para la información meta de las entradas recomendadas"
+
+#: modules/ai-recommendations/interface.php:1095
+msgid "Meta Text Color"
+msgstr "Color de texto meta"
+
+#: modules/ai-recommendations/interface.php:1096
+msgid "Color for meta information text"
+msgstr "Color del texto de la información meta"
+
+#: modules/ai-recommendations/interface.php:1120
+msgid "Meta Icon Color"
+msgstr "Color de icono meta"
+
+#: modules/ai-recommendations/interface.php:1121
+msgid "Color for meta icons (leave empty to inherit from text)"
+msgstr "Color de los iconos de meta (deje vacío para heredar del texto)"
+
+#: modules/ai-recommendations/interface.php:1145
+msgid "Meta Link Hover Color"
+msgstr "Color de enlace meta al pasar el cursor"
+
+#: modules/ai-recommendations/interface.php:1146
+msgid "Color for meta links hover"
+msgstr "Color de los enlaces de meta al pasar el cursor"
+
+#: modules/ai-recommendations/interface.php:1170
+msgid "Similarity Badge Background"
+msgstr "Fondo de la etiqueta de similitud"
+
+#: modules/ai-recommendations/interface.php:1171
+msgid "Background color for similarity score badge"
+msgstr "Color de fondo de la etiqueta de puntuación de similitud"
+
+#: modules/ai-recommendations/interface.php:1195
+msgid "Similarity Badge Text Color"
+msgstr "Color de texto de la etiqueta de similitud"
+
+#: modules/ai-recommendations/interface.php:1196
+msgid "Text color for similarity score badge"
+msgstr "Color de texto de la etiqueta de puntuación de similitud"
+
+#: modules/ai-recommendations/interface.php:1234
+msgid "Configure borders, shadows, effects"
+msgstr "Configure bordes, sombras y efectos"
+
+#: modules/ai-recommendations/interface.php:1468
+msgid "Card Border Width"
+msgstr "Grosor del borde de tarjeta"
+
+#: modules/ai-recommendations/interface.php:1469
+msgid "Border width for the cards"
+msgstr "Grosor del borde de las tarjetas"
+
+#: modules/ai-recommendations/interface.php:1493
+msgid "Card Border Color"
+msgstr "Color del borde de tarjeta"
+
+#: modules/ai-recommendations/interface.php:1494
+msgid "Border color for the cards"
+msgstr "Color del borde de las tarjetas"
+
+#: modules/ai-recommendations/interface.php:1518
+msgid "Card Border Radius"
+msgstr "Radio del borde de tarjeta"
+
+#: modules/ai-recommendations/interface.php:1519
+msgid "Corner roundness for cards"
+msgstr "Redondeo de esquinas de las tarjetas"
+
+#: modules/ai-recommendations/interface.php:1543
+msgid "Thumbnail Border Radius"
+msgstr "Radio del borde de miniatura"
+
+#: modules/ai-recommendations/interface.php:1544
+msgid "Corner roundness for thumbnails"
+msgstr "Redondeo de esquinas de las miniaturas"
+
+#: modules/ai-recommendations/module.php:38
+#: modules/ai-recommendations/module.php:59
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:68
+#: modules/ai-recommendations/blocks/widget/edit.js:115
+msgid "AI Recommendations"
+msgstr "Recomendaciones de IA"
+
+#: modules/ai-recommendations/module.php:39
+#: modules/ai-recommendations/module.php:68
+msgid "Suggests 3-6 related items by meaning rather than tags, improving content discovery engagement."
+msgstr "Sugiere 3-6 elementos relacionados por significado en lugar de etiquetas, mejorando la participación en el descubrimiento de contenido."
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:81
+#: modules/ai-recommendations/blocks/widget/edit.js:96
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:80
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:79
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:79
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:79
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:79
+msgid "Leave empty to use global setting."
+msgstr "Deje vacío para usar la configuración global."
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:88
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:86
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:86
+msgid "Set to 0 to use global setting."
+msgstr "Establezca en 0 para usar la configuración global."
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:95
+msgid "Layout"
+msgstr "Diseño"
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:100
+msgid "Use Global Setting"
+msgstr "Usar configuración global"
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:101
+msgid "List"
+msgstr "List"
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:102
+msgid "Grid"
+msgstr "Grid"
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-recommendations/blocks/widget/edit.js:116
+msgid "No recommendations available for this post yet."
+msgstr "Aún no hay recomendaciones disponibles para esta entrada."
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-quote-puller/blocks/widget/edit.js:66
+#: modules/ai-recommendations/blocks/widget/edit.js:69
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:68
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:67
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:67
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:67
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:67
+msgid "This module is currently disabled. Enable it in Supercharger settings."
+msgstr "Este módulo está actualmente desactivado. Actívelo en la configuración de Supercharger."
+
+#: assets/build/blocks/index.js:1
+#: modules/ai-quote-puller/blocks/widget/edit.js:82
+msgid "No pull quote available for this post yet."
+msgstr "Aún no hay cita destacada disponible para esta entrada."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:77
+msgid "Clear"
+msgstr "Clear"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:58
+msgid "Are you sure you want to clear this data?"
+msgstr "¿Está seguro de que desea borrar estos datos?"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:110
+#: assets/src/editor/post-sidebar/components/StatusSection.js:185
+msgid "Status"
+msgstr "Estado"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:78
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:151
+#: assets/src/editor/post-sidebar/components/StatusSection.js:144
+msgid "Error"
+msgstr "Error"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/StatusSection.js:208
+msgid "Chunks:"
+msgstr "Fragmentos:"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:46
+msgid "Exclude from Indexing"
+msgstr "Excluir de la indexación"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:49
+msgid "This post will not be indexed for AI context."
+msgstr "Esta entrada no se indexará para el contexto de IA."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:50
+msgid "Post is included in indexing."
+msgstr "La entrada está incluida en la indexación."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:57
+msgid "Exclude from Generation"
+msgstr "Excluir de la generación"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:60
+msgid "AI content will not be generated for this post."
+msgstr "No se generará contenido de IA para esta entrada."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ExclusionSection.js:61
+msgid "Post is included in generation."
+msgstr "La entrada está incluida en la generación."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:13
+msgid "Inherit module default"
+msgstr "Heredar el valor predeterminado del módulo"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:14
+msgid "Force on for this post"
+msgstr "Forzar activación para esta entrada"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:15
+msgid "Off for this post"
+msgstr "Desactivado para esta entrada"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:37
+msgid "Default: auto-inserted."
+msgstr "Predeterminado: insertado automáticamente."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:38
+msgid "Default: not auto-inserted."
+msgstr "Predeterminado: no insertado automáticamente."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:41
+msgid "Auto-insert off. Place the block manually to choose position."
+msgstr "Inserción automática desactivada. Coloque el bloque manualmente para elegir la posición."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:44
+msgid "Auto-inserted on this post regardless of the module default."
+msgstr "Insertado automáticamente en esta entrada independientemente del valor predeterminado del módulo."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/AutoInsertSection.js:51
+msgid "Auto-insert"
+msgstr "Inserción automática"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:72
+msgid "Indexed successfully"
+msgstr "Indexado correctamente"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:75
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:147
+msgid "Failed"
+msgstr "Fallido"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:120
+msgid "Completed"
+msgstr "Completado"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:229
+msgid "Actions"
+msgstr "Actions"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:262
+msgid "Index Now"
+msgstr "Indexar ahora"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:274
+msgid "Re-index"
+msgstr "Reindexar"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:295
+msgid "Generate Now"
+msgstr "Generar ahora"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:307
+msgid "Regenerate"
+msgstr "Regenerate"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/ActionsSection.js:318
+msgid "This post is excluded from indexing and generation."
+msgstr "Esta entrada está excluida de la indexación y la generación."
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/TextOverride.js:38
+msgid "Override Content"
+msgstr "Sobreescribir contenido"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:400
+#: assets/src/editor/post-sidebar/components/OverrideSection/TextOverride.js:57
+msgid "AI Generated:"
+msgstr "Generado por IA:"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:404
+#: assets/src/editor/post-sidebar/components/OverrideSection/TextOverride.js:61
+msgid "Copy to Override"
+msgstr "Copiar para sobreescribir"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:84
+msgid "Title"
+msgstr "Título"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:85
+msgid "Description"
+msgstr "Descripción"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:93
+msgid "Question"
+msgstr "Question"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:94
+msgid "Answer"
+msgstr "Answer"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:335
+msgid "Move up"
+msgstr "Subir"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:342
+msgid "Move down"
+msgstr "Bajar"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:350
+msgid "Remove"
+msgstr "Remove"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:386
+msgid "Add Item"
+msgstr "Añadir elemento"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
+msgid "Collapse"
+msgstr "Collapse"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
+msgid "Expand"
+msgstr "Expand"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:156
+msgid "Using Manual Override"
+msgstr "Usando sobreescritura manual"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:156
+msgid "Using AI Content"
+msgstr "Usando contenido de IA"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:86
+msgid "Delete this override?"
+msgstr "¿Eliminar esta sobreescritura?"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:170
+msgid "Delete"
+msgstr "Eliminar"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:174
+msgid "Save"
+msgstr "Guardar"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/components/OverrideSection/index.js:74
+msgid "Content Overrides"
+msgstr "Sobreescrituras de contenido"
+
+#: assets/build/editor/index.js:1
+#: assets/src/editor/post-sidebar/index.js:82
+msgid "Error loading status:"
+msgstr "Error al cargar el estado:"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:83
+msgid "Summary"
+msgstr "Summary"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:67
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:95
+msgid "AI Content Summarizer"
+msgstr "Resumidor de contenido con IA"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-content-summarizer/blocks/widget/edit.js:96
+msgid "No summary available for this post yet."
+msgstr "Aún no hay resumen disponible para esta entrada."
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:82
+msgid "Continue Reading"
+msgstr "Seguir leyendo"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:85
+msgid "Number of Chips"
+msgstr "Número de chips"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:66
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:102
+msgid "AI Continue Reading Chips"
+msgstr "Chips de continuar leyendo con IA"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:103
+msgid "No chips available for this post yet."
+msgstr "Aún no hay chips disponibles para esta entrada."
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:82
+msgid "You May Also Like"
+msgstr "También le puede interesar"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:66
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:102
+msgid "AI Inline Recommendations"
+msgstr "Recomendaciones en línea con IA"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:103
+msgid "No inline recommendations available for this post yet."
+msgstr "Aún no hay recomendaciones en línea disponibles para esta entrada."
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:82
+msgid "Key Moments"
+msgstr "Momentos clave"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:66
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:94
+msgid "AI Key Moments"
+msgstr "Momentos clave con IA"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-key-moments/blocks/widget/edit.js:95
+msgid "No key moments available for this post yet."
+msgstr "Aún no hay momentos clave disponibles para esta entrada."
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:82
+msgid "Questions Answered"
+msgstr "Preguntas respondidas"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:66
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:94
+msgid "AI Key Questions"
+msgstr "Preguntas clave con IA"
+
+#: pro/assets-build/blocks/index.js:1
+#: pro/modules/ai-key-questions/blocks/widget/edit.js:95
+msgid "No key questions available for this post yet."
+msgstr "Aún no hay preguntas clave disponibles para esta entrada."
+
+#: modules/ai-quote-puller/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display an AI-extracted pull quote from the post content."
+msgstr "Muestra una cita destacada extraída por IA del contenido de la entrada."
+
+#: modules/ai-recommendations/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display AI-powered related posts recommendations."
+msgstr "Muestra recomendaciones de entradas relacionadas con IA."
+
+#: pro/modules/ai-content-summarizer/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display an AI-generated summary of the post content."
+msgstr "Muestra un resumen generado por IA del contenido de la entrada."
+
+#: pro/modules/ai-continue-reading-chips/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display AI-powered topic chips for related content discovery."
+msgstr "Muestra chips de temas con IA para el descubrimiento de contenido relacionado."
+
+#: pro/modules/ai-inline-recommendations/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display AI-powered inline recommendations within content."
+msgstr "Muestra recomendaciones en línea con IA dentro del contenido."
+
+#: pro/modules/ai-key-moments/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display AI-generated key moments from the post content."
+msgstr "Muestra los momentos clave generados por IA del contenido de la entrada."
+
+#: pro/modules/ai-key-questions/blocks/widget/block.json
+msgctxt "block description"
+msgid "Display AI-generated key questions answered in the post."
+msgstr "Muestra las preguntas clave generadas por IA respondidas en la entrada."
+
+msgid "Updating..."
+msgstr "Actualizando..."
+
+msgid "Cache"
+msgstr "Caché"
+
+msgid "%s entries"
+msgstr "%s entradas"
+
+msgid "Select scope"
+msgstr "Seleccionar ámbito"
+
+msgid "All Plugin"
+msgstr "Todo el plugin"
+
+msgid "Statistics"
+msgstr "Estadísticas"
+
+msgid "Logs"
+msgstr "Registros"
+
+msgid "%s records"
+msgstr "%s registros"
+
+msgid "Since %s"
+msgstr "Desde %s"
+
+msgid "Clearing..."
+msgstr "Limpiando..."
+
+msgid "Next scheduled cleanup:"
+msgstr "Próxima limpieza programada:"
+
+msgid "Cache & Logs: %s (daily)"
+msgstr "Caché y registros: %s (diario)"
+
+msgid "Statistics: %s (weekly)"
+msgstr "Estadísticas: %s (semanal)"
+
+msgid "N/A"
+msgstr "N/D"
+
+msgid "Not scheduled"
+msgstr "No programado"
+
+msgid "Loading custom field..."
+msgstr "Cargando campo personalizado..."
+
+msgid "Error rendering custom field:"
+msgstr "Error al renderizar el campo personalizado:"
+
+msgid "No callback specified for custom field"
+msgstr "No se especificó ninguna función de retorno para el campo personalizado"
+
+msgid "Enter a CSS dimension value (e.g., 16px, 2rem, 1.5em, 100%)"
+msgstr "Introduzca un valor de dimensión CSS (p. ej., 16px, 2rem, 1.5em, 100%)"
+
+msgid "Use global styles"
+msgstr "Usar estilos globales"
+
+msgid "Changing this setting will trigger content regeneration"
+msgstr "Cambiar este ajuste activará la regeneración de contenido"
+
+msgid "PRO feature — upgrade to unlock"
+msgstr "Función PRO — actualice para desbloquear"
+
+msgid "PRO feature — click to upgrade"
+msgstr "Función PRO — haga clic para actualizar"
+
+msgid "Hide password"
+msgstr "Ocultar contraseña"
+
+msgid "Show password"
+msgstr "Mostrar contraseña"
+
+msgid "Select an option"
+msgstr "Seleccione una opción"
+
+msgid "Select multiple options (hold Ctrl/Cmd to select multiple):"
+msgstr "Seleccione varias opciones (mantenga pulsado Ctrl/Cmd para seleccionar varias):"
+
+msgid "Switch to dark mode color"
+msgstr "Cambiar al color del modo oscuro"
+
+msgid "Switch to light mode color"
+msgstr "Cambiar al color del modo claro"
+
+msgid "PRO feature"
+msgstr "Función PRO"
+
+msgid "Set dark mode color"
+msgstr "Establecer color del modo oscuro"
+
+msgid "Set light mode color"
+msgstr "Establecer color del modo claro"
+
+msgid "Editing dark mode color. Click the moon icon to return to light mode."
+msgstr "Editando el color del modo oscuro. Haga clic en el icono de luna para volver al modo claro."
+
+msgid "Unsupported field type:"
+msgstr "Tipo de campo no admitido:"
+
+msgid "No markdown file specified"
+msgstr "No se especificó ningún archivo markdown"
+
+msgid "Unknown error occurred"
+msgstr "Se produjo un error desconocido"
+
+msgid "Loading documentation..."
+msgstr "Cargando documentación..."
+
+msgid "Error loading documentation:"
+msgstr "Error al cargar la documentación:"
+
+msgid "Engagement Statistics"
+msgstr "Estadísticas de participación"
+
+msgid "Today"
+msgstr "Hoy"
+
+msgid "CTR"
+msgstr "CTR"
+
+msgid "Avg. Time"
+msgstr "Tiempo promedio"
+
+msgid "Time"
+msgstr "Tiempo"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "Impressions"
+msgstr "Impresiones"
+
+msgid "views"
+msgstr "vistas"
+
+msgid "sec"
+msgstr "seg"
+
+msgid "Clicks"
+msgstr "Clics"
+
+msgid "Select font"
+msgstr "Seleccionar fuente"
+
+msgid "Use global typography"
+msgstr "Usar tipografía global"
+
+msgid "Search fonts..."
+msgstr "Buscar fuentes..."
+
+msgid "System & Web-Safe Fonts"
+msgstr "Fuentes del sistema y seguras para la web"
+
+msgid "Google Fonts (%d results)"
+msgstr "Google Fonts (%d resultados)"
+
+msgid "Google Fonts"
+msgstr "Google Fonts"
+
+msgid "Loading fonts..."
+msgstr "Cargando fuentes..."
+
+msgid "No fonts found"
+msgstr "No se encontraron fuentes"
+
+msgid "Showing %1$d of %2$d - scroll for more"
+msgstr "Mostrando %1$d de %2$d - desplácese para ver más"
+
+msgid "Variant"
+msgstr "Variante"
+
+msgid "Select variant"
+msgstr "Seleccionar variante"
+
+msgid "Font weight"
+msgstr "Grosor de fuente"
+
+msgid "Font style"
+msgstr "Estilo de fuente"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Italic"
+msgstr "Cursiva"
+
+msgid "Oblique"
+msgstr "Oblicua"
+
+msgid "Font size"
+msgstr "Tamaño de fuente"
+
+msgid "Line height"
+msgstr "Altura de línea"
+
+msgid "Letter spacing"
+msgstr "Espaciado entre letras"
+
+msgid "Text transform"
+msgstr "Transformación de texto"
+
+msgid "Default"
+msgstr "Predeterminado"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "The quick brown fox jumps over the lazy dog"
+msgstr "El veloz zorro marrón salta sobre el perro perezoso"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Clear typography"
+msgstr "Restablecer tipografía"
+
+msgid "Regular 400"
+msgstr "Regular 400"
+
+msgid "Regular 400 Italic"
+msgstr "Regular 400 Cursiva"
+
+msgid "No utilities configured."
+msgstr "No hay utilidades configuradas."
+
+msgid "Failed to load %1$s settings: %2$s"
+msgstr "Error al cargar la configuración de %1$s: %2$s"
+
+msgid "Please fix the highlighted fields before saving."
+msgstr "Por favor, corrija los campos resaltados antes de guardar."
+
+msgid "Success"
+msgstr "Éxito"
+
+msgid "%s settings saved successfully"
+msgstr "Configuración de %s guardada correctamente"
+
+msgid "Validation errors found"
+msgstr "Se encontraron errores de validación"
+
+msgid "Please fix the highlighted fields."
+msgstr "Por favor, corrija los campos resaltados."
+
+msgid "Failed to save %1$s settings: %2$s"
+msgstr "Error al guardar la configuración de %1$s: %2$s"
+
+msgid "tab"
+msgstr "pestaña"
+
+msgid "You have unsaved changes. Are you sure you want to close?"
+msgstr "Tiene cambios sin guardar. ¿Está seguro de que desea cerrar?"
+
+msgid "Loading settings..."
+msgstr "Cargando configuración..."
+
+msgid "No settings data available"
+msgstr "No hay datos de configuración disponibles"
+
+msgid "%d change"
+msgstr "%d cambio"
+
+msgid "No visible fields in this tab"
+msgstr "No hay campos visibles en esta pestaña"
+
+msgid "Saving..."
+msgstr "Guardando..."
+
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+msgid "Process in Progress"
+msgstr "Proceso en curso"
+
+msgid "Stay in Modal"
+msgstr "Permanecer en el cuadro de diálogo"
+
+msgid "Stop and Close"
+msgstr "Detener y cerrar"
+
+msgid "Process is in progress. Are you sure you want to leave?"
+msgstr "El proceso está en curso. ¿Está seguro de que desea salir?"
+
+msgid "Stay on Page"
+msgstr "Permanecer en la página"
+
+msgid "Leave Page"
+msgstr "Salir de la página"
+
+msgid "Need Help?"
+msgstr "¿Necesita ayuda?"
+
+msgid "View Logs"
+msgstr "Ver registros"
+
+msgid "Contact Support"
+msgstr "Contactar con soporte"
+
+msgid "Dashboard"
+msgstr "Panel de control"
+
+msgid "Modules"
+msgstr "Módulos"
+
+msgid "Tools"
+msgstr "Herramientas"
+
+msgid "Toggle menu"
+msgstr "Alternar menú"
+
+msgid "Failed to load configuration data."
+msgstr "Error al cargar los datos de configuración."
+
+msgid "%d chat"
+msgstr "%d chat"
+
+msgid "AI Usage & Costs"
+msgstr "Uso y costes de IA"
+
+msgid "Dry Run"
+msgstr "Simulación"
+
+msgid "Today's Cost"
+msgstr "Coste de hoy"
+
+msgid "simulated"
+msgstr "simulado"
+
+msgid "%s%% of daily limit used"
+msgstr "%s%% del límite diario utilizado"
+
+msgid "Tokens processed today"
+msgstr "Tokens procesados hoy"
+
+msgid "OpenAI API not configured"
+msgstr "API de OpenAI no configurada"
+
+msgid "Failed to load AI statistics"
+msgstr "Error al cargar las estadísticas de IA"
+
+msgid "Critical"
+msgstr "Crítico"
+
+msgid "Warning"
+msgstr "Advertencia"
+
+msgid "Moderate"
+msgstr "Moderado"
+
+msgid "Healthy"
+msgstr "Saludable"
+
+msgid "No API requests today"
+msgstr "Sin solicitudes de API hoy"
+
+msgid "%d API request"
+msgstr "%d solicitud de API"
+
+msgid "%d embedding"
+msgstr "%d incorporación"
+
+msgid "Content Generation"
+msgstr "Generación de contenido"
+
+msgid "Generated content records vs Total generation tasks"
+msgstr "Registros de contenido generado frente al total de tareas de generación"
+
+msgid "Content Indexing"
+msgstr "Indexación de contenido"
+
+msgid "Indexed posts vs Total posts"
+msgstr "Entradas indexadas frente al total de entradas"
+
+msgid "Active"
+msgstr "Activo"
+
+msgid "Inactive"
+msgstr "Inactivo"
+
+msgid "Next Run:"
+msgstr "Próxima ejecución:"
+
+msgid "Indexing Cron"
+msgstr "Cron de indexación"
+
+msgid "Generation Cron"
+msgstr "Cron de generación"
+
+msgid "Today's Summary"
+msgstr "Resumen de hoy"
+
+msgid "Weekly Summary"
+msgstr "Resumen semanal"
+
+msgid "Monthly Summary"
+msgstr "Resumen mensual"
+
+msgid "All-Time Summary"
+msgstr "Resumen histórico"
+
+msgid "No module data available yet."
+msgstr "Aún no hay datos de módulos disponibles."
+
+msgid "Stats will appear once modules receive traffic."
+msgstr "Las estadísticas aparecerán cuando los módulos reciban tráfico."
+
+msgid "Disabled"
+msgstr "Desactivado"
+
+msgid "Views"
+msgstr "Vistas"
+
+msgid "7 Days"
+msgstr "7 días"
+
+msgid "30 Days"
+msgstr "30 días"
+
+msgid "All Time"
+msgstr "Todo el tiempo"
+
+msgid "Failed to load performance metrics."
+msgstr "Error al cargar las métricas de rendimiento."
+
+msgid "Module Performance"
+msgstr "Rendimiento del módulo"
+
+msgid "12 Powerful AI Modules"
+msgstr "12 potentes módulos de IA"
+
+msgid "Advanced Analytics & Stats"
+msgstr "Análisis avanzado y estadísticas"
+
+msgid "Real-Time Interactive Preview"
+msgstr "Vista previa interactiva en tiempo real"
+
+msgid "Elegant Dark Mode"
+msgstr "Elegante modo oscuro"
+
+msgid "24/7 Priority Support"
+msgstr "Soporte prioritario 24/7"
+
+msgid "Unlimited PRO"
+msgstr "PRO ilimitado"
+
+msgid "Upgrade to PRO"
+msgstr "Actualizar a PRO"
+
+msgid "Thank you for being with us! Enjoy all the benefits of PRO version."
+msgstr "¡Gracias por estar con nosotros! Disfrute de todos los beneficios de la versión PRO."
+
+msgid "Unlock the full power of Supercharger"
+msgstr "Desbloquee todo el potencial de Supercharger"
+
+msgid "Get PRO Access"
+msgstr "Obtener acceso PRO"
+
+msgid "What's New"
+msgstr "Novedades"
+
+msgid "Plugin launch - April 15, 2026"
+msgstr "Lanzamiento del plugin - 15 de abril de 2026"
+
+msgid "Connected"
+msgstr "Conectado"
+
+msgid "Not Configured"
+msgstr "No configurado"
+
+msgid "OpenAI Status"
+msgstr "Estado de OpenAI"
+
+msgid "OpenAI API Key Required"
+msgstr "Se requiere clave API de OpenAI"
+
+msgid "Please configure your OpenAI API key in Settings to enable AI features."
+msgstr "Por favor, configure su clave API de OpenAI en Configuración para activar las funciones de IA."
+
+msgid "Go to Settings"
+msgstr "Ir a Configuración"
+
+msgid "Good morning"
+msgstr "Buenos días"
+
+msgid "Good afternoon"
+msgstr "Buenas tardes"
+
+msgid "Good evening"
+msgstr "Buenas noches"
+
+msgid "How can I help you today?"
+msgstr "¿En qué puedo ayudarle hoy?"
+
+msgid "AI Generate"
+msgstr "Generar con IA"
+
+msgid "All logs have been cleared successfully"
+msgstr "Todos los registros se han eliminado correctamente"
+
+msgid "Failed to clear logs"
+msgstr "Error al eliminar los registros"
+
+msgid "Logs exported successfully as %s"
+msgstr "Registros exportados correctamente como %s"
+
+msgid "Failed to export logs"
+msgstr "Error al exportar los registros"
+
+msgid "Context"
+msgstr "Contexto"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Search messages..."
+msgstr "Buscar mensajes..."
+
+msgid "%d total log entries"
+msgstr "%d entradas de registro en total"
+
+msgid "Clear Filters"
+msgstr "Borrar filtros"
+
+msgid "Filters"
+msgstr "Filtros"
+
+msgid "Levels"
+msgstr "Niveles"
+
+msgid "All levels"
+msgstr "Todos los niveles"
+
+msgid "%d selected"
+msgstr "%d seleccionado"
+
+msgid "Component"
+msgstr "Componente"
+
+msgid "All components"
+msgstr "Todos los componentes"
+
+msgid "Module"
+msgstr "Módulo"
+
+msgid "All modules"
+msgstr "Todos los módulos"
+
+msgid "Refresh"
+msgstr "Actualizar"
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "Export as CSV"
+msgstr "Exportar como CSV"
+
+msgid "Export as JSON"
+msgstr "Exportar como JSON"
+
+msgid "Clear All"
+msgstr "Borrar todo"
+
+msgid "Clear all logs?"
+msgstr "¿Borrar todos los registros?"
+
+msgid "This action will permanently delete all log entries. This cannot be undone."
+msgstr "Esta acción eliminará permanentemente todas las entradas del registro. Esta acción no se puede deshacer."
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Clear All Logs"
+msgstr "Borrar todos los registros"
+
+msgid "Failed to load logs. Please try again."
+msgstr "Error al cargar los registros. Por favor, inténtelo de nuevo."
+
+msgid "No logs found"
+msgstr "No se encontraron registros"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Page %1$d of %2$d"
+msgstr "Página %1$d de %2$d"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "Failed to enable %s"
+msgstr "Error al activar %s"
+
+msgid "Enabled %d module"
+msgstr "%d módulo activado"
+
+msgid "Failed to disable %s"
+msgstr "Error al desactivar %s"
+
+msgid "Disabled %d module"
+msgstr "%d módulo desactivado"
+
+msgid "Manage your AI-powered website features"
+msgstr "Administre las funciones de su sitio web con IA"
+
+msgid "Failed to load modules."
+msgstr "Error al cargar los módulos."
+
+msgid "Enable %d disabled module"
+msgstr "Activar %d módulo desactivado"
+
+msgid "All available modules are already enabled"
+msgstr "Todos los módulos disponibles ya están activados"
+
+msgid "Disable %d enabled module"
+msgstr "Desactivar %d módulo activado"
+
+msgid "No modules available in this category"
+msgstr "No hay módulos disponibles en esta categoría"
+
+msgid "All available modules are already disabled"
+msgstr "Todos los módulos disponibles ya están desactivados"
+
+msgid "%s disabled"
+msgstr "%s desactivado"
+
+msgid "Module has been disabled."
+msgstr "El módulo ha sido desactivado."
+
+msgid "%s enabled"
+msgstr "%s activado"
+
+msgid "Module has been enabled."
+msgstr "El módulo ha sido activado."
+
+msgid "Enable all modules"
+msgstr "Activar todos los módulos"
+
+msgid "Disable all modules"
+msgstr "Desactivar todos los módulos"
+
+msgid "Enable All"
+msgstr "Activar todos"
+
+msgid "Disable All"
+msgstr "Desactivar todos"
+
+msgid "No modules found in this category."
+msgstr "No se encontraron módulos en esta categoría."
+
+msgid "Settings saved with warnings"
+msgstr "Configuración guardada con advertencias"
+
+msgid "%d field(s) have validation issues. Please check highlighted fields."
+msgstr "%d campo(s) tienen problemas de validación. Por favor, revise los campos resaltados."
+
+msgid "Settings saved successfully"
+msgstr "Configuración guardada correctamente"
+
+msgid "Your configuration has been updated."
+msgstr "Su configuración ha sido actualizada."
+
+msgid "Failed to save settings"
+msgstr "Error al guardar la configuración"
+
+msgid "Please try again or check your configuration."
+msgstr "Por favor, inténtelo de nuevo o revise su configuración."
+
+msgid "Changes reset"
+msgstr "Cambios restablecidos"
+
+msgid "All unsaved changes have been discarded."
+msgstr "Todos los cambios sin guardar han sido descartados."
+
+msgid "Tab configuration not found."
+msgstr "Configuración de pestaña no encontrada."
+
+msgid "Configure your Supercharger plugin"
+msgstr "Configure su plugin Supercharger"
+
+msgid "Privacy"
+msgstr "Privacidad"
+
+msgid "Import/Export"
+msgstr "Importar/Exportar"
+
+msgid "Reset all changes?"
+msgstr "¿Restablecer todos los cambios?"
+
+msgid "Reset Changes"
+msgstr "Restablecer cambios"
+
+msgid "Invalid file type"
+msgstr "Tipo de archivo no válido"
+
+msgid "Please select a JSON file."
+msgstr "Por favor, seleccione un archivo JSON."
+
+msgid "Import/Export Settings"
+msgstr "Importar/Exportar configuración"
+
+msgid "Backup and restore your Supercharger configuration."
+msgstr "Realice una copia de seguridad y restaure su configuración de Supercharger."
+
+msgid "Export Settings"
+msgstr "Exportar configuración"
+
+msgid "Exporting..."
+msgstr "Exportando..."
+
+msgid "Exporting settings..."
+msgstr "Exportando configuración..."
+
+msgid "Settings exported successfully"
+msgstr "Configuración exportada correctamente"
+
+msgid "Download JSON"
+msgstr "Descargar JSON"
+
+msgid "Copy to Clipboard"
+msgstr "Copiar al portapapeles"
+
+msgid "Exported settings will appear here..."
+msgstr "La configuración exportada aparecerá aquí..."
+
+msgid "Choose JSON File"
+msgstr "Elegir archivo JSON"
+
+msgid "Paste your settings JSON here or use the file chooser above..."
+msgstr "Pegue su JSON de configuración aquí o use el selector de archivos de arriba..."
+
+msgid "Import Settings"
+msgstr "Importar configuración"
+
+msgid "Importing..."
+msgstr "Importando..."
+
+msgid "Important Notes"
+msgstr "Notas importantes"
+
+msgid "Always backup your current settings before importing"
+msgstr "Realice siempre una copia de seguridad de su configuración actual antes de importar"
+
+msgid "Export includes both plugin settings and all module configurations"
+msgstr "La exportación incluye tanto la configuración del plugin como todas las configuraciones de los módulos"
+
+msgid "Import will merge settings, not completely replace them"
+msgstr "La importación combinará la configuración, no la reemplazará por completo"
+
+msgid "Export failed"
+msgstr "Error en la exportación"
+
+msgid "Failed to export settings. Please try again."
+msgstr "Error al exportar la configuración. Por favor, inténtelo de nuevo."
+
+msgid "Settings imported successfully"
+msgstr "Configuración importada correctamente"
+
+msgid "Successfully imported %d settings."
+msgstr "%d ajustes importados correctamente."
+
+msgid "Settings partially imported"
+msgstr "Configuración importada parcialmente"
+
+msgid "Imported %1$d settings with %2$d failures. Check console for details."
+msgstr "%1$d ajustes importados con %2$d errores. Consulte la consola para más detalles."
+
+msgid "Import failed"
+msgstr "Error en la importación"
+
+msgid "Invalid JSON format. Please check your data."
+msgstr "Formato JSON no válido. Por favor, revise sus datos."
+
+msgid "Failed to import settings. Please try again."
+msgstr "Error al importar la configuración. Por favor, inténtelo de nuevo."
+
+msgid "Data Processing"
+msgstr "Procesamiento de datos"
+
+msgid "Data Retention"
+msgstr "Retención de datos"
+
+msgid "Statistics cleared"
+msgstr "Estadísticas eliminadas"
+
+msgid "All statistics data has been removed."
+msgstr "Todos los datos de estadísticas han sido eliminados."
+
+msgid "Failed to clear statistics"
+msgstr "Error al eliminar las estadísticas"
+
+msgid "Detailed engagement analytics for your AI modules"
+msgstr "Análisis detallado de participación para sus módulos de IA"
+
+msgid "Refresh statistics"
+msgstr "Actualizar estadísticas"
+
+msgid "Clear all statistics"
+msgstr "Borrar todas las estadísticas"
+
+msgid "Clear all statistics?"
+msgstr "¿Borrar todas las estadísticas?"
+
+msgid "Overall CTR"
+msgstr "CTR general"
+
+msgid "Module Breakdown"
+msgstr "Desglose por módulos"
+
+msgid "%s Engagement"
+msgstr "Participación de %s"
+
+msgid "Overall Engagement"
+msgstr "Participación general"
+
+msgid "Detailed analytics is a PRO feature — upgrade to unlock"
+msgstr "Los análisis detallados son una función PRO — actualice para desbloquear"
+
+msgid "Detailed per-module analytics available in PRO — click to upgrade"
+msgstr "Los análisis detallados por módulo están disponibles en PRO — haga clic para actualizar"
+
+msgid "Show All Modules"
+msgstr "Mostrar todos los módulos"
+
+msgid "No data available for this period"
+msgstr "No hay datos disponibles para este período"
+
+msgid "Remove from dashboard"
+msgstr "Eliminar del panel de control"
+
+msgid "Add to dashboard"
+msgstr "Añadir al panel de control"
+
+msgid "Utilities and maintenance tools for your AI features"
+msgstr "Utilidades y herramientas de mantenimiento para sus funciones de IA"
+
+msgid "Recent Activity"
+msgstr "Actividad reciente"
+
+msgid "Failed to generate content"
+msgstr "Error al generar contenido"
+
+msgid "Already Running"
+msgstr "Ya en ejecución"
+
+msgid "Generation is already in progress."
+msgstr "La generación ya está en curso."
+
+msgid "All content is already up to date."
+msgstr "Todo el contenido ya está actualizado."
+
+msgid "Generation Started"
+msgstr "Generación iniciada"
+
+msgid "Starting full content generation..."
+msgstr "Iniciando generación completa de contenido..."
+
+msgid "Starting incremental content generation..."
+msgstr "Iniciando generación incremental de contenido..."
+
+msgid "Generation Stopped"
+msgstr "Generación detenida"
+
+msgid "Processed %d post before stopping."
+msgstr "%d entrada procesada antes de detenerse."
+
+msgid "Nothing to Generate"
+msgstr "Nada que generar"
+
+msgid "No posts found to generate."
+msgstr "No se encontraron entradas para generar."
+
+msgid "All content is already generated."
+msgstr "Todo el contenido ya está generado."
+
+msgid "Generation Complete"
+msgstr "Generación completada"
+
+msgid "Successfully processed %d post."
+msgstr "%d entrada procesada correctamente."
+
+msgid "Stopping..."
+msgstr "Deteniendo..."
+
+msgid "Generation will stop after current post."
+msgstr "La generación se detendrá después de la entrada actual."
+
+msgid "Clearing Content"
+msgstr "Eliminando contenido"
+
+msgid "Starting content clearing..."
+msgstr "Iniciando eliminación de contenido..."
+
+msgid "Content Cleared"
+msgstr "Contenido eliminado"
+
+msgid "Successfully cleared %d content record."
+msgstr "%d registro de contenido eliminado correctamente."
+
+msgid "Skipped Posts Cleared"
+msgstr "Entradas omitidas eliminadas"
+
+msgid "Reset %d posts for re-processing."
+msgstr "%d entradas restablecidas para su reprocesamiento."
+
+msgid "Failed to clear skipped data"
+msgstr "Error al eliminar los datos omitidos"
+
+msgid "Clear Skipped (%d)"
+msgstr "Borrar omitidos (%d)"
+
+msgid "Module not found or has no generation tasks."
+msgstr "Módulo no encontrado o sin tareas de generación."
+
+msgid "Total Posts"
+msgstr "Total de entradas"
+
+msgid "Skipped posts"
+msgstr "Entradas omitidas"
+
+msgid "Excluded posts"
+msgstr "Entradas excluidas"
+
+msgid "Posts available for generation"
+msgstr "Entradas disponibles para generación"
+
+msgid "Generated Records"
+msgstr "Registros generados"
+
+msgid "Generation records completed"
+msgstr "Registros de generación completados"
+
+msgid "Completion"
+msgstr "Completitud"
+
+msgid "Overall progress by records"
+msgstr "Progreso general por registros"
+
+msgid "Generate All"
+msgstr "Generar todo"
+
+msgid "Clear All Generated Content?"
+msgstr "¿Borrar todo el contenido generado?"
+
+msgid "Clear All Content"
+msgstr "Borrar todo el contenido"
+
+msgid "Stop Generation"
+msgstr "Detener generación"
+
+msgid "Processing:"
+msgstr "Procesando:"
+
+msgid "Generation Tasks by Module"
+msgstr "Tareas de generación por módulo"
+
+msgid "%1$d modules with %2$d tasks registered"
+msgstr "%1$d módulos con %2$d tareas registradas"
+
+msgid "Generate"
+msgstr "Generar"
+
+msgid "Incremental Generation"
+msgstr "Generación incremental"
+
+msgid "Full Generation"
+msgstr "Generación completa"
+
+msgid "Clear Module Content?"
+msgstr "¿Borrar el contenido del módulo?"
+
+msgid "Clear Module Content"
+msgstr "Borrar contenido del módulo"
+
+msgid "Stop"
+msgstr "Detener"
+
+msgid "No generation tasks registered yet"
+msgstr "Aún no hay tareas de generación registradas"
+
+msgid "Modules will appear here once they register generation tasks"
+msgstr "Los módulos aparecerán aquí una vez que registren tareas de generación"
+
+msgid "Failed to index post"
+msgstr "Error al indexar la entrada"
+
+msgid "Indexing is already in progress."
+msgstr "La indexación ya está en curso."
+
+msgid "Starting Full Indexing"
+msgstr "Iniciando indexación completa"
+
+msgid "Starting Incremental Indexing"
+msgstr "Iniciando indexación incremental"
+
+msgid "Processing %d posts..."
+msgstr "Procesando %d entradas..."
+
+msgid "Indexing Stopped"
+msgstr "Indexación detenida"
+
+msgid "Nothing to Index"
+msgstr "Nada que indexar"
+
+msgid "No posts found to index."
+msgstr "No se encontraron entradas para indexar."
+
+msgid "All posts are already indexed."
+msgstr "Todas las entradas ya están indexadas."
+
+msgid "Indexing Completed"
+msgstr "Indexación completada"
+
+msgid "Successfully indexed %d post."
+msgstr "%d entrada indexada correctamente."
+
+msgid "Indexing will stop after current post."
+msgstr "La indexación se detendrá después de la entrada actual."
+
+msgid "Data Cleared"
+msgstr "Datos eliminados"
+
+msgid "Removed %d vectors."
+msgstr "%d vectores eliminados."
+
+msgid "Failed to clear data"
+msgstr "Error al eliminar los datos"
+
+msgid "Start Indexing"
+msgstr "Iniciar indexación"
+
+msgid "Incremental Index"
+msgstr "Índice incremental"
+
+msgid "Full Index"
+msgstr "Índice completo"
+
+msgid "Stop Indexing"
+msgstr "Detener indexación"
+
+msgid "Full indexing"
+msgstr "Indexación completa"
+
+msgid "Incremental indexing"
+msgstr "Indexación incremental"
+
+msgid "in progress..."
+msgstr "en curso..."
+
+msgid "Clear All Indexing Data?"
+msgstr "¿Borrar todos los datos de indexación?"
+
+msgid "Clear All Data"
+msgstr "Borrar todos los datos"
+
+msgid "Indexing is in progress. If you leave, the process will stop. Are you sure?"
+msgstr "La indexación está en curso. Si sale, el proceso se detendrá. ¿Está seguro?"
+
+msgid "Indexing Status"
+msgstr "Estado de indexación"
+
+msgid "Processing"
+msgstr "Procesando"
+
+msgid "Total Indexable"
+msgstr "Total indexable"
+
+msgid "Unindexed"
+msgstr "Sin indexar"
+
+msgid "Clear All Activity?"
+msgstr "¿Borrar toda la actividad?"
+
+msgid "Clear Activity"
+msgstr "Borrar actividad"
+
+msgid "No recent activity"
+msgstr "Sin actividad reciente"
+
+msgid "Activity Cleared"
+msgstr "Actividad eliminada"
+
+msgid "All recent activity has been cleared successfully."
+msgstr "Toda la actividad reciente se ha eliminado correctamente."
+
+msgid "Failed to clear activity"
+msgstr "Error al eliminar la actividad"
+
+msgid "No preview modes configured."
+msgstr "No hay modos de vista previa configurados."
+
+msgid "Design Preview"
+msgstr "Vista previa del diseño"
+
+msgid "Desktop"
+msgstr "Escritorio"
+
+msgid "Real Preview is a PRO feature — upgrade to unlock"
+msgstr "La vista previa real es una función PRO — actualice para desbloquear"
+
+msgid "Tablet"
+msgstr "Tableta"
+
+msgid "Mobile"
+msgstr "Móvil"
+
+msgid "Post:"
+msgstr "Entrada:"
+
+msgid "Using dummy data for preview"
+msgstr "Usando datos de ejemplo para la vista previa"
+
+msgid "Choose a post"
+msgstr "Elegir una entrada"
+
+msgid "Scroll"
+msgstr "Desplazar"
+
+msgid "Error loading preview"
+msgstr "Error al cargar la vista previa"
+
+msgid "Select a post to preview"
+msgstr "Seleccione una entrada para la vista previa"
+
+msgid "No preview available"
+msgstr "No hay vista previa disponible"
+
+msgid "Something went wrong with Supercharger Admin."
+msgstr "Algo salió mal con Supercharger Admin."
+
+msgid "Please refresh the page or contact support."
+msgstr "Por favor, actualice la página o contacte con soporte."
+
+msgid "Content"
+msgstr "Contenido"
+
+msgid "Engagement"
+msgstr "Participación"
+
+msgid "Navigation"
+msgstr "Navegación"
+
+msgid "Retention"
+msgstr "Retención"
+
+msgid "(Expired)"
+msgstr "(Caducado)"
+
+msgid "AI-generated recommendations and search results may be cached to improve performance. Cache expiration can be configured in Settings."
+msgstr "Las recomendaciones y resultados de búsqueda generados por IA pueden almacenarse en caché para mejorar el rendimiento. La expiración de la caché se puede configurar en Ajustes."
+
+msgid "Accent color."
+msgstr "Color de énfasis."
+
+msgid "Activate PRO License"
+msgstr "Activar Licencia PRO"
+
+msgid "Activated"
+msgstr "Activado"
+
+msgid "Activating..."
+msgstr "Activando..."
+
+msgid "Content generation is in progress. If you leave, the process will stop. Are you sure?"
+msgstr "La generación de contenido está en curso. Si sales, el proceso se detendrá. ¿Estás seguro?"
+
+msgid "Deactivate License"
+msgstr "Desactivar Licencia"
+
+msgid "Deactivated:"
+msgstr "Desactivado:"
+
+msgid "Deactivating..."
+msgstr "Desactivando..."
+
+msgid "Direct License"
+msgstr "Licencia directa"
+
+msgid "Direct License (LemonSqueezy)"
+msgstr "Licencia directa (LemonSqueezy)"
+
+msgid "Domain"
+msgstr "Dominio"
+
+msgid "Email Address"
+msgstr "Dirección de correo electrónico"
+
+msgid "Enter one or more CSS dimension values separated by spaces (e.g., 1rem 2rem, 10px 20px 10px 20px)"
+msgstr "Introduce uno o más valores de dimensión CSS separados por espacios (p. ej., 1rem 2rem, 10px 20px 10px 20px)"
+
+msgid "Enter your license key from your purchase confirmation"
+msgstr "Introduce tu clave de licencia de la confirmación de compra"
+
+msgid "Enter your theme purchase code from ThemeForest"
+msgstr "Introduce el código de compra de tu tema de ThemeForest"
+
+msgid "Envato"
+msgstr "Envato"
+
+msgid "Envato (ThemeForest)"
+msgstr "Envato (ThemeForest)"
+
+msgid "Envato License"
+msgstr "Licencia de Envato"
+
+msgid "Envato Purchase Code"
+msgstr "Código de compra de Envato"
+
+msgid "Export your current settings configuration as JSON. This includes plugin settings and all module configurations."
+msgstr "Exporta tu configuración actual como JSON. Esto incluye los ajustes del plugin y todas las configuraciones de módulos."
+
+msgid "Failed to activate license. Please try again."
+msgstr "No se pudo activar la licencia. Por favor, inténtalo de nuevo."
+
+msgid "Failed to deactivate license. Please try again."
+msgstr "No se pudo desactivar la licencia. Por favor, inténtalo de nuevo."
+
+msgid "Free Version"
+msgstr "Versión gratuita"
+
+msgid "From ThemeForest theme purchase"
+msgstr "Desde la compra del tema en ThemeForest"
+
+msgid "Get advanced AI modules, analytics, and priority support"
+msgstr "Obtén módulos de IA avanzados, analíticas y soporte prioritario"
+
+msgid "Get notified about new features and updates"
+msgstr "Recibe notificaciones sobre nuevas funciones y actualizaciones"
+
+msgid "I agree to the"
+msgstr "Acepto los"
+
+msgid "Import settings from a JSON configuration. This will merge with your current settings."
+msgstr "Importa ajustes desde una configuración JSON. Esto se fusionará con tu configuración actual."
+
+msgid "Indexing or content generation is currently running. If you close this modal, the process will be stopped. Are you sure you want to continue?"
+msgstr "La indexación o generación de contenido está en curso. Si cierras este modal, el proceso se detendrá. ¿Estás seguro de que quieres continuar?"
+
+msgid "License Deactivated"
+msgstr "Licencia desactivada"
+
+msgid "License Expired"
+msgstr "Licencia caducada"
+
+msgid "License Key"
+msgstr "Clave de licencia"
+
+msgid "License Revoked"
+msgstr "Licencia revocada"
+
+msgid "License Status"
+msgstr "Estado de la licencia"
+
+msgid "License Type"
+msgstr "Tipo de licencia"
+
+msgid "Lifetime"
+msgstr "De por vida"
+
+msgid "Manage your Supercharger PRO license"
+msgstr "Gestiona tu licencia de Supercharger PRO"
+
+msgid "Network error. Please try again later."
+msgstr "Error de red. Por favor, inténtalo más tarde."
+
+msgid "PRO & License"
+msgstr "PRO y Licencia"
+
+msgid "PRO Active"
+msgstr "PRO activo"
+
+msgid "PRO Active (DEV)"
+msgstr "PRO activo (DEV)"
+
+msgid "Please agree to the terms."
+msgstr "Por favor, acepta los términos."
+
+msgid "Please enter your email address."
+msgstr "Por favor, introduce tu dirección de correo electrónico."
+
+msgid "Previous license:"
+msgstr "Licencia anterior:"
+
+msgid "Privacy Policy"
+msgstr "Política de privacidad"
+
+msgid "Standalone purchase"
+msgstr "Compra independiente"
+
+msgid "Stay Updated"
+msgstr "Mantente informado"
+
+msgid "Subscribe to Newsletter"
+msgstr "Suscribirse al boletín informativo"
+
+msgid "Subscribed!"
+msgstr "¡Suscrito!"
+
+msgid "Subscribing..."
+msgstr "Suscribiendo..."
+
+msgid "Subscription failed. Please try again."
+msgstr "La suscripción falló. Por favor, inténtalo de nuevo."
+
+msgid "Support Until"
+msgstr "Soporte hasta"
+
+msgid "Terms"
+msgstr "Términos"
+
+msgid "Thank you for subscribing to our newsletter."
+msgstr "Gracias por suscribirte a nuestro boletín informativo."
+
+msgid "This action will discard all unsaved changes and restore the original settings. This cannot be undone."
+msgstr "Esta acción descartará todos los cambios no guardados y restaurará la configuración original. Esto no se puede deshacer."
+
+msgid "This action will permanently delete all engagement statistics for all modules. This cannot be undone."
+msgstr "Esta acción eliminará permanentemente todas las estadísticas de participación de todos los módulos. Esto no se puede deshacer."
+
+msgid "This will permanently delete all generated content (%d records). This action cannot be undone."
+msgstr "Esto eliminará permanentemente todo el contenido generado (%d registros). Esta acción no se puede deshacer."
+
+msgid "This will permanently delete all generated content for the \"%s\" module. This action cannot be undone."
+msgstr "Esto eliminará permanentemente todo el contenido generado para el módulo \"%s\". Esta acción no se puede deshacer."
+
+msgid "This will permanently delete all generated content for this module. This action cannot be undone."
+msgstr "Esto eliminará permanentemente todo el contenido generado para este módulo. Esta acción no se puede deshacer."
+
+msgid "This will permanently delete all recent activity records. This action cannot be undone."
+msgstr "Esto eliminará permanentemente todos los registros de actividad reciente. Esta acción no se puede deshacer."
+
+msgid "This will remove all vectors and cached data from the database. This action cannot be undone."
+msgstr "Esto eliminará todos los vectores y datos en caché de la base de datos. Esta acción no se puede deshacer."
+
+msgid "Unknown"
+msgstr "Desconocido"
+
+msgid "Unlock PRO Features"
+msgstr "Desbloquear funciones PRO"
+
+msgid "Your PRO license has expired. Please renew or enter a new license key."
+msgstr "Tu licencia PRO ha caducado. Por favor, renuévala o introduce una nueva clave de licencia."
+
+msgid "Your PRO license was deactivated. Please reactivate to restore PRO features."
+msgstr "Tu licencia PRO fue desactivada. Por favor, reactívala para restaurar las funciones PRO."
+
+msgid "Your license was revoked. Please contact support if you believe this is an error."
+msgstr "Tu licencia fue revocada. Por favor, contacta con el soporte si crees que esto es un error."
+
+msgid "Your settings have been exported. You can now copy the JSON or download the file."
+msgstr "Tu configuración ha sido exportada. Ahora puedes copiar el JSON o descargar el archivo."
+
+msgid "and"
+msgstr "y"
+
+msgid "%1$s API error (%2$d): %3$s"
+msgstr "%1$s error de API (%2$d): %3$s"
+
+msgid "API key is not configured"
+msgstr "La clave de API no está configurada"
+
+msgid "Anthropic (Claude)"
+msgstr "Anthropic (Claude)"
+
+msgid "Anthropic API Key"
+msgstr "Clave de API de Anthropic"
+
+msgid "Anthropic API key is not configured"
+msgstr "La clave de API de Anthropic no está configurada"
+
+msgid "Anthropic Model"
+msgstr "Modelo Anthropic"
+
+msgid "Anthropic does not support embeddings. Configure an OpenAI key for indexing."
+msgstr "Anthropic no admite embeddings. Configure una clave de OpenAI para la indexación."
+
+msgid "Choose the Claude model. Prices: input/output per 1M tokens."
+msgstr "Elija el modelo Claude. Precios: entrada/salida por 1 M de tokens."
+
+msgid "Choose the DeepSeek model. Prices: input/output per 1M tokens."
+msgstr "Elija el modelo DeepSeek. Precios: entrada/salida por 1 M de tokens."
+
+msgid "Choose the OpenAI model. Prices: input/output per 1M tokens."
+msgstr "Elija el modelo OpenAI. Precios: entrada/salida por 1 M de tokens."
+
+msgid "Claude Haiku 4.5 ($1/$5)"
+msgstr "Claude Haiku 4.5 ($1/$5)"
+
+msgid "Claude Sonnet 4.6 ($3/$15)"
+msgstr "Claude Sonnet 4.6 ($3/$15)"
+
+msgid "Configure your AI provider and API settings."
+msgstr "Configure su proveedor de IA y los ajustes de la API."
+
+msgid "Daily spending limit of $%1$g would be exceeded. Current: $%2$g, projected: $%3$g"
+msgstr "Se superaría el límite de gasto diario de $%1$g. Actual: $%2$g, proyectado: $%3$g"
+
+msgid "DeepSeek"
+msgstr "DeepSeek"
+
+msgid "DeepSeek API Key"
+msgstr "Clave de API de DeepSeek"
+
+msgid "DeepSeek Model"
+msgstr "Modelo DeepSeek"
+
+msgid "DeepSeek V4 Flash ($0.14/$0.28)"
+msgstr "DeepSeek V4 Flash ($0.14/$0.28)"
+
+msgid "DeepSeek V4 Pro ($1.74/$3.48)"
+msgstr "DeepSeek V4 Pro ($1.74/$3.48)"
+
+msgid "DeepSeek does not support embeddings. Configure an OpenAI key for indexing."
+msgstr "DeepSeek no admite embeddings. Configure una clave de OpenAI para la indexación."
+
+msgid "Embedding model for content vectorization. Embeddings always use OpenAI."
+msgstr "Modelo de incrustación para la vectorización de contenido. Los Embeddings siempre utilizan OpenAI."
+
+msgid "Enter a valid Anthropic key starting with \\"
+msgstr "Introduzca una clave Anthropic válida que comience con \\"
+
+msgid "Enter a valid DeepSeek key starting with \\"
+msgstr "Introduzca una clave DeepSeek válida que comience con \\"
+
+msgid "Enter a valid OpenRouter key starting with \\"
+msgstr "Introduzca una clave OpenRouter válida que comience con \\"
+
+msgid "GPT-5.4 ($2.50/$15)"
+msgstr "GPT-5.4 ($2.50/$15)"
+
+msgid "GPT-5.4 Mini ($0.75/$4.50)"
+msgstr "GPT-5.4 Mini ($0.75/$4.50)"
+
+msgid "GPT-5.4 Nano ($0.20/$1.25)"
+msgstr "GPT-5.4 Nano ($0.20/$1.25)"
+
+msgid "GPT-5.5 ($5/$30)"
+msgstr "GPT-5.5 ($5/$30)"
+
+msgid "Generation Provider"
+msgstr "Proveedor de generación"
+
+msgid "Get your API key from OpenAI platform settings. Used for chat generation when OpenAI is your provider, and always for semantic indexing (embeddings)."
+msgstr "Obtenga su clave de API en los ajustes de la plataforma OpenAI. Se utiliza para la generación de chat cuando OpenAI es su proveedor, y siempre para la indexación semántica (embeddings)."
+
+msgid "Large is the default for best accuracy. Small is cheaper and uses half the storage. Changing this requires re-indexing existing content."
+msgstr "\"Large\" es la opción predeterminada para mayor precisión. \"Small\" es más económica y usa la mitad del almacenamiento. Cambiar esta opción requiere reindexar el contenido existente."
+
+msgid "Maximum daily spending on AI API calls across all providers to prevent unexpected charges."
+msgstr "Gasto diario máximo en llamadas a la API de IA en todos los proveedores para evitar cargos inesperados."
+
+msgid "Model slug, e.g. anthropic/claude-sonnet-4.6 or openai/gpt-4.1-mini. See openrouter.ai/models."
+msgstr "Slug del modelo, p. ej. anthropic/claude-sonnet-4.6 u openai/gpt-4.1-mini. Consulte openrouter.ai/models."
+
+msgid "OpenAI"
+msgstr "OpenAI"
+
+msgid "OpenAI Model"
+msgstr "Modelo OpenAI"
+
+msgid "OpenRouter"
+msgstr "OpenRouter"
+
+msgid "OpenRouter API Key"
+msgstr "Clave de API de OpenRouter"
+
+msgid "OpenRouter Model"
+msgstr "Modelo OpenRouter"
+
+msgid "OpenRouter does not support embeddings here. Configure an OpenAI key for indexing."
+msgstr "OpenRouter no admite embeddings aquí. Configure una clave de OpenAI para la indexación."
+
+msgid "Provider used for content generation. Embeddings (semantic indexing) always use OpenAI, configured above."
+msgstr "Proveedor utilizado para la generación de contenido. Los Embeddings (indexación semántica) siempre utilizan OpenAI, configurado anteriormente."
+
+msgid "Used to authenticate requests to Anthropic (Claude)."
+msgstr "Se utiliza para autenticar las solicitudes a Anthropic (Claude)."
+
+msgid "Used to authenticate requests to DeepSeek."
+msgstr "Se utiliza para autenticar las solicitudes a DeepSeek."
+
+msgid "Used to authenticate requests to OpenRouter."
+msgstr "Se utiliza para autenticar las solicitudes a OpenRouter."
+
+msgid "sk-..."
+msgstr "sk-..."
+
+msgid "sk-ant-..."
+msgstr "sk-ant-..."
+
+msgid "sk-or-..."
+msgstr "sk-or-..."
+
+msgid "text-embedding-3-large (Recommended)"
+msgstr "text-embedding-3-large (Recomendado)"
+
+msgid "text-embedding-3-small (Lower cost)"
+msgstr "text-embedding-3-small (Menor coste)"

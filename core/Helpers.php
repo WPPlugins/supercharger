@@ -27,6 +27,8 @@ $supercharger_helper_files = array(
 	__DIR__ . '/Helpers/page-context.php',
 	__DIR__ . '/Helpers/style-presets.php',
 	__DIR__ . '/Helpers/post-meta.php',
+	__DIR__ . '/Helpers/ai.php',
+	__DIR__ . '/Helpers/i18n-strings.php',
 );
 
 foreach ( $supercharger_helper_files as $supercharger_helper_file ) {

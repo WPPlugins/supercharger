@@ -320,10 +320,10 @@ class Admin {
 			),
 			'modules'     => array(
 				'categories' => array(
-					'content'    => 'Content',
-					'engagement' => 'Engagement',
-					'navigation' => 'Navigation',
-					'retention'  => 'Retention',
+					'content'    => __( 'Content', 'supercharger' ),
+					'engagement' => __( 'Engagement', 'supercharger' ),
+					'navigation' => __( 'Navigation', 'supercharger' ),
+					'retention'  => __( 'Retention', 'supercharger' ),
 				),
 			),
 			'urls'        => array(

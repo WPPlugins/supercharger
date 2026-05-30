@@ -30,8 +30,8 @@ export function SidebarTabs({ activeTab, onChange, dynamicTabs }: SidebarTabsPro
   ];
 
   return (
-    <div className="w-64 flex-shrink-0">
-      <nav className="space-y-1">
+    <div className="w-full md:w-64 md:flex-shrink-0">
+      <nav className="grid grid-cols-2 gap-2 md:block md:gap-0 md:space-y-1">
         {allTabs.map(tab => (
           <button
             key={tab.id}

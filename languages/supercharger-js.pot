@@ -27,7 +27,7 @@ msgstr ""
 #: src/components/form/cleanup-stats-field-renderer.tsx:191
 #: src/components/navigation.tsx:32
 #: src/components/pages/dashboard/WelcomeHeader.tsx:50
-#: src/components/pages/statistics.tsx:189
+#: src/components/pages/statistics.tsx:192
 msgid "Statistics"
 msgstr ""
 
@@ -115,7 +115,7 @@ msgstr ""
 
 #: src/components/form/field-renderer.tsx:150
 #: src/components/pages/modules/ModuleCard.tsx:128
-#: src/components/pages/statistics.tsx:575
+#: src/components/pages/statistics.tsx:578
 #: src/components/preview/design-preview.tsx:268
 msgid "PRO feature — click to upgrade"
 msgstr ""
@@ -145,7 +145,7 @@ msgid "Switch to light mode color"
 msgstr ""
 
 #: src/components/form/field-renderer.tsx:585
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:160
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:159
 msgid "PRO feature"
 msgstr ""
 
@@ -188,26 +188,26 @@ msgid "Engagement Statistics"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:13
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:21
-#: src/components/pages/statistics.tsx:53
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:27
+#: src/components/pages/statistics.tsx:54
 msgid "Today"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:132
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:198
-#: src/components/pages/statistics.tsx:610
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:197
+#: src/components/pages/statistics.tsx:613
 msgid "CTR"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:137
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:209
-#: src/components/pages/statistics.tsx:619
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:208
+#: src/components/pages/statistics.tsx:622
 msgid "Avg. Time"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:142
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:217
-#: src/components/pages/statistics.tsx:625
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:216
+#: src/components/pages/statistics.tsx:628
 msgid "Time"
 msgstr ""
 
@@ -216,34 +216,34 @@ msgid "All"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:206
-#: src/components/pages/statistics.tsx:440
+#: src/components/pages/statistics.tsx:443
 msgid "Impressions"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:206
-#: src/components/pages/statistics.tsx:440
+#: src/components/pages/statistics.tsx:443
 msgid "views"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:214
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:102
-#: src/components/pages/statistics.tsx:449
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:101
+#: src/components/pages/statistics.tsx:452
 msgid "Read Time"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:214
-#: src/components/pages/statistics.tsx:449
+#: src/components/pages/statistics.tsx:452
 msgid "sec"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:217
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:190
-#: src/components/pages/statistics.tsx:604
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:189
+#: src/components/pages/statistics.tsx:607
 msgid "Clicks"
 msgstr ""
 
 #: src/components/form/module-stats-field-renderer.tsx:227
-#: src/components/pages/statistics.tsx:500
+#: src/components/pages/statistics.tsx:503
 msgid "No data"
 msgstr ""
 
@@ -393,7 +393,7 @@ msgid "Please fix the highlighted fields."
 msgstr ""
 
 #: src/components/interface-modal.tsx:353
-#: src/components/pages/dashboard/StatCards.tsx:21
+#: src/components/pages/dashboard/StatCards.tsx:22
 #: src/components/pages/logs.tsx:76
 #: src/components/pages/tools/ContentGenerationSection.tsx:294
 #: src/components/pages/tools/IndexingSection.tsx:284
@@ -435,12 +435,12 @@ msgid "No visible fields in this tab"
 msgstr ""
 
 #: src/components/interface-modal.tsx:605
-#: src/components/pages/settings.tsx:291
+#: src/components/pages/settings.tsx:307
 msgid "Saving..."
 msgstr ""
 
 #: src/components/interface-modal.tsx:610
-#: src/components/pages/settings.tsx:291
+#: src/components/pages/settings.tsx:307
 msgid "Save Changes"
 msgstr ""
 
@@ -510,7 +510,7 @@ msgstr ""
 #: src/components/navigation.tsx:35
 #: src/components/pages/dashboard/WelcomeHeader.tsx:54
 #: src/components/pages/modules/ModuleCard.tsx:137
-#: src/components/pages/settings.tsx:260
+#: src/components/pages/settings.tsx:276
 msgid "Settings"
 msgstr ""
 
@@ -560,7 +560,7 @@ msgid "Tokens processed today"
 msgstr ""
 
 #: src/components/pages/dashboard/AIStatsCard.tsx:183
-msgid "OpenAI API not configured"
+msgid "AI provider not configured"
 msgstr ""
 
 #: src/components/pages/dashboard/AIStatsCard.tsx:56
@@ -659,58 +659,58 @@ msgstr ""
 msgid "All-Time Summary"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:122
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:121
 msgid "No module data available yet."
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:123
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:122
 msgid "Stats will appear once modules receive traffic."
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:173
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:172
 msgid "Disabled"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:180
-#: src/components/pages/statistics.tsx:596
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:179
+#: src/components/pages/statistics.tsx:599
 msgid "Views"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:22
-#: src/components/pages/statistics.tsx:54
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:28
+#: src/components/pages/statistics.tsx:55
 msgid "7 Days"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:23
-#: src/components/pages/statistics.tsx:55
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:29
+#: src/components/pages/statistics.tsx:56
 msgid "30 Days"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:24
-#: src/components/pages/statistics.tsx:56
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:30
+#: src/components/pages/statistics.tsx:57
 msgid "All Time"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:41
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:40
 msgid "Failed to load performance metrics."
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:49
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:48
 msgid "Module Performance"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:78
-#: src/components/pages/statistics.tsx:255
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:77
+#: src/components/pages/statistics.tsx:258
 msgid "Total Impressions"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:86
-#: src/components/pages/statistics.tsx:263
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:85
+#: src/components/pages/statistics.tsx:266
 msgid "Unique Visitors"
 msgstr ""
 
-#: src/components/pages/dashboard/PerformanceMetrics.tsx:94
-#: src/components/pages/statistics.tsx:279
+#: src/components/pages/dashboard/PerformanceMetrics.tsx:93
+#: src/components/pages/statistics.tsx:282
 msgid "Total Clicks"
 msgstr ""
 
@@ -762,27 +762,31 @@ msgstr ""
 msgid "Plugin launch - April 15, 2026"
 msgstr ""
 
-#: src/components/pages/dashboard/StatCards.tsx:14
+#: src/components/pages/dashboard/StatCards.tsx:15
 msgid "Connected"
 msgstr ""
 
-#: src/components/pages/dashboard/StatCards.tsx:16
+#: src/components/pages/dashboard/StatCards.tsx:17
 msgid "Not Configured"
 msgstr ""
 
-#: src/components/pages/dashboard/StatCards.tsx:34
-msgid "OpenAI Status"
+#: src/components/pages/dashboard/StatCards.tsx:35
+msgid "%s Status"
 msgstr ""
 
-#: src/components/pages/dashboard/StatusNotice.tsx:17
-msgid "OpenAI API Key Required"
+#: src/components/pages/dashboard/StatusNotice.tsx:26
+msgid "%s API Key Required"
 msgstr ""
 
-#: src/components/pages/dashboard/StatusNotice.tsx:19
-msgid "Please configure your OpenAI API key in Settings to enable AI features."
+#: src/components/pages/dashboard/StatusNotice.tsx:29
+msgid "Configure your %s API key in Settings to enable AI generation."
 msgstr ""
 
-#: src/components/pages/dashboard/StatusNotice.tsx:27
+#: src/components/pages/dashboard/StatusNotice.tsx:35
+msgid "An OpenAI API key is also required for semantic indexing (embeddings)."
+msgstr ""
+
+#: src/components/pages/dashboard/StatusNotice.tsx:44
 msgid "Go to Settings"
 msgstr ""
 
@@ -894,7 +898,7 @@ msgid "Export as JSON"
 msgstr ""
 
 #: src/components/pages/logs/Header.tsx:66
-#: src/components/pages/statistics.tsx:240
+#: src/components/pages/statistics.tsx:243
 #: src/components/pages/tools/ContentGenerationSection.tsx:610
 msgid "Clear All"
 msgstr ""
@@ -908,8 +912,8 @@ msgid "This action will permanently delete all log entries. This cannot be undon
 msgstr ""
 
 #: src/components/pages/logs/Header.tsx:77
-#: src/components/pages/settings.tsx:308
-#: src/components/pages/statistics.tsx:238
+#: src/components/pages/settings.tsx:339
+#: src/components/pages/statistics.tsx:241
 #: src/components/pages/tools/ContentGenerationSection.tsx:729
 #: src/components/pages/tools/IndexingSection.tsx:411
 #: src/components/pages/tools/RecentActivity.tsx:128
@@ -1039,69 +1043,83 @@ msgstr ""
 msgid "No modules found in this category."
 msgstr ""
 
-#: src/components/pages/settings.tsx:123
+#: src/components/pages/settings.tsx:124
 msgid "Settings saved with warnings"
 msgstr ""
 
-#: src/components/pages/settings.tsx:125
+#: src/components/pages/settings.tsx:126
 #. %d: number of fields with validation issues
 msgid "%d field(s) have validation issues. Please check highlighted fields."
 msgstr ""
 
-#: src/components/pages/settings.tsx:131
+#: src/components/pages/settings.tsx:132
 msgid "Settings saved successfully"
 msgstr ""
 
-#: src/components/pages/settings.tsx:132
+#: src/components/pages/settings.tsx:133
 msgid "Your configuration has been updated."
 msgstr ""
 
-#: src/components/pages/settings.tsx:145
+#: src/components/pages/settings.tsx:146
 msgid "Failed to save settings"
 msgstr ""
 
-#: src/components/pages/settings.tsx:146
+#: src/components/pages/settings.tsx:147
 msgid "Please try again or check your configuration."
 msgstr ""
 
-#: src/components/pages/settings.tsx:175
+#: src/components/pages/settings.tsx:191
 msgid "Changes reset"
 msgstr ""
 
-#: src/components/pages/settings.tsx:176
+#: src/components/pages/settings.tsx:192
 msgid "All unsaved changes have been discarded."
 msgstr ""
 
-#: src/components/pages/settings.tsx:198
+#: src/components/pages/settings.tsx:214
 msgid "Tab configuration not found."
 msgstr ""
 
-#: src/components/pages/settings.tsx:261
+#: src/components/pages/settings.tsx:277
 msgid "Configure your Supercharger plugin"
 msgstr ""
 
-#: src/components/pages/settings.tsx:275
+#: src/components/pages/settings.tsx:291
 #: src/components/pages/settings/SidebarTabs.tsx:18
 msgid "Privacy"
 msgstr ""
 
-#: src/components/pages/settings.tsx:276
+#: src/components/pages/settings.tsx:292
 #: src/components/pages/settings/SidebarTabs.tsx:19
 msgid "Import/Export"
 msgstr ""
 
-#: src/components/pages/settings.tsx:302
+#: src/components/pages/settings.tsx:318
 msgid "Reset all changes?"
 msgstr ""
 
-#: src/components/pages/settings.tsx:304
+#: src/components/pages/settings.tsx:320
 msgid ""
 "This action will discard all unsaved changes and restore the original "
 "settings. This cannot be undone."
 msgstr ""
 
-#: src/components/pages/settings.tsx:309
+#: src/components/pages/settings.tsx:325
 msgid "Reset Changes"
+msgstr ""
+
+#: src/components/pages/settings.tsx:333
+msgid "Re-index required"
+msgstr ""
+
+#: src/components/pages/settings.tsx:335
+msgid ""
+"Changing the embedding model makes existing embeddings incompatible. Saving "
+"will clear them and re-index your content. Continue?"
+msgstr ""
+
+#: src/components/pages/settings.tsx:341
+msgid "Clear & re-index"
 msgstr ""
 
 #: src/components/pages/settings/tabs/ImportExportTab.tsx:106
@@ -1242,9 +1260,10 @@ msgstr ""
 
 #: src/components/pages/settings/tabs/PrivacyTab.tsx:16
 msgid ""
-"All AI processing is done using your own OpenAI API key. No data is sent to "
-"third-party services beyond OpenAI's infrastructure. Content embeddings are "
-"stored locally in your WordPress database."
+"All AI processing uses your own provider API key (OpenAI, Anthropic, "
+"DeepSeek, or OpenRouter). Content is sent only to the AI provider you "
+"select; embeddings always use OpenAI. Embeddings are stored locally in your "
+"WordPress database."
 msgstr ""
 
 #: src/components/pages/settings/tabs/PrivacyTab.tsx:21
@@ -1257,78 +1276,78 @@ msgid ""
 "performance. Cache expiration can be configured in Settings."
 msgstr ""
 
-#: src/components/pages/statistics.tsx:172
+#: src/components/pages/statistics.tsx:175
 msgid "Statistics cleared"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:173
+#: src/components/pages/statistics.tsx:176
 msgid "All statistics data has been removed."
 msgstr ""
 
-#: src/components/pages/statistics.tsx:181
+#: src/components/pages/statistics.tsx:184
 msgid "Failed to clear statistics"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:190
+#: src/components/pages/statistics.tsx:193
 msgid "Detailed engagement analytics for your AI modules"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:211
+#: src/components/pages/statistics.tsx:214
 msgid "Refresh statistics"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:228
+#: src/components/pages/statistics.tsx:231
 msgid "Clear all statistics"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:232
+#: src/components/pages/statistics.tsx:235
 msgid "Clear all statistics?"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:234
+#: src/components/pages/statistics.tsx:237
 msgid ""
 "This action will permanently delete all engagement statistics for all "
 "modules. This cannot be undone."
 msgstr ""
 
-#: src/components/pages/statistics.tsx:287
+#: src/components/pages/statistics.tsx:290
 msgid "Overall CTR"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:300
+#: src/components/pages/statistics.tsx:303
 msgid "Module Breakdown"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:337
+#: src/components/pages/statistics.tsx:340
 #. %s: module title/name
 msgid "%s Engagement"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:338
+#: src/components/pages/statistics.tsx:341
 msgid "Overall Engagement"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:354
+#: src/components/pages/statistics.tsx:357
 msgid "Detailed analytics is a PRO feature — upgrade to unlock"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:359
+#: src/components/pages/statistics.tsx:362
 msgid "Detailed per-module analytics available in PRO — click to upgrade"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:365
+#: src/components/pages/statistics.tsx:368
 msgid "Show All Modules"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:431
+#: src/components/pages/statistics.tsx:434
 msgid "No data available for this period"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:584
+#: src/components/pages/statistics.tsx:587
 msgid "Remove from dashboard"
 msgstr ""
 
-#: src/components/pages/statistics.tsx:584
+#: src/components/pages/statistics.tsx:587
 msgid "Add to dashboard"
 msgstr ""
 

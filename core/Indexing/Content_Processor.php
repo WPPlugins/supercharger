@@ -362,6 +362,13 @@ class Content_Processor {
 			}
 		}
 
+		// A built-in generation task stores the AI-detected language on the post
+		// (no extra API call — it rides along with content generation).
+		$detected = get_post_meta( $post->ID, '_supercharger_content_language', true );
+		if ( is_string( $detected ) && 1 === preg_match( '/^[a-z]{2}$/', $detected ) ) {
+			return $detected;
+		}
+
 		// Default to site language.
 		$locale = get_locale();
 		return substr( $locale, 0, 2 );

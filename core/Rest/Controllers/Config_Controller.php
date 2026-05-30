@@ -51,13 +51,24 @@ class Config_Controller extends Abstract_Controller {
 	 */
 	public function get_config( WP_REST_Request $request ): WP_REST_Response {
 		try {
-			$has_api_key   = ! empty( supercharger_get_setting( 'api_openai_key' ) );
-			$openai_status = $has_api_key ? 'connected' : 'not_configured';
+			$has_api_key = ! empty( supercharger_get_setting( 'api_openai_key' ) );
+
+			$provider      = supercharger_ai_provider();
+			$provider_id   = $provider->get_provider_id();
+			$provider_name = $provider->get_provider_name();
+			$provider_ok   = $provider->is_configured();
+
+			// Embeddings always use OpenAI, so the OpenAI key drives embedding status.
+			$embedding_ok = $has_api_key;
 
 			$config = array(
-				'hasApiKey'    => $has_api_key,
-				'license'      => 'free',
-				'openaiStatus' => $openai_status,
+				'hasApiKey'       => $has_api_key,
+				'license'         => 'free',
+				'openaiStatus'    => $provider_ok ? 'connected' : 'not_configured',
+				'providerId'      => $provider_id,
+				'providerName'    => $provider_name,
+				'providerStatus'  => $provider_ok ? 'connected' : 'not_configured',
+				'embeddingStatus' => $embedding_ok ? 'connected' : 'not_configured',
 			);
 
 			/**
@@ -90,5 +101,4 @@ class Config_Controller extends Abstract_Controller {
 			return $this->server_error_response( __( 'Failed to retrieve app config.', 'supercharger' ), $e );
 		}
 	}
-
 }
