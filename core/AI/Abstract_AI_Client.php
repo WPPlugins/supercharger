@@ -688,9 +688,9 @@ abstract class Abstract_AI_Client implements AI_Provider_Interface {
 	 * @param string $type             Request type ('embedding' or 'chat').
 	 * @param int    $estimated_tokens Estimated tokens for this request.
 	 * @param string $model            Model to be used.
-	 * @return true|WP_Error True if within limits, error otherwise.
+	 * @return bool|WP_Error True if within limits, error otherwise.
 	 */
-	protected function check_daily_limits( string $type, int $estimated_tokens = 0, string $model = '' ): true|WP_Error {
+	protected function check_daily_limits( string $type, int $estimated_tokens = 0, string $model = '' ): bool|WP_Error {
 		// Re-read so a sibling provider instance's spend in this request is counted.
 		$this->load_usage_stats();
 

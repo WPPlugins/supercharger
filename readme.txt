@@ -3,8 +3,8 @@ Tags: ai, content, recommendations, engagement, openai
 Contributors: codesupplyco
 Requires at least: 6.0
 Tested up to: 7.0
-Requires PHP: 7.4
-Stable tag: 1.0.1
+Requires PHP: 8.0
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -131,6 +131,9 @@ When a module uses a Google-hosted font, the visitor's browser loads it directly
 5. Visual design tools for fonts, colors, shadows and presets.
 
 == Changelog ==
+
+= 1.0.2 =
+* Raised the minimum required PHP version to 8.0 to match the features the plugin already uses.
 
 = 1.0.1 =
 * Choose your AI generation provider — OpenAI, Anthropic (Claude), DeepSeek or OpenRouter — each with current models. Semantic indexing (embeddings) continues to use OpenAI.
