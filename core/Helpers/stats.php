@@ -14,6 +14,21 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
+ * Format a number for plain-text output (e.g. JSON API responses rendered in React).
+ *
+ * number_format_i18n() uses &nbsp; as the thousands separator for some locales
+ * (Russian, French…). That HTML entity renders literally in React plain-text nodes.
+ * This wrapper replaces it with a regular space so numbers display correctly.
+ *
+ * @param float $number   The number to format.
+ * @param int   $decimals Optional. Number of decimal places. Default 0.
+ * @return string Formatted number safe for plain-text contexts.
+ */
+function supercharger_format_number( float $number, int $decimals = 0 ): string {
+	return str_replace( '&nbsp;', ' ', number_format_i18n( $number, $decimals ) );
+}
+
+/**
  * Track a stats event (impression, click).
  *
  * @param string $module_slug  Module slug (e.g., 'ai-recommendations').
@@ -580,17 +595,17 @@ function supercharger_generate_alltime_insight( array $stats, array $modules ): 
 	$headline = sprintf(
 		/* translators: 1: impressions count, 2: visitors count */
 		__( 'Total: %1$s views from %2$s visitors', 'supercharger' ),
-		number_format_i18n( $impressions ),
-		number_format_i18n( $visitors )
+		supercharger_format_number( $impressions ),
+		supercharger_format_number( $visitors )
 	);
 
 	$advice = sprintf(
 		/* translators: 1: impressions, 2: clicks, 3: CTR percentage, 4: estimated sessions */
 		__( '%1$s total impressions have generated %2$s clicks (%3$s%% CTR). Your AI modules have contributed to deeper site engagement across %4$s user sessions.', 'supercharger' ),
-		number_format_i18n( $impressions ),
-		number_format_i18n( $clicks ),
-		number_format_i18n( $ctr, 1 ),
-		number_format_i18n( $sessions_estimate )
+		supercharger_format_number( $impressions ),
+		supercharger_format_number( $clicks ),
+		supercharger_format_number( $ctr, 1 ),
+		supercharger_format_number( $sessions_estimate )
 	);
 
 	return array(
@@ -662,7 +677,7 @@ function supercharger_generate_insight_headline( string $sentiment, ?string $key
 				return sprintf(
 					/* translators: 1: CTR value, 2: period */
 					__( 'Engaging! CTR improved to %1$s%% %2$s', 'supercharger' ),
-					number_format_i18n( (float) ( $stats['ctr'] ?? 0 ), 1 ),
+					supercharger_format_number( (float) ( $stats['ctr'] ?? 0 ), 1 ),
 					$period_label
 				);
 
@@ -699,7 +714,7 @@ function supercharger_generate_insight_headline( string $sentiment, ?string $key
 				return sprintf(
 					/* translators: 1: CTR value, 2: period */
 					__( 'Check this. CTR dropped to %1$s%% %2$s', 'supercharger' ),
-					number_format_i18n( (float) ( $stats['ctr'] ?? 0 ), 1 ),
+					supercharger_format_number( (float) ( $stats['ctr'] ?? 0 ), 1 ),
 					$period_label
 				);
 
@@ -725,7 +740,7 @@ function supercharger_generate_insight_headline( string $sentiment, ?string $key
 	return sprintf(
 		/* translators: 1: impressions count, 2: period */
 		__( 'Steady. %1$s views %2$s', 'supercharger' ),
-		number_format_i18n( $impressions ),
+		supercharger_format_number( $impressions ),
 		$period_label
 	);
 }
@@ -761,8 +776,8 @@ function supercharger_generate_insight_advice( string $sentiment, ?string $key_m
 				/* translators: 1: module name, 2: impressions, 3: CTR percentage */
 				__( 'Good results overall. %1$s has %2$s views but only %3$s%% CTR — try moving it higher on the page or adjusting its display settings.', 'supercharger' ),
 				$underperforming['title'],
-				number_format_i18n( $underperforming['impressions'] ),
-				number_format_i18n( $underperforming['ctr'], 1 )
+				supercharger_format_number( $underperforming['impressions'] ),
+				supercharger_format_number( $underperforming['ctr'], 1 )
 			);
 		}
 
@@ -772,15 +787,15 @@ function supercharger_generate_insight_advice( string $sentiment, ?string $key_m
 				return sprintf(
 					/* translators: %s: clicks count */
 					__( 'More users are discovering your content. Your AI modules generated %s clicks, helping visitors explore more pages on your site.', 'supercharger' ),
-					number_format_i18n( $clicks )
+					supercharger_format_number( $clicks )
 				);
 
 			case 'ctr':
 				return sprintf(
 					/* translators: 1: current CTR, 2: previous CTR */
 					__( 'Visitors are clicking through more often — %1$s%% now vs %2$s%% before. Your recommendations are becoming more relevant to your audience.', 'supercharger' ),
-					number_format_i18n( $ctr, 1 ),
-					number_format_i18n( $prev_ctr, 1 )
+					supercharger_format_number( $ctr, 1 ),
+					supercharger_format_number( $prev_ctr, 1 )
 				);
 
 			case 'unique_visitors':
@@ -788,7 +803,7 @@ function supercharger_generate_insight_advice( string $sentiment, ?string $key_m
 				return sprintf(
 					/* translators: %s: new visitors count */
 					__( '%s new visitors discovered your AI-enhanced content this period. More exposure means more potential for return visits and engagement.', 'supercharger' ),
-					number_format_i18n( $new_visitors )
+					supercharger_format_number( $new_visitors )
 				);
 
 			case 'avg_read_time':
@@ -812,8 +827,8 @@ function supercharger_generate_insight_advice( string $sentiment, ?string $key_m
 				/* translators: 1: module name, 2: impressions, 3: CTR percentage */
 				__( '%1$s shows %2$s impressions but only %3$s%% CTR — significantly below average. Review its placement or consider disabling it temporarily.', 'supercharger' ),
 				$underperforming['title'],
-				number_format_i18n( $underperforming['impressions'] ),
-				number_format_i18n( $underperforming['ctr'], 1 )
+				supercharger_format_number( $underperforming['impressions'] ),
+				supercharger_format_number( $underperforming['ctr'], 1 )
 			);
 		}
 
@@ -826,8 +841,8 @@ function supercharger_generate_insight_advice( string $sentiment, ?string $key_m
 				return sprintf(
 					/* translators: 1: previous CTR, 2: current CTR */
 					__( 'Click-through rate dropped from %1$s%% to %2$s%%. Recommendations may need repositioning — modules placed above the fold typically perform 2-3x better.', 'supercharger' ),
-					number_format_i18n( $prev_ctr, 1 ),
-					number_format_i18n( $ctr, 1 )
+					supercharger_format_number( $prev_ctr, 1 ),
+					supercharger_format_number( $ctr, 1 )
 				);
 
 			case 'unique_visitors':
@@ -852,8 +867,8 @@ function supercharger_generate_insight_advice( string $sentiment, ?string $key_m
 		return sprintf(
 			/* translators: 1: impressions, 2: CTR percentage */
 			__( 'Consistent performance with %1$s views and %2$s%% CTR. All modules are active — your content strategy is working well.', 'supercharger' ),
-			number_format_i18n( $impressions ),
-			number_format_i18n( $ctr, 1 )
+			supercharger_format_number( $impressions ),
+			supercharger_format_number( $ctr, 1 )
 		);
 	}
 

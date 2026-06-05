@@ -228,19 +228,19 @@ msgstr "o4 Mini - Reasoning ($1.10/$4.40)"
 
 #: bootstrap/Settings.php:162
 msgid "Reasoning Effort"
-msgstr "Усилие рассуждений"
+msgstr "Глубина рассуждений"
 
 #: bootstrap/Settings.php:163
 msgid "Control reasoning depth. Lower values = faster generation. Disabled by default for maximum speed."
-msgstr "Управление глубиной рассуждений. Меньшие значения = более быстрая генерация. По умолчанию отключено для максимальной скорости."
+msgstr "Глубина рассуждений модели. Меньше — быстрее генерация. По умолчанию отключено для максимальной скорости."
 
 #: bootstrap/Settings.php:166
 msgid "None - Fastest (No reasoning tokens) ⚡"
-msgstr "Нет — Быстрейший (без токенов рассуждений) ⚡"
+msgstr "Нет — Максимальная скорость (без токенов рассуждений) ⚡"
 
 #: bootstrap/Settings.php:167
 msgid "Low - Fast with light reasoning"
-msgstr "Низкий — Быстрый с лёгкими рассуждениями"
+msgstr "Низкий — Быстро, лёгкие рассуждения"
 
 #: bootstrap/Settings.php:168
 msgid "Medium - Balanced"
@@ -248,7 +248,7 @@ msgstr "Средний — Сбалансированный"
 
 #: bootstrap/Settings.php:169
 msgid "High - Deep reasoning (Slowest, may timeout) 🐢"
-msgstr "Высокий — Глубокие рассуждения (Самый медленный, возможен таймаут) 🐢"
+msgstr "Высокий — Глубокие рассуждения (медленнее всего, возможен таймаут) 🐢"
 
 #: bootstrap/Settings.php:187
 msgid "Daily Spending Limit ($)"
@@ -256,7 +256,7 @@ msgstr "Дневной лимит расходов ($)"
 
 #: bootstrap/Settings.php:188
 msgid "Maximum daily spending on OpenAI API calls to prevent unexpected charges."
-msgstr "Максимальные дневные расходы на вызовы OpenAI API для предотвращения непредвиденных списаний."
+msgstr "Максимальная сумма дневных расходов на вызовы OpenAI API для защиты от неожиданных трат."
 
 #: bootstrap/Settings.php:204
 msgid "Daily limit must be between $0.0001 and $1000.00"
@@ -268,7 +268,7 @@ msgstr "Режим тестового запуска"
 
 #: bootstrap/Settings.php:217
 msgid "Enable to test functionality without making actual API calls or charges."
-msgstr "Включите для тестирования функций без реальных вызовов API и списаний."
+msgstr "Включите для проверки работы без реальных вызовов API и списания средств."
 
 #: bootstrap/Settings.php:227
 msgid "Content & Indexing"
@@ -276,7 +276,7 @@ msgstr "Контент и индексирование"
 
 #: bootstrap/Settings.php:228
 msgid "Configure which content types and statuses are processed for AI indexing and generation."
-msgstr "Настройте, какие типы контента и статусы обрабатываются для индексирования и генерации ИИ."
+msgstr "Настройте типы контента и статусы записей, которые будут обрабатываться для ИИ-индексирования и генерации."
 
 #: bootstrap/Settings.php:232
 msgid "Content Selection"
@@ -288,7 +288,7 @@ msgstr "Типы контента"
 
 #: bootstrap/Settings.php:237
 msgid "Select which post types should be processed for AI indexing and content generation."
-msgstr "Выберите, какие типы записей следует обрабатывать для индексирования и генерации контента ИИ."
+msgstr "Выберите типы записей для ИИ-индексирования и генерации контента."
 
 #: bootstrap/Settings.php:244
 msgid "Post Statuses"
@@ -300,19 +300,19 @@ msgstr "Выберите, какие статусы записей следуе�
 
 #: bootstrap/Settings.php:248
 msgid "Published"
-msgstr "Published"
+msgstr "Опубликовано"
 
 #: bootstrap/Settings.php:249
 msgid "Scheduled"
-msgstr "Scheduled"
+msgstr "Запланировано"
 
 #: bootstrap/Settings.php:250
 msgid "Draft"
-msgstr "Draft"
+msgstr "Черновик"
 
 #: bootstrap/Settings.php:251
 msgid "Private"
-msgstr "Private"
+msgstr "Приватный"
 
 #: bootstrap/Settings.php:257
 msgid "Auto-process on Change"
@@ -320,7 +320,7 @@ msgstr "Автообработка при изменении"
 
 #: bootstrap/Settings.php:258
 msgid "Automatically process content when it is created, updated, or deleted."
-msgstr "Автоматически обрабатывать контент при его создании, обновлении или удалении."
+msgstr "Автоматически обрабатывать записи при создании, обновлении или удалении."
 
 #: bootstrap/Settings.php:266
 msgid "Scheduled Processing"
@@ -332,7 +332,7 @@ msgstr "Включить обработку по расписанию"
 
 #: bootstrap/Settings.php:271
 msgid "Run automatic content processing on a schedule."
-msgstr "Запускать автоматическую обработку контента по расписанию."
+msgstr "Автоматически обрабатывать контент по расписанию."
 
 #: bootstrap/Settings.php:279
 msgid "Schedule Frequency"
@@ -340,7 +340,7 @@ msgstr "Частота расписания"
 
 #: bootstrap/Settings.php:280
 msgid "How often to run the scheduled processing."
-msgstr "Как часто запускать обработку по расписанию."
+msgstr "Периодичность запуска плановой обработки."
 
 #: bootstrap/Settings.php:283
 msgid "Every 15 Minutes"
@@ -356,7 +356,7 @@ msgstr "Каждые 45 минут"
 
 #: bootstrap/Settings.php:286
 msgid "Hourly"
-msgstr "Hourly"
+msgstr "Ежечасно"
 
 #: bootstrap/Settings.php:287
 msgid "Twice Daily"
@@ -364,11 +364,11 @@ msgstr "Дважды в день"
 
 #: bootstrap/Settings.php:288
 msgid "Daily"
-msgstr "Daily"
+msgstr "Ежедневно"
 
 #: bootstrap/Settings.php:289
 msgid "Weekly"
-msgstr "Weekly"
+msgstr "Еженедельно"
 
 #: bootstrap/Settings.php:302
 msgid "Batch Size"
@@ -391,11 +391,11 @@ msgstr "Глобальные токены дизайна, используемы
 #: modules/ai-quote-puller/interface.php:243
 #: modules/ai-recommendations/interface.php:683
 msgid "Colors"
-msgstr "Colors"
+msgstr "Цвета"
 
 #: bootstrap/Settings.php:349
 msgid "Background"
-msgstr "Background"
+msgstr "Фон"
 
 #: bootstrap/Settings.php:352
 msgid "Primary background color used across widgets."
@@ -403,7 +403,7 @@ msgstr "Основной цвет фона, используемый во все
 
 #: bootstrap/Settings.php:359
 msgid "Surface"
-msgstr "Surface"
+msgstr "Поверхность"
 
 #: bootstrap/Settings.php:362
 msgid "Secondary surface background color."
@@ -428,7 +428,7 @@ msgstr "Приглушённый и второстепенный цвет тек
 #: bootstrap/Settings.php:389
 #: modules/ai-paragraph-highlights/interface.php:418
 msgid "Accent"
-msgstr "Accent"
+msgstr "Акцент"
 
 #: bootstrap/Settings.php:392
 msgid "Primary accent for highlights and interactive elements."
@@ -469,7 +469,7 @@ msgstr "Цвет фона кнопки."
 #: bootstrap/Settings.php:439
 #: modules/ai-paragraph-highlights/interface.php:419
 msgid "Border"
-msgstr "Border"
+msgstr "Рамка"
 
 #: bootstrap/Settings.php:442
 msgid "Default border color."
@@ -692,7 +692,7 @@ msgstr "Настройте параметры производительност
 
 #: bootstrap/Settings.php:677
 msgid "Assets"
-msgstr "Assets"
+msgstr "Ресурсы"
 
 #: bootstrap/Settings.php:681
 msgid "Combine Module Assets"
@@ -848,7 +848,7 @@ msgstr "Расширенные параметры конфигурации дл�
 
 #: bootstrap/Settings.php:900
 msgid "Logging"
-msgstr "Logging"
+msgstr "Журналирование"
 
 #: bootstrap/Settings.php:904
 msgid "Enable Logging"
@@ -997,16 +997,16 @@ msgstr "Статус Supercharger"
 
 #: core/Admin/Post_Column_Manager.php:229
 msgid "Complete"
-msgstr "Complete"
+msgstr "Завершено"
 
 #: core/Admin/Post_Column_Manager.php:230
 #: core/Admin/Post_Column_Manager.php:360
 msgid "Override"
-msgstr "Override"
+msgstr "Переопределить"
 
 #: core/Admin/Post_Column_Manager.php:231
 msgid "Partial"
-msgstr "Partial"
+msgstr "Частично"
 
 #: core/Admin/Post_Column_Manager.php:232
 msgid "Pending"
@@ -1017,7 +1017,7 @@ msgstr "В ожидании"
 #: assets/src/editor/post-sidebar/components/StatusSection.js:131
 #: assets/src/editor/post-sidebar/components/StatusSection.js:156
 msgid "Excluded"
-msgstr "Excluded"
+msgstr "Исключено"
 
 #: core/Admin/Post_Column_Manager.php:234
 msgid "Partially Excluded"
@@ -1029,7 +1029,7 @@ msgstr "Частично исключено"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:71
 #: assets/src/editor/post-sidebar/components/StatusSection.js:139
 msgid "Skipped"
-msgstr "Skipped"
+msgstr "Пропущено"
 
 #: core/Admin/Post_Column_Manager.php:273
 #: core/Admin/Post_Column_Manager.php:361
@@ -1049,7 +1049,7 @@ msgstr "Исключено из генерации"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:252
 #: assets/src/editor/post-sidebar/components/StatusSection.js:187
 msgid "Indexing"
-msgstr "Indexing"
+msgstr "Индексация"
 
 #: core/Admin/Post_Column_Manager.php:291
 #: core/Admin/Post_Column_Manager.php:331
@@ -1057,7 +1057,7 @@ msgstr "Indexing"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:285
 #: assets/src/editor/post-sidebar/components/StatusSection.js:197
 msgid "Generation"
-msgstr "Generation"
+msgstr "Генерация"
 
 #: core/Admin/Post_Column_Manager.php:322
 msgid "Close"
@@ -1071,7 +1071,7 @@ msgstr "Статус SUPERCHARGER"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ExclusionSection.js:44
 msgid "Exclusions"
-msgstr "Exclusions"
+msgstr "Исключения"
 
 #: core/Admin/Post_Column_Manager.php:341
 msgid "Edit Post"
@@ -1089,13 +1089,13 @@ msgstr "Система индексирования недоступна"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:134
 msgid "Indexed"
-msgstr "Indexed"
+msgstr "В индексе"
 
 #: core/Admin/Post_Status_Provider.php:130
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:146
 msgid "Not indexed"
-msgstr "Не проиндексировано"
+msgstr "Не в индексе"
 
 #: core/Admin/Post_Status_Provider.php:158
 msgid "Generation system not available"
@@ -1125,7 +1125,7 @@ msgstr "Используется ручное переопределение"
 
 #: core/Admin/Post_Status_Provider.php:248
 msgid "Generated"
-msgstr "Generated"
+msgstr "Сгенерировано"
 
 #: core/Admin/Post_Status_Provider.php:275
 #: assets/build/editor/index.js:1
@@ -1190,6 +1190,7 @@ msgid "%d generated"
 msgid_plural "%d generated"
 msgstr[0] "%d сгенерировано"
 msgstr[1] "%d сгенерировано"
+msgstr[2] "%d сгенерировано"
 
 #. translators: %d: number of items skipped
 #: core/ContentGeneration/Content_Generator.php:280
@@ -1201,6 +1202,7 @@ msgid "%d skipped"
 msgid_plural "%d skipped"
 msgstr[0] "%d пропущено"
 msgstr[1] "%d пропущено"
+msgstr[2] "%d пропущено"
 
 #. translators: %d: number of items failed
 #: core/ContentGeneration/Content_Generator.php:293
@@ -1208,8 +1210,9 @@ msgstr[1] "%d пропущено"
 #, php-format
 msgid "%d failed"
 msgid_plural "%d failed"
-msgstr[0] "%d ошибок"
-msgstr[1] "%d ошибок"
+msgstr[0] "%d ошибка"
+msgstr[1] "%d ошибки"
+msgstr[2] "%d ошибок"
 
 #. translators: %s: comma-separated counts
 #: core/ContentGeneration/Content_Generator.php:305
@@ -1224,6 +1227,7 @@ msgid "Generated content for post %1$d: %2$d task, %3$d tokens"
 msgid_plural "Generated content for post %1$d: %2$d tasks, %3$d tokens"
 msgstr[0] "Контент для записи %1$d сгенерирован: %2$d задача, %3$d токенов"
 msgstr[1] "Контент для записи %1$d сгенерирован: %2$d задачи, %3$d токенов"
+msgstr[2] "Контент для записи %1$d сгенерирован: %2$d задач, %3$d токенов"
 
 #. translators: 1: post ID, 2: error message
 #: core/ContentGeneration/Content_Generator.php:730
@@ -1237,7 +1241,8 @@ msgstr "Не удалось сгенерировать контент для з�
 msgid "Cleared %d content record"
 msgid_plural "Cleared %d content records"
 msgstr[0] "%d запись контента удалена"
-msgstr[1] "%d записи контента удалены"
+msgstr[1] "%d записи контента удалено"
+msgstr[2] "%d записей контента удалено"
 
 #. translators: %s: exception error message
 #: core/ContentGeneration/Content_Generator.php:1148
@@ -1253,6 +1258,7 @@ msgid "Cleared skipped status from %d post"
 msgid_plural "Cleared skipped status from %d posts"
 msgstr[0] "Статус «пропущено» снят с %d записи"
 msgstr[1] "Статус «пропущено» снят с %d записей"
+msgstr[2] "Статус «пропущено» снят с %d записей"
 
 #. translators: %d: post ID
 #: core/ContentGeneration/Content_Generator.php:1574
@@ -1262,7 +1268,7 @@ msgstr "Контент для записи %d сгенерирован авто�
 
 #: core/Helpers/post-meta.php:107
 msgid "ago"
-msgstr "ago"
+msgstr "назад"
 
 #. translators: %d: reading time in minutes
 #: core/Helpers/post-meta.php:491
@@ -1296,7 +1302,7 @@ msgstr "Сегодня посетителей меньше, чем обычно.
 
 #: core/Helpers/stats.php:490
 msgid "Gathering insights — check back later"
-msgstr "Собираем данные — загляните позже"
+msgstr "Накапливаем данные — загляните позже"
 
 #: core/Helpers/stats.php:491
 msgid "Not enough traffic data yet for meaningful trends. Stats will update throughout the day."
@@ -1313,7 +1319,7 @@ msgstr "Недостаточно данных о трафике для выяв�
 #: core/Helpers/stats.php:546
 #: core/Rest/Controllers/Stats_Controller.php:709
 msgid "today"
-msgstr "today"
+msgstr "сегодня"
 
 #: core/Helpers/stats.php:547
 msgid "this week"
@@ -1371,25 +1377,25 @@ msgstr "Рост! Просмотры выросли на %1$s %2$s"
 #: core/Helpers/stats.php:664
 #, php-format
 msgid "Engaging! CTR improved to %1$s%% %2$s"
-msgstr "Активность! CTR улучшился до %1$s%% %2$s"
+msgstr "Вовлечённость растёт! CTR достиг %1$s%% %2$s"
 
 #. translators: 1: change value, 2: period
 #: core/Helpers/stats.php:672
 #, php-format
 msgid "Expanding! %1$s more visitors %2$s"
-msgstr "Расширение! На %1$s больше посетителей %2$s"
+msgstr "Аудитория растёт! На %1$s больше посетителей %2$s"
 
 #. translators: 1: change value, 2: period
 #: core/Helpers/stats.php:680
 #, php-format
 msgid "Deeper reading! Time up %1$s %2$s"
-msgstr "Глубокое чтение! Время выросло на %1$s %2$s"
+msgstr "Читают дольше! Время выросло на %1$s %2$s"
 
 #. translators: 1: change value, 2: period
 #: core/Helpers/stats.php:693
 #, php-format
 msgid "Slowing down. Views dropped %1$s %2$s"
-msgstr "Замедление. Просмотры упали на %1$s %2$s"
+msgstr "Снижение. Просмотры упали на %1$s %2$s"
 
 #. translators: 1: CTR value, 2: period
 #: core/Helpers/stats.php:701
@@ -1407,7 +1413,7 @@ msgstr "Меньше посетителей. Снижение на %1$s %2$s"
 #: core/Helpers/stats.php:717
 #, php-format
 msgid "Less engagement. Read time down %1$s %2$s"
-msgstr "Меньше вовлечённости. Время чтения снизилось на %1$s %2$s"
+msgstr "Вовлечённость снижается. Время чтения упало на %1$s %2$s"
 
 #. translators: 1: impressions count, 2: period
 #: core/Helpers/stats.php:727
@@ -1499,7 +1505,8 @@ msgstr "Стабильные результаты при %d активных м�
 msgid "%d second"
 msgid_plural "%d seconds"
 msgstr[0] "%d секунда"
-msgstr[1] "%d секунд"
+msgstr[1] "%d секунды"
+msgstr[2] "%d секунд"
 
 #. translators: %d: number of minutes
 #: core/Helpers/stats.php:972
@@ -1507,7 +1514,8 @@ msgstr[1] "%d секунд"
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] "%d минута"
-msgstr[1] "%d минут"
+msgstr[1] "%d минуты"
+msgstr[2] "%d минут"
 
 #: core/Helpers/style-presets.php:59
 msgid "None - I will style it myself (no CSS loaded)"
@@ -1629,7 +1637,8 @@ msgstr "Cron-индексирование: нет записей для инде
 msgid "%d item indexed"
 msgid_plural "%d items indexed"
 msgstr[0] "%d элемент проиндексирован"
-msgstr[1] "%d элементов проиндексировано"
+msgstr[1] "%d элемента проиндексировано"
+msgstr[2] "%d элементов проиндексировано"
 
 #. translators: %s: comma-separated list of counts
 #: core/Indexing/Indexing.php:312
@@ -1643,7 +1652,8 @@ msgstr "Cron-индексирование: %s"
 msgid "Indexed post %1$d: %2$d chunk"
 msgid_plural "Indexed post %1$d: %2$d chunks"
 msgstr[0] "Запись %1$d проиндексирована: %2$d фрагмент"
-msgstr[1] "Запись %1$d проиндексирована: %2$d фрагментов"
+msgstr[1] "Запись %1$d проиндексирована: %2$d фрагмента"
+msgstr[2] "Запись %1$d проиндексирована: %2$d фрагментов"
 
 #. translators: 1: post ID, 2: error message
 #: core/Indexing/Indexing.php:618
@@ -1657,7 +1667,8 @@ msgstr "Не удалось проиндексировать запись %1$d: 
 msgid "Cleared indexing data: %d vector removed"
 msgid_plural "Cleared indexing data: %d vectors removed"
 msgstr[0] "Данные индексирования очищены: %d вектор удалён"
-msgstr[1] "Данные индексирования очищены: %d векторов удалено"
+msgstr[1] "Данные индексирования очищены: %d вектора удалено"
+msgstr[2] "Данные индексирования очищены: %d векторов удалено"
 
 #. translators: %d: post ID
 #: core/Indexing/Indexing.php:1415
@@ -1844,7 +1855,8 @@ msgstr "Не удалось очистить контент"
 msgid "Successfully cleared %d content record"
 msgid_plural "Successfully cleared %d content records"
 msgstr[0] "%d запись контента успешно удалена"
-msgstr[1] "%d записей контента успешно удалено"
+msgstr[1] "%d записи контента успешно удалено"
+msgstr[2] "%d записей контента успешно удалено"
 
 #: core/Rest/Controllers/Content_Generation_Controller.php:411
 msgid "Failed to clear content."
@@ -1867,6 +1879,7 @@ msgid "Successfully cleared skipped status from %d post"
 msgid_plural "Successfully cleared skipped status from %d posts"
 msgstr[0] "Статус «пропущено» успешно снят с %d записи"
 msgstr[1] "Статус «пропущено» успешно снят с %d записей"
+msgstr[2] "Статус «пропущено» успешно снят с %d записей"
 
 #: core/Rest/Controllers/Content_Generation_Controller.php:489
 #: core/Rest/Controllers/Content_Generation_Controller.php:501
@@ -1935,7 +1948,7 @@ msgstr "Не удалось загрузить интерфейс расшире
 #: core/Rest/Controllers/Extension_Interface_Controller.php:176
 #: core/Rest/Controllers/Module_Interface_Controller.php:176
 msgid "Settings data is required and must be an object."
-msgstr "Требуются данные настроек, которые должны быть объектом."
+msgstr "Данные настроек обязательны и должны быть объектом."
 
 #: core/Rest/Controllers/Extension_Interface_Controller.php:209
 msgid "Extension interface updated successfully."
@@ -2256,7 +2269,7 @@ msgstr "Не удалось получить настройки."
 
 #: core/Rest/Controllers/Settings_Controller.php:198
 msgid "Settings partially saved with validation warnings."
-msgstr "Настройки частично сохранены с предупреждениями о проверке."
+msgstr "Настройки сохранены частично: есть предупреждения валидации."
 
 #: core/Rest/Controllers/Settings_Controller.php:220
 msgid "Settings updated successfully."
@@ -2430,7 +2443,7 @@ msgstr "За оба периода по этому показателю данн
 
 #: core/Rest/Controllers/Stats_Controller.php:806
 msgid "New"
-msgstr "New"
+msgstr "Новый"
 
 #. translators: %s: previous period date range
 #: core/Rest/Controllers/Stats_Controller.php:809
@@ -2514,7 +2527,7 @@ msgstr "Настройки"
 #: modules/ai-quote-puller/interface.php:23
 #: modules/ai-recommendations/interface.php:26
 msgid "Configure behavior, targeting, and core options"
-msgstr "Настройка поведения, таргетинга и основных параметров"
+msgstr "Настройте поведение, таргетинг и основные параметры"
 
 #: modules/ai-paragraph-highlights/interface.php:28
 #: modules/ai-quote-puller/interface.php:28
@@ -2526,7 +2539,7 @@ msgstr "Дизайн"
 #: modules/ai-quote-puller/interface.php:29
 #: modules/ai-recommendations/interface.php:32
 msgid "Customize layout, spacing, and visual styling"
-msgstr "Настройка компоновки, отступов и визуального оформления"
+msgstr "Настройте компоновку, отступы и визуальное оформление"
 
 #: modules/ai-paragraph-highlights/interface.php:35
 #: modules/ai-quote-puller/interface.php:35
@@ -2538,7 +2551,7 @@ msgstr "Документация"
 #: modules/ai-quote-puller/interface.php:36
 #: modules/ai-recommendations/interface.php:39
 msgid "Access usage guides, tips, and FAQs"
-msgstr "Доступ к руководствам, советам и часто задаваемым вопросам"
+msgstr "Руководства по использованию, советы и часто задаваемые вопросы"
 
 #: modules/ai-paragraph-highlights/interface.php:41
 #: modules/ai-quote-puller/interface.php:41
@@ -2614,13 +2627,13 @@ msgstr "Позволяет виджету отображаться шире об
 #: modules/ai-quote-puller/interface.php:192
 #: modules/ai-recommendations/interface.php:585
 msgid "Typography"
-msgstr "Typography"
+msgstr "Типографика"
 
 #: modules/ai-paragraph-highlights/interface.php:149
 #: modules/ai-quote-puller/interface.php:193
 #: modules/ai-recommendations/interface.php:586
 msgid "Configure fonts and text sizes"
-msgstr "Настройка шрифтов и размеров текста"
+msgstr "Настройте шрифты и размеры текста"
 
 #: modules/ai-paragraph-highlights/interface.php:165
 msgid "Highlight Text"
@@ -2634,7 +2647,7 @@ msgstr "Типографика для текста выделенных пара
 #: modules/ai-quote-puller/interface.php:244
 #: modules/ai-recommendations/interface.php:684
 msgid "Customize color scheme"
-msgstr "Настройка цветовой схемы"
+msgstr "Настройте цветовую схему"
 
 #: modules/ai-paragraph-highlights/interface.php:216
 #: modules/ai-quote-puller/interface.php:260
@@ -2658,7 +2671,7 @@ msgstr "Цвет текста для выделенных параграфов"
 #: modules/ai-quote-puller/interface.php:374
 #: modules/ai-recommendations/interface.php:866
 msgid "Adjust spacing and padding"
-msgstr "Настройка отступов"
+msgstr "Настройте отступы"
 
 #: modules/ai-paragraph-highlights/interface.php:296
 #: modules/ai-quote-puller/interface.php:390
@@ -2670,13 +2683,13 @@ msgstr "Вертикальный отступ"
 #: modules/ai-quote-puller/interface.php:391
 #: modules/ai-recommendations/interface.php:883
 msgid "Adjust the top and bottom margins of the widget container"
-msgstr "Настройте верхний и нижний внешние отступы контейнера виджета"
+msgstr "Настройте верхний и нижний внешние отступы виджета"
 
 #: modules/ai-paragraph-highlights/interface.php:321
 #: modules/ai-quote-puller/interface.php:415
 #: modules/ai-recommendations/interface.php:907
 msgid "Padding"
-msgstr "Padding"
+msgstr "Отступ"
 
 #: modules/ai-paragraph-highlights/interface.php:322
 msgid "Adjust the inner padding of the highlighted paragraphs"
@@ -2697,7 +2710,7 @@ msgstr "Границы и эффекты"
 #: modules/ai-paragraph-highlights/interface.php:386
 #: modules/ai-quote-puller/interface.php:505
 msgid "Configure borders and visual effects"
-msgstr "Настройка границ и визуальных эффектов"
+msgstr "Настройте границы и визуальные эффекты"
 
 #: modules/ai-paragraph-highlights/interface.php:402
 msgid "Enable Widget Accent"
@@ -2765,7 +2778,7 @@ msgstr "Цвет тени контейнера виджета"
 #: modules/ai-paragraph-highlights/module.php:32
 #: modules/ai-paragraph-highlights/module.php:57
 msgid "AI Paragraph Highlights"
-msgstr "Выделения параграфов ИИ"
+msgstr "ИИ-Выделения абзацев"
 
 #: modules/ai-paragraph-highlights/module.php:33
 #: modules/ai-paragraph-highlights/module.php:66
@@ -2895,7 +2908,7 @@ msgstr "Скругление углов блока цитаты"
 #: modules/ai-quote-puller/blocks/widget/edit.js:65
 #: modules/ai-quote-puller/blocks/widget/edit.js:81
 msgid "AI Quote Puller"
-msgstr "Вынесенные цитаты ИИ"
+msgstr "ИИ-Вынесенные цитаты"
 
 #: modules/ai-quote-puller/module.php:33
 #: modules/ai-quote-puller/module.php:66
@@ -3020,7 +3033,7 @@ msgstr "Показывать только записи за определённ
 
 #: modules/ai-recommendations/interface.php:218
 msgid "e.g., 2 months"
-msgstr "например, 2 months"
+msgstr "например, 2 месяца"
 
 #: modules/ai-recommendations/interface.php:250
 msgid "Display Settings"
@@ -3130,7 +3143,7 @@ msgstr "Выберите ориентацию миниатюр записей"
 
 #: modules/ai-recommendations/interface.php:325
 msgid "Square"
-msgstr "Square"
+msgstr "Квадрат"
 
 #: modules/ai-recommendations/interface.php:326
 msgid "Landscape 4:3"
@@ -3222,19 +3235,19 @@ msgstr "WordPress по умолчанию"
 
 #: modules/ai-recommendations/interface.php:401
 msgid "Relative (e.g., 2 days ago)"
-msgstr "Относительный (например, 2 days ago)"
+msgstr "Относительный (например, 2 дня назад)"
 
 #: modules/ai-recommendations/interface.php:402
 msgid "Short (e.g., Jan 15)"
-msgstr "Короткий (например, Jan 15)"
+msgstr "Короткий (например, 15 янв)"
 
 #: modules/ai-recommendations/interface.php:403
 msgid "Long (e.g., January 15, 2024)"
-msgstr "Полный (например, January 15, 2024)"
+msgstr "Полный (например, 15 января 2024)"
 
 #: modules/ai-recommendations/interface.php:404
 msgid "Numeric (e.g., 01/15/2024)"
-msgstr "Числовой (например, 01/15/2024)"
+msgstr "Числовой (например, 15.01.2024)"
 
 #: modules/ai-recommendations/interface.php:405
 msgid "Custom Format"
@@ -3284,15 +3297,15 @@ msgstr "Выберите, какую дополнительную мета-ин�
 
 #: modules/ai-recommendations/interface.php:483
 msgid "Author"
-msgstr "Author"
+msgstr "Автор"
 
 #: modules/ai-recommendations/interface.php:484
 msgid "Categories"
-msgstr "Categories"
+msgstr "Категории"
 
 #: modules/ai-recommendations/interface.php:485
 msgid "Tags"
-msgstr "Tags"
+msgstr "Метки"
 
 #: modules/ai-recommendations/interface.php:486
 msgid "Comment Count"
@@ -3309,17 +3322,17 @@ msgstr "Значок ИИ"
 
 #: modules/ai-recommendations/interface.php:522
 msgid "Badge"
-msgstr "Badge"
+msgstr "Значок"
 
 #: modules/ai-recommendations/interface.php:523
 #: modules/ai-recommendations/interface.php:546
 msgid "Label"
-msgstr "Label"
+msgstr "Метка"
 
 #: modules/ai-recommendations/interface.php:524
 #: modules/ai-recommendations/interface.php:547
 msgid "Header"
-msgstr "Header"
+msgstr "Заголовок"
 
 #: modules/ai-recommendations/interface.php:602
 msgid "Widget Heading"
@@ -3467,7 +3480,7 @@ msgstr "Цвет текста значка оценки сходства"
 
 #: modules/ai-recommendations/interface.php:1234
 msgid "Configure borders, shadows, effects"
-msgstr "Настройка границ, теней и эффектов"
+msgstr "Настройте границы, тени и эффекты"
 
 #: modules/ai-recommendations/interface.php:1468
 msgid "Card Border Width"
@@ -3507,7 +3520,7 @@ msgstr "Скругление углов миниатюр"
 #: modules/ai-recommendations/blocks/widget/edit.js:68
 #: modules/ai-recommendations/blocks/widget/edit.js:115
 msgid "AI Recommendations"
-msgstr "Рекомендации ИИ"
+msgstr "ИИ-Рекомендации"
 
 #: modules/ai-recommendations/module.php:39
 #: modules/ai-recommendations/module.php:68
@@ -3547,12 +3560,12 @@ msgstr "Использовать глобальную настройку"
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:101
 msgid "List"
-msgstr "List"
+msgstr "Список"
 
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:102
 msgid "Grid"
-msgstr "Grid"
+msgstr "Сетка"
 
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:116
@@ -3579,7 +3592,7 @@ msgstr "Вынесенная цитата для этой записи пока 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:77
 msgid "Clear"
-msgstr "Clear"
+msgstr "Очистить"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:58
@@ -3693,7 +3706,7 @@ msgstr "Завершено"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:229
 msgid "Actions"
-msgstr "Actions"
+msgstr "Действия"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:262
@@ -3713,7 +3726,7 @@ msgstr "Сгенерировать сейчас"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:307
 msgid "Regenerate"
-msgstr "Regenerate"
+msgstr "Перегенерировать"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:318
@@ -3729,13 +3742,13 @@ msgstr "Переопределить контент"
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:400
 #: assets/src/editor/post-sidebar/components/OverrideSection/TextOverride.js:57
 msgid "AI Generated:"
-msgstr "Сгенерировано ИИ:"
+msgstr "Создано ИИ:"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:404
 #: assets/src/editor/post-sidebar/components/OverrideSection/TextOverride.js:61
 msgid "Copy to Override"
-msgstr "Скопировать в переопределение"
+msgstr "Копировать"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:84
@@ -3750,12 +3763,12 @@ msgstr "Описание"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:93
 msgid "Question"
-msgstr "Question"
+msgstr "Вопрос"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:94
 msgid "Answer"
-msgstr "Answer"
+msgstr "Ответ"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:335
@@ -3770,7 +3783,7 @@ msgstr "Переместить вниз"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:350
 msgid "Remove"
-msgstr "Remove"
+msgstr "Удалить"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:386
@@ -3780,12 +3793,12 @@ msgstr "Добавить элемент"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
 msgid "Collapse"
-msgstr "Collapse"
+msgstr "Свернуть"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
 msgid "Expand"
-msgstr "Expand"
+msgstr "Развернуть"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:156
@@ -3825,13 +3838,13 @@ msgstr "Ошибка загрузки статуса:"
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:83
 msgid "Summary"
-msgstr "Summary"
+msgstr "Сводка"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:67
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:95
 msgid "AI Content Summarizer"
-msgstr "Краткое содержание ИИ"
+msgstr "ИИ-Краткое содержание"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:96
@@ -3852,7 +3865,7 @@ msgstr "Количество чипов"
 #: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:66
 #: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:102
 msgid "AI Continue Reading Chips"
-msgstr "Чипы «Продолжить чтение» ИИ"
+msgstr "ИИ-Навигационные чипы"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:103
@@ -3868,7 +3881,7 @@ msgstr "Вам также может понравиться"
 #: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:66
 #: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:102
 msgid "AI Inline Recommendations"
-msgstr "Встроенные рекомендации ИИ"
+msgstr "ИИ-Рекомендации по тексту"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-inline-recommendations/blocks/widget/edit.js:103
@@ -3884,7 +3897,7 @@ msgstr "Ключевые моменты"
 #: pro/modules/ai-key-moments/blocks/widget/edit.js:66
 #: pro/modules/ai-key-moments/blocks/widget/edit.js:94
 msgid "AI Key Moments"
-msgstr "Ключевые моменты ИИ"
+msgstr "ИИ-Ключевые моменты"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-key-moments/blocks/widget/edit.js:95
@@ -3900,7 +3913,7 @@ msgstr "Ответы на вопросы"
 #: pro/modules/ai-key-questions/blocks/widget/edit.js:66
 #: pro/modules/ai-key-questions/blocks/widget/edit.js:94
 msgid "AI Key Questions"
-msgstr "Ключевые вопросы ИИ"
+msgstr "ИИ-Ключевые вопросы"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-key-questions/blocks/widget/edit.js:95
@@ -4174,7 +4187,7 @@ msgid "Failed to load %1$s settings: %2$s"
 msgstr "Не удалось загрузить настройки %1$s: %2$s"
 
 msgid "Please fix the highlighted fields before saving."
-msgstr "Пожалуйста, исправьте выделенные поля перед сохранением."
+msgstr "Исправьте выделенные поля перед сохранением."
 
 msgid "Success"
 msgstr "Успешно"
@@ -4186,7 +4199,7 @@ msgid "Validation errors found"
 msgstr "Обнаружены ошибки валидации"
 
 msgid "Please fix the highlighted fields."
-msgstr "Пожалуйста, исправьте выделенные поля."
+msgstr "Исправьте выделенные поля."
 
 msgid "Failed to save %1$s settings: %2$s"
 msgstr "Не удалось сохранить настройки %1$s: %2$s"
@@ -4327,10 +4340,10 @@ msgid "Next Run:"
 msgstr "Следующий запуск:"
 
 msgid "Indexing Cron"
-msgstr "Крон индексирования"
+msgstr "Cron-индексирование"
 
 msgid "Generation Cron"
-msgstr "Крон генерации"
+msgstr "Cron-генерация"
 
 msgid "Today's Summary"
 msgstr "Сводка за сегодня"
@@ -5383,7 +5396,7 @@ msgid "GPT-5.5 ($5/$30)"
 msgstr "GPT-5.5 ($5/$30)"
 
 msgid "Generation Provider"
-msgstr "Провайдер генерации"
+msgstr "Провайдер для генерации"
 
 msgid "Get your API key from OpenAI platform settings. Used for chat generation when OpenAI is your provider, and always for semantic indexing (embeddings)."
 msgstr "Получите API-ключ в настройках платформы OpenAI. Используется для генерации чата, когда OpenAI является вашим провайдером, а также всегда для семантического индексирования (embeddings)."

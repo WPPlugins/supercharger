@@ -785,8 +785,8 @@ return array(
 			'type'              => 'color',
 			'title'             => __( 'Excerpt Color', 'supercharger' ),
 			'help'              => __( 'Color for card descriptions', 'supercharger' ),
-			'default'           => '#000',
-			'default_dark'      => '#fff',
+			'default'           => '#5c5c5c',
+			'default_dark'      => '#cbcbcb',
 			'attributes'        => array(
 				'allow_global'   => true,
 				'global_default' => true,
@@ -1379,6 +1379,11 @@ return array(
 				array(
 					'setting'  => 'style_preset',
 					'operator' => '!=',
+					'value'    => 'outline',
+				),
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
 					'value'    => 'flat',
 				),
 				array(
@@ -1398,6 +1403,11 @@ return array(
 					'setting'  => 'style_preset',
 					'operator' => '!=',
 					'value'    => 'none',
+				),
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
+					'value'    => 'outline',
 				),
 				array(
 					'setting'  => 'style_preset',
@@ -1433,6 +1443,11 @@ return array(
 					'setting'  => 'style_preset',
 					'operator' => '!=',
 					'value'    => 'none',
+				),
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
+					'value'    => 'outline',
 				),
 				array(
 					'setting'  => 'style_preset',

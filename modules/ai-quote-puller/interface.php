@@ -650,6 +650,11 @@ return array(
 				array(
 					'setting'  => 'style_preset',
 					'operator' => '!=',
+					'value'    => 'outline',
+				),
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
 					'value'    => 'flat',
 				),
 				array(
@@ -669,6 +674,11 @@ return array(
 					'setting'  => 'style_preset',
 					'operator' => '!=',
 					'value'    => 'none',
+				),
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
+					'value'    => 'outline',
 				),
 				array(
 					'setting'  => 'style_preset',
@@ -704,6 +714,11 @@ return array(
 					'setting'  => 'style_preset',
 					'operator' => '!=',
 					'value'    => 'none',
+				),
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
+					'value'    => 'outline',
 				),
 				array(
 					'setting'  => 'style_preset',

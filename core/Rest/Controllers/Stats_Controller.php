@@ -824,7 +824,7 @@ class Stats_Controller extends Abstract_Controller {
 					'tooltip'     => sprintf(
 						/* translators: %s: previous period value */
 						__( 'No data recorded yet for this period. Previous: %s', 'supercharger' ),
-						'ctr' === $metric ? round( $prev_value, 2 ) . '%' : number_format_i18n( $prev_value )
+						'ctr' === $metric ? round( $prev_value, 2 ) . '%' : supercharger_format_number( (float) $prev_value )
 					),
 					'description' => $description,
 				);
@@ -859,8 +859,8 @@ class Stats_Controller extends Abstract_Controller {
 					/* translators: 1: change label, 2: previous value, 3: current value, 4: period label */
 					__( '%1$s compared to previous %4$s (%2$s → %3$s)', 'supercharger' ),
 					$change_label,
-					'ctr' === $metric ? round( $prev_value, 2 ) . '%' : number_format_i18n( $prev_value ),
-					'ctr' === $metric ? round( $curr_value, 2 ) . '%' : number_format_i18n( $curr_value ),
+					'ctr' === $metric ? round( $prev_value, 2 ) . '%' : supercharger_format_number( (float) $prev_value ),
+					'ctr' === $metric ? round( $curr_value, 2 ) . '%' : supercharger_format_number( (float) $curr_value ),
 					$period_label
 				);
 

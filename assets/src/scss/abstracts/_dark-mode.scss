@@ -22,7 +22,10 @@
 /// @output Dark mode wrapper selector
 @mixin dark-mode($selector: null, $method: "all", $add-data-attr: false) {
   // Define final selectors
-  $auto-selector: if($selector, $selector, "&");
+  $auto-selector: "&";
+  @if $selector {
+    $auto-selector: $selector;
+  }
   $system-selector: $auto-selector;
 
   // Add data-dark-mode only if explicitly requested

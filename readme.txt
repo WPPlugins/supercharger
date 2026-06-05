@@ -4,7 +4,7 @@ Contributors: codesupplyco
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 8.0
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,10 @@ Supercharger AI uses your own AI provider key — OpenAI, Anthropic, DeepSeek or
 
 Supercharger AI is developed by [Code Supply Co.](https://codesupply.co), a Power Elite ThemeForest author with 30,000+ licenses sold and more than 120,000 customers worldwide. That means clean code built to WordPress coding standards, regular updates with new features and compatibility fixes, and reliable support from a team committed to long-term product quality.
 
+= Multilingual ready =
+
+Supercharger AI is fully translation-ready and ships with built-in translations for 5 languages: English, German, French, Spanish and Russian.
+
 == Installation ==
 
 1. Install Supercharger from **Plugins → Add New**, or upload the plugin ZIP via **Plugins → Add New → Upload Plugin**.
@@ -131,6 +135,24 @@ When a module uses a Google-hosted font, the visitor's browser loads it directly
 5. Visual design tools for fonts, colors, shadows and presets.
 
 == Changelog ==
+
+= 1.0.3 =
+Improvements
+* Continue Reading Chips widget hover color in dark mode now follows the secondary color setting.
+* Quote Puller widget icon in the Minimal preset is now fully opaque for better visibility.
+* Refreshed styling for the Summary widget Minimal preset.
+* Excerpt text color now uses the secondary color variable for more consistent theming.
+* Removed box shadows from the Outline preset for a cleaner look.
+* Secondary text elements (descriptions, previews, labels) in Continue Reading Chips, Exit Intent, Inline Recommendations, Key Moments, and Key Questions now have consistent font sizing.
+* Widgets now correctly adjust their top and bottom spacing when placed first or last inside parent container.
+* Improved compatibility of the AI Excerpts module with third-party SEO plugins.
+
+Bug Fixes
+* Fixed AI badge not displaying correctly in the Embedded style preset for Exit Intent and Quote Puller widgets
+* Fixed arrow icon color in Key Moments and Key Questions widgets — now renders correctly in both light and dark modes
+* Fixed visual issues with the Minimal style preset in Key Moments and Key Questions widgets
+* Fixed missing border and shadow controls in Inline Recommendations, Key Moments, and Continue Reading Chips widgets
+* Fixed arrow icons in right-to-left (RTL) language layouts.
 
 = 1.0.2 =
 * Raised the minimum required PHP version to 8.0 to match the features the plugin already uses.

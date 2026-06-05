@@ -42,17 +42,19 @@ const ExclusionSection = ({ excluded, onExclusionChange, isLoading }) => {
 
   return (
     <PanelBody title={__('Exclusions', 'supercharger')} initialOpen={false}>
-      <ToggleControl
-        label={__('Exclude from Indexing', 'supercharger')}
-        help={
-          isIndexingExcluded
-            ? __('This post will not be indexed for AI context.', 'supercharger')
-            : __('Post is included in indexing.', 'supercharger')
-        }
-        checked={isIndexingExcluded}
-        onChange={handleIndexingChange}
-        disabled={isLoading}
-      />
+      <div style={{ marginBottom: '12px' }}>
+        <ToggleControl
+          label={__('Exclude from Indexing', 'supercharger')}
+          help={
+            isIndexingExcluded
+              ? __('This post will not be indexed for AI context.', 'supercharger')
+              : __('Post is included in indexing.', 'supercharger')
+          }
+          checked={isIndexingExcluded}
+          onChange={handleIndexingChange}
+          disabled={isLoading}
+        />
+      </div>
       <ToggleControl
         label={__('Exclude from Generation', 'supercharger')}
         help={

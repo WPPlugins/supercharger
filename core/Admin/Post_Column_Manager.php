@@ -153,9 +153,6 @@ class Post_Column_Manager {
 
 			// Render column content.
 			add_action( "manage_{$post_type}_posts_custom_column", array( $this, 'render_column' ), 10, 2 );
-
-			// Make column sortable (optional, for future).
-			// add_filter( "manage_edit-{$post_type}_sortable_columns", array( $this, 'make_sortable' ) );
 		}
 	}
 

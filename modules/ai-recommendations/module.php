@@ -214,7 +214,7 @@ class Ai_Recommendations_Module extends Abstract_Module {
 		}
 
 		$shadow = $context['design']['enable_widget_shadow'] ?? '';
-		if ( $shadow ) {
+		if ( $shadow && '' !== $preset && 'none' !== $preset && 'outline' !== $preset && 'flat' !== $preset && 'embedded' !== $preset ) {
 			$data_attrs['data-shadow'] = 'true';
 		}
 

@@ -184,7 +184,7 @@ msgstr "text-embedding-3-large (Mayor precisión)"
 
 #: bootstrap/Settings.php:122
 msgid "text-embedding-ada-002 (Legacy)"
-msgstr "text-embedding-ada-002 (Legado)"
+msgstr "text-embedding-ada-002 (Heredado)"
 
 #: bootstrap/Settings.php:135
 msgid "LLM Model"
@@ -212,7 +212,7 @@ msgstr "GPT-4.1 ($2/$8)"
 
 #: bootstrap/Settings.php:145
 msgid "GPT-4.1 Mini - Recommended ($0.40/$1.60)"
-msgstr "GPT-4.1 Mini - Recommended ($0.40/$1.60)"
+msgstr "GPT-4.1 Mini - Recomendado ($0.40/$1.60)"
 
 #: bootstrap/Settings.php:146
 msgid "GPT-4.1 Nano ($0.10/$0.40)"
@@ -264,11 +264,11 @@ msgstr "El límite diario debe estar entre $0,0001 y $1000,00"
 
 #: bootstrap/Settings.php:216
 msgid "Dry Run Mode"
-msgstr "Modo de prueba en seco"
+msgstr "Modo de simulación"
 
 #: bootstrap/Settings.php:217
 msgid "Enable to test functionality without making actual API calls or charges."
-msgstr "Actívelo para probar la funcionalidad sin realizar llamadas reales a la API ni incurrir en cargos."
+msgstr "Actívelo para probar la funcionalidad sin realizar llamadas reales a la API ni generar cargos."
 
 #: bootstrap/Settings.php:227
 msgid "Content & Indexing"
@@ -300,19 +300,19 @@ msgstr "Seleccione qué estados de entradas deben procesarse."
 
 #: bootstrap/Settings.php:248
 msgid "Published"
-msgstr "Published"
+msgstr "Publicado"
 
 #: bootstrap/Settings.php:249
 msgid "Scheduled"
-msgstr "Scheduled"
+msgstr "Programado"
 
 #: bootstrap/Settings.php:250
 msgid "Draft"
-msgstr "Draft"
+msgstr "Borrador"
 
 #: bootstrap/Settings.php:251
 msgid "Private"
-msgstr "Private"
+msgstr "Privado"
 
 #: bootstrap/Settings.php:257
 msgid "Auto-process on Change"
@@ -336,7 +336,7 @@ msgstr "Ejecuta el procesamiento automático de contenido según un horario."
 
 #: bootstrap/Settings.php:279
 msgid "Schedule Frequency"
-msgstr "Frecuencia del horario"
+msgstr "Frecuencia de ejecución"
 
 #: bootstrap/Settings.php:280
 msgid "How often to run the scheduled processing."
@@ -356,7 +356,7 @@ msgstr "Cada 45 minutos"
 
 #: bootstrap/Settings.php:286
 msgid "Hourly"
-msgstr "Hourly"
+msgstr "Cada hora"
 
 #: bootstrap/Settings.php:287
 msgid "Twice Daily"
@@ -364,11 +364,11 @@ msgstr "Dos veces al día"
 
 #: bootstrap/Settings.php:288
 msgid "Daily"
-msgstr "Daily"
+msgstr "Diario"
 
 #: bootstrap/Settings.php:289
 msgid "Weekly"
-msgstr "Weekly"
+msgstr "Semanal"
 
 #: bootstrap/Settings.php:302
 msgid "Batch Size"
@@ -391,11 +391,11 @@ msgstr "Tokens de diseño globales compartidos entre todos los módulos. Estable
 #: modules/ai-quote-puller/interface.php:243
 #: modules/ai-recommendations/interface.php:683
 msgid "Colors"
-msgstr "Colors"
+msgstr "Colores"
 
 #: bootstrap/Settings.php:349
 msgid "Background"
-msgstr "Background"
+msgstr "Fondo"
 
 #: bootstrap/Settings.php:352
 msgid "Primary background color used across widgets."
@@ -403,7 +403,7 @@ msgstr "Color de fondo principal usado en todos los widgets."
 
 #: bootstrap/Settings.php:359
 msgid "Surface"
-msgstr "Surface"
+msgstr "Superficie"
 
 #: bootstrap/Settings.php:362
 msgid "Secondary surface background color."
@@ -428,7 +428,7 @@ msgstr "Color de texto atenuado y secundario."
 #: bootstrap/Settings.php:389
 #: modules/ai-paragraph-highlights/interface.php:418
 msgid "Accent"
-msgstr "Accent"
+msgstr "Acento"
 
 #: bootstrap/Settings.php:392
 msgid "Primary accent for highlights and interactive elements."
@@ -469,7 +469,7 @@ msgstr "Color de fondo del botón."
 #: bootstrap/Settings.php:439
 #: modules/ai-paragraph-highlights/interface.php:419
 msgid "Border"
-msgstr "Border"
+msgstr "Borde"
 
 #: bootstrap/Settings.php:442
 msgid "Default border color."
@@ -511,37 +511,37 @@ msgstr "Color de texto atenuado mostrado sobre los degradados de acento."
 
 #: bootstrap/Settings.php:490
 msgid "Post Meta Badge Background"
-msgstr "Fondo de etiqueta de meta de entrada"
+msgstr "Fondo de insignia de metadatos"
 
 #: bootstrap/Settings.php:493
 msgid "Default background for post meta badges."
-msgstr "Fondo predeterminado para las etiquetas de meta de entrada."
+msgstr "Fondo predeterminado para las insignias de metadatos."
 
 #: bootstrap/Settings.php:500
 msgid "Post Meta Badge Text"
-msgstr "Texto de etiqueta de meta de entrada"
+msgstr "Texto de insignia de metadatos"
 
 #: bootstrap/Settings.php:503
 msgid "Default color for post meta badges."
-msgstr "Color predeterminado para las etiquetas de meta de entrada."
+msgstr "Color predeterminado para las insignias de metadatos."
 
 #: bootstrap/Settings.php:510
 msgid "AI Badge Background"
-msgstr "Fondo de etiqueta de IA"
+msgstr "Fondo de insignia IA"
 
 #: bootstrap/Settings.php:513
 msgid "Default background for ai-generated badges."
-msgstr "Fondo predeterminado para las etiquetas generadas por IA."
+msgstr "Fondo predeterminado para las insignias generadas por IA."
 
 #: bootstrap/Settings.php:520
 #: modules/ai-quote-puller/interface.php:172
 #: modules/ai-recommendations/interface.php:565
 msgid "AI Badge Text"
-msgstr "Texto de etiqueta de IA"
+msgstr "Texto de insignia IA"
 
 #: bootstrap/Settings.php:523
 msgid "Default color for ai-generated badges."
-msgstr "Color predeterminado para las etiquetas generadas por IA."
+msgstr "Color predeterminado para las insignias generadas por IA."
 
 #: bootstrap/Settings.php:529
 #: modules/ai-paragraph-highlights/interface.php:623
@@ -692,7 +692,7 @@ msgstr "Configure los ajustes de rendimiento para optimizar la velocidad del plu
 
 #: bootstrap/Settings.php:677
 msgid "Assets"
-msgstr "Assets"
+msgstr "Recursos"
 
 #: bootstrap/Settings.php:681
 msgid "Combine Module Assets"
@@ -728,19 +728,19 @@ msgstr "Tiempo de espera para las solicitudes de API para evitar bloqueos."
 
 #: bootstrap/Settings.php:717
 msgid "API Retry Delay (seconds)"
-msgstr "Demora de reintento de la API (segundos)"
+msgstr "Retraso de reintento de la API (segundos)"
 
 #: bootstrap/Settings.php:718
 msgid "Delay before retrying API requests when rate limited (HTTP 429 errors)."
-msgstr "Demora antes de reintentar solicitudes de API cuando se supera el límite de velocidad (errores HTTP 429)."
+msgstr "Retraso antes de reintentar solicitudes de API al superar el límite de velocidad (errores HTTP 429)."
 
 #: bootstrap/Settings.php:731
 msgid "Rate Limit Delay (seconds)"
-msgstr "Demora por límite de velocidad (segundos)"
+msgstr "Retraso por límite de velocidad (segundos)"
 
 #: bootstrap/Settings.php:732
 msgid "Minimum delay between API requests to prevent exceeding rate limits."
-msgstr "Demora mínima entre solicitudes de API para evitar superar los límites de velocidad."
+msgstr "Retraso mínimo entre solicitudes de API para evitar superar los límites de velocidad."
 
 #: bootstrap/Settings.php:747
 msgid "Caching & Cleanup"
@@ -848,7 +848,7 @@ msgstr "Opciones de configuración avanzada para desarrolladores y usuarios expe
 
 #: bootstrap/Settings.php:900
 msgid "Logging"
-msgstr "Logging"
+msgstr "Registro"
 
 #: bootstrap/Settings.php:904
 msgid "Enable Logging"
@@ -997,16 +997,16 @@ msgstr "Estado de Supercharger"
 
 #: core/Admin/Post_Column_Manager.php:229
 msgid "Complete"
-msgstr "Complete"
+msgstr "Completado"
 
 #: core/Admin/Post_Column_Manager.php:230
 #: core/Admin/Post_Column_Manager.php:360
 msgid "Override"
-msgstr "Override"
+msgstr "Anular"
 
 #: core/Admin/Post_Column_Manager.php:231
 msgid "Partial"
-msgstr "Partial"
+msgstr "Parcial"
 
 #: core/Admin/Post_Column_Manager.php:232
 msgid "Pending"
@@ -1017,7 +1017,7 @@ msgstr "Pendiente"
 #: assets/src/editor/post-sidebar/components/StatusSection.js:131
 #: assets/src/editor/post-sidebar/components/StatusSection.js:156
 msgid "Excluded"
-msgstr "Excluded"
+msgstr "Excluido"
 
 #: core/Admin/Post_Column_Manager.php:234
 msgid "Partially Excluded"
@@ -1029,7 +1029,7 @@ msgstr "Excluido parcialmente"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:71
 #: assets/src/editor/post-sidebar/components/StatusSection.js:139
 msgid "Skipped"
-msgstr "Skipped"
+msgstr "Omitido"
 
 #: core/Admin/Post_Column_Manager.php:273
 #: core/Admin/Post_Column_Manager.php:361
@@ -1049,7 +1049,7 @@ msgstr "Excluido de la generación"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:252
 #: assets/src/editor/post-sidebar/components/StatusSection.js:187
 msgid "Indexing"
-msgstr "Indexing"
+msgstr "Indexación"
 
 #: core/Admin/Post_Column_Manager.php:291
 #: core/Admin/Post_Column_Manager.php:331
@@ -1057,7 +1057,7 @@ msgstr "Indexing"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:285
 #: assets/src/editor/post-sidebar/components/StatusSection.js:197
 msgid "Generation"
-msgstr "Generation"
+msgstr "Generación"
 
 #: core/Admin/Post_Column_Manager.php:322
 msgid "Close"
@@ -1071,7 +1071,7 @@ msgstr "Estado de SUPERCHARGER"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ExclusionSection.js:44
 msgid "Exclusions"
-msgstr "Exclusions"
+msgstr "Exclusiones"
 
 #: core/Admin/Post_Column_Manager.php:341
 msgid "Edit Post"
@@ -1089,7 +1089,7 @@ msgstr "Sistema de indexación no disponible"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:134
 msgid "Indexed"
-msgstr "Indexed"
+msgstr "Indexado"
 
 #: core/Admin/Post_Status_Provider.php:130
 #: assets/build/editor/index.js:1
@@ -1125,7 +1125,7 @@ msgstr "Usando sobreescritura manual"
 
 #: core/Admin/Post_Status_Provider.php:248
 msgid "Generated"
-msgstr "Generated"
+msgstr "Generado"
 
 #: core/Admin/Post_Status_Provider.php:275
 #: assets/build/editor/index.js:1
@@ -1159,7 +1159,7 @@ msgstr "Respuesta JSON no válida de la API"
 
 #: core/AI/OpenAI_Client.php:560
 msgid "This is a dummy response from dry run mode."
-msgstr "Esta es una respuesta ficticia del modo de prueba en seco."
+msgstr "Esta es una respuesta ficticia del modo de simulación."
 
 #. translators: %1$g: daily spending limit, %2$g: current usage, %3$g: projected cost
 #: core/AI/OpenAI_Client.php:632
@@ -1262,7 +1262,7 @@ msgstr "Contenido generado automáticamente para la entrada %d al guardar"
 
 #: core/Helpers/post-meta.php:107
 msgid "ago"
-msgstr "ago"
+msgstr "hace"
 
 #. translators: %d: reading time in minutes
 #: core/Helpers/post-meta.php:491
@@ -1313,7 +1313,7 @@ msgstr "No hay suficientes datos de tráfico para tendencias significativas. Con
 #: core/Helpers/stats.php:546
 #: core/Rest/Controllers/Stats_Controller.php:709
 msgid "today"
-msgstr "today"
+msgstr "hoy"
 
 #: core/Helpers/stats.php:547
 msgid "this week"
@@ -1579,7 +1579,7 @@ msgstr "La entrada debe indexarse primero"
 
 #: core/Helpers/utilities.php:288
 msgid "Post has no embeddings data"
-msgstr "La entrada no tiene datos de incorporaciones"
+msgstr "La entrada no tiene datos de embeddings"
 
 #: core/Helpers/utilities.php:289
 msgid "Insufficient content for this task"
@@ -2422,7 +2422,7 @@ msgstr "últimos 30 días"
 
 #: core/Rest/Controllers/Stats_Controller.php:712
 msgid "all time"
-msgstr "todo el tiempo"
+msgstr "todo el período"
 
 #: core/Rest/Controllers/Stats_Controller.php:796
 msgid "No data recorded for this metric in either period."
@@ -2430,7 +2430,7 @@ msgstr "No se han registrado datos para esta métrica en ninguno de los período
 
 #: core/Rest/Controllers/Stats_Controller.php:806
 msgid "New"
-msgstr "New"
+msgstr "Nuevo"
 
 #. translators: %s: previous period date range
 #: core/Rest/Controllers/Stats_Controller.php:809
@@ -2488,7 +2488,7 @@ msgstr "El valor debe ser como máximo %s."
 #: modules/ai-quote-puller/interface.php:16
 #: modules/ai-recommendations/interface.php:19
 msgid "Welcome"
-msgstr "Bienvenida"
+msgstr "Bienvenido"
 
 #: modules/ai-paragraph-highlights/interface.php:17
 #: modules/ai-quote-puller/interface.php:17
@@ -2514,7 +2514,7 @@ msgstr "Configuración"
 #: modules/ai-quote-puller/interface.php:23
 #: modules/ai-recommendations/interface.php:26
 msgid "Configure behavior, targeting, and core options"
-msgstr "Configure el comportamiento, la orientación y las opciones principales"
+msgstr "Configure el comportamiento, la segmentación y las opciones principales"
 
 #: modules/ai-paragraph-highlights/interface.php:28
 #: modules/ai-quote-puller/interface.php:28
@@ -2614,7 +2614,7 @@ msgstr "Permite que el widget aparezca más ancho que los bloques de contenido n
 #: modules/ai-quote-puller/interface.php:192
 #: modules/ai-recommendations/interface.php:585
 msgid "Typography"
-msgstr "Typography"
+msgstr "Tipografía"
 
 #: modules/ai-paragraph-highlights/interface.php:149
 #: modules/ai-quote-puller/interface.php:193
@@ -2676,7 +2676,7 @@ msgstr "Ajuste los márgenes superior e inferior del contenedor del widget"
 #: modules/ai-quote-puller/interface.php:415
 #: modules/ai-recommendations/interface.php:907
 msgid "Padding"
-msgstr "Padding"
+msgstr "Relleno"
 
 #: modules/ai-paragraph-highlights/interface.php:322
 msgid "Adjust the inner padding of the highlighted paragraphs"
@@ -2874,7 +2874,7 @@ msgstr "Ajuste el relleno interior del bloque de cita"
 #: modules/ai-quote-puller/interface.php:466
 #: modules/ai-recommendations/interface.php:958
 msgid "Container Gap"
-msgstr "Separación del contenedor"
+msgstr "Espacio del contenedor"
 
 #: modules/ai-quote-puller/interface.php:467
 msgid "Set the gap between icon and the quote"
@@ -3130,7 +3130,7 @@ msgstr "Seleccione la orientación de las miniaturas de las entradas"
 
 #: modules/ai-recommendations/interface.php:325
 msgid "Square"
-msgstr "Square"
+msgstr "Cuadrado"
 
 #: modules/ai-recommendations/interface.php:326
 msgid "Landscape 4:3"
@@ -3284,15 +3284,15 @@ msgstr "Seleccione qué información meta adicional mostrar para cada recomendac
 
 #: modules/ai-recommendations/interface.php:483
 msgid "Author"
-msgstr "Author"
+msgstr "Autor"
 
 #: modules/ai-recommendations/interface.php:484
 msgid "Categories"
-msgstr "Categories"
+msgstr "Categorías"
 
 #: modules/ai-recommendations/interface.php:485
 msgid "Tags"
-msgstr "Tags"
+msgstr "Etiquetas"
 
 #: modules/ai-recommendations/interface.php:486
 msgid "Comment Count"
@@ -3314,12 +3314,12 @@ msgstr "Badge"
 #: modules/ai-recommendations/interface.php:523
 #: modules/ai-recommendations/interface.php:546
 msgid "Label"
-msgstr "Label"
+msgstr "Etiqueta"
 
 #: modules/ai-recommendations/interface.php:524
 #: modules/ai-recommendations/interface.php:547
 msgid "Header"
-msgstr "Header"
+msgstr "Encabezado"
 
 #: modules/ai-recommendations/interface.php:602
 msgid "Widget Heading"
@@ -3395,11 +3395,11 @@ msgstr "Establezca la separación entre el encabezado y el contenido"
 
 #: modules/ai-recommendations/interface.php:994
 msgid "Item Gap"
-msgstr "Separación entre elementos"
+msgstr "Espacio entre elementos"
 
 #: modules/ai-recommendations/interface.php:995
 msgid "Gap between recommendation items"
-msgstr "Separación entre los elementos de recomendación"
+msgstr "Espacio entre los elementos de recomendación"
 
 #: modules/ai-recommendations/interface.php:1019
 msgid "Card Padding"
@@ -3547,12 +3547,12 @@ msgstr "Usar configuración global"
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:101
 msgid "List"
-msgstr "List"
+msgstr "Lista"
 
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:102
 msgid "Grid"
-msgstr "Grid"
+msgstr "Cuadrícula"
 
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:116
@@ -3579,7 +3579,7 @@ msgstr "Aún no hay cita destacada disponible para esta entrada."
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:77
 msgid "Clear"
-msgstr "Clear"
+msgstr "Limpiar"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:58
@@ -3693,7 +3693,7 @@ msgstr "Completado"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:229
 msgid "Actions"
-msgstr "Actions"
+msgstr "Acciones"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:262
@@ -3713,7 +3713,7 @@ msgstr "Generar ahora"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:307
 msgid "Regenerate"
-msgstr "Regenerate"
+msgstr "Regenerar"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:318
@@ -3750,12 +3750,12 @@ msgstr "Descripción"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:93
 msgid "Question"
-msgstr "Question"
+msgstr "Pregunta"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:94
 msgid "Answer"
-msgstr "Answer"
+msgstr "Respuesta"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:335
@@ -3770,7 +3770,7 @@ msgstr "Bajar"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:350
 msgid "Remove"
-msgstr "Remove"
+msgstr "Eliminar"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:386
@@ -3780,12 +3780,12 @@ msgstr "Añadir elemento"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
 msgid "Collapse"
-msgstr "Collapse"
+msgstr "Contraer"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
 msgid "Expand"
-msgstr "Expand"
+msgstr "Expandir"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:156
@@ -3825,7 +3825,7 @@ msgstr "Error al cargar el estado:"
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:83
 msgid "Summary"
-msgstr "Summary"
+msgstr "Resumen"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:67
@@ -4264,7 +4264,7 @@ msgid "AI Usage & Costs"
 msgstr "Uso y costes de IA"
 
 msgid "Dry Run"
-msgstr "Simulación"
+msgstr "Modo simulación"
 
 msgid "Today's Cost"
 msgstr "Coste de hoy"
@@ -4294,7 +4294,7 @@ msgid "Moderate"
 msgstr "Moderado"
 
 msgid "Healthy"
-msgstr "Saludable"
+msgstr "Óptimo"
 
 msgid "No API requests today"
 msgstr "Sin solicitudes de API hoy"
@@ -4303,7 +4303,7 @@ msgid "%d API request"
 msgstr "%d solicitud de API"
 
 msgid "%d embedding"
-msgstr "%d incorporación"
+msgstr "%d embedding"
 
 msgid "Content Generation"
 msgstr "Generación de contenido"
@@ -4363,7 +4363,7 @@ msgid "30 Days"
 msgstr "30 días"
 
 msgid "All Time"
-msgstr "Todo el tiempo"
+msgstr "Todo el período"
 
 msgid "Failed to load performance metrics."
 msgstr "Error al cargar las métricas de rendimiento."
@@ -4393,7 +4393,7 @@ msgid "Upgrade to PRO"
 msgstr "Actualizar a PRO"
 
 msgid "Thank you for being with us! Enjoy all the benefits of PRO version."
-msgstr "¡Gracias por estar con nosotros! Disfrute de todos los beneficios de la versión PRO."
+msgstr "¡Gracias por estar con nosotros! Disfrute de todas las ventajas de la versión PRO."
 
 msgid "Unlock the full power of Supercharger"
 msgstr "Desbloquee todo el potencial de Supercharger"
@@ -4876,7 +4876,7 @@ msgid "Generation records completed"
 msgstr "Registros de generación completados"
 
 msgid "Completion"
-msgstr "Completitud"
+msgstr "Progreso"
 
 msgid "Overall progress by records"
 msgstr "Progreso general por registros"
@@ -5095,7 +5095,7 @@ msgid "AI-generated recommendations and search results may be cached to improve 
 msgstr "Las recomendaciones y resultados de búsqueda generados por IA pueden almacenarse en caché para mejorar el rendimiento. La expiración de la caché se puede configurar en Ajustes."
 
 msgid "Accent color."
-msgstr "Color de énfasis."
+msgstr "Color de acento."
 
 msgid "Activate PRO License"
 msgstr "Activar Licencia PRO"
@@ -5107,7 +5107,7 @@ msgid "Activating..."
 msgstr "Activando..."
 
 msgid "Content generation is in progress. If you leave, the process will stop. Are you sure?"
-msgstr "La generación de contenido está en curso. Si sales, el proceso se detendrá. ¿Estás seguro?"
+msgstr "La generación de contenido está en curso. Si sale, el proceso se detendrá. ¿Está seguro?"
 
 msgid "Deactivate License"
 msgstr "Desactivar Licencia"
@@ -5131,13 +5131,13 @@ msgid "Email Address"
 msgstr "Dirección de correo electrónico"
 
 msgid "Enter one or more CSS dimension values separated by spaces (e.g., 1rem 2rem, 10px 20px 10px 20px)"
-msgstr "Introduce uno o más valores de dimensión CSS separados por espacios (p. ej., 1rem 2rem, 10px 20px 10px 20px)"
+msgstr "Introduzca uno o más valores de dimensión CSS separados por espacios (p. ej., 1rem 2rem, 10px 20px 10px 20px)"
 
 msgid "Enter your license key from your purchase confirmation"
-msgstr "Introduce tu clave de licencia de la confirmación de compra"
+msgstr "Introduzca la clave de licencia de su confirmación de compra"
 
 msgid "Enter your theme purchase code from ThemeForest"
-msgstr "Introduce el código de compra de tu tema de ThemeForest"
+msgstr "Introduzca el código de compra de su tema de ThemeForest"
 
 msgid "Envato"
 msgstr "Envato"
@@ -5152,13 +5152,13 @@ msgid "Envato Purchase Code"
 msgstr "Código de compra de Envato"
 
 msgid "Export your current settings configuration as JSON. This includes plugin settings and all module configurations."
-msgstr "Exporta tu configuración actual como JSON. Esto incluye los ajustes del plugin y todas las configuraciones de módulos."
+msgstr "Exporte su configuración actual como JSON. Incluye los ajustes del plugin y todas las configuraciones de los módulos."
 
 msgid "Failed to activate license. Please try again."
-msgstr "No se pudo activar la licencia. Por favor, inténtalo de nuevo."
+msgstr "No se pudo activar la licencia. Por favor, inténtelo de nuevo."
 
 msgid "Failed to deactivate license. Please try again."
-msgstr "No se pudo desactivar la licencia. Por favor, inténtalo de nuevo."
+msgstr "No se pudo desactivar la licencia. Por favor, inténtelo de nuevo."
 
 msgid "Free Version"
 msgstr "Versión gratuita"
@@ -5167,19 +5167,19 @@ msgid "From ThemeForest theme purchase"
 msgstr "Desde la compra del tema en ThemeForest"
 
 msgid "Get advanced AI modules, analytics, and priority support"
-msgstr "Obtén módulos de IA avanzados, analíticas y soporte prioritario"
+msgstr "Obtenga módulos de IA avanzados, analíticas y soporte prioritario"
 
 msgid "Get notified about new features and updates"
-msgstr "Recibe notificaciones sobre nuevas funciones y actualizaciones"
+msgstr "Reciba notificaciones sobre nuevas funciones y actualizaciones"
 
 msgid "I agree to the"
 msgstr "Acepto los"
 
 msgid "Import settings from a JSON configuration. This will merge with your current settings."
-msgstr "Importa ajustes desde una configuración JSON. Esto se fusionará con tu configuración actual."
+msgstr "Importe ajustes desde una configuración JSON. Esto se fusionará con su configuración actual."
 
 msgid "Indexing or content generation is currently running. If you close this modal, the process will be stopped. Are you sure you want to continue?"
-msgstr "La indexación o generación de contenido está en curso. Si cierras este modal, el proceso se detendrá. ¿Estás seguro de que quieres continuar?"
+msgstr "La indexación o generación de contenido está en curso. Si cierra este cuadro de diálogo, el proceso se detendrá. ¿Está seguro de que desea continuar?"
 
 msgid "License Deactivated"
 msgstr "Licencia desactivada"
@@ -5203,10 +5203,10 @@ msgid "Lifetime"
 msgstr "De por vida"
 
 msgid "Manage your Supercharger PRO license"
-msgstr "Gestiona tu licencia de Supercharger PRO"
+msgstr "Gestione su licencia de Supercharger PRO"
 
 msgid "Network error. Please try again later."
-msgstr "Error de red. Por favor, inténtalo más tarde."
+msgstr "Error de red. Por favor, inténtelo más tarde."
 
 msgid "PRO & License"
 msgstr "PRO y Licencia"
@@ -5218,10 +5218,10 @@ msgid "PRO Active (DEV)"
 msgstr "PRO activo (DEV)"
 
 msgid "Please agree to the terms."
-msgstr "Por favor, acepta los términos."
+msgstr "Por favor, acepte los términos."
 
 msgid "Please enter your email address."
-msgstr "Por favor, introduce tu dirección de correo electrónico."
+msgstr "Por favor, introduzca su dirección de correo electrónico."
 
 msgid "Previous license:"
 msgstr "Licencia anterior:"
@@ -5233,7 +5233,7 @@ msgid "Standalone purchase"
 msgstr "Compra independiente"
 
 msgid "Stay Updated"
-msgstr "Mantente informado"
+msgstr "Manténgase informado"
 
 msgid "Subscribe to Newsletter"
 msgstr "Suscribirse al boletín informativo"
@@ -5245,7 +5245,7 @@ msgid "Subscribing..."
 msgstr "Suscribiendo..."
 
 msgid "Subscription failed. Please try again."
-msgstr "La suscripción falló. Por favor, inténtalo de nuevo."
+msgstr "La suscripción falló. Por favor, inténtelo de nuevo."
 
 msgid "Support Until"
 msgstr "Soporte hasta"
@@ -5254,7 +5254,7 @@ msgid "Terms"
 msgstr "Términos"
 
 msgid "Thank you for subscribing to our newsletter."
-msgstr "Gracias por suscribirte a nuestro boletín informativo."
+msgstr "Gracias por suscribirse a nuestro boletín informativo."
 
 msgid "This action will discard all unsaved changes and restore the original settings. This cannot be undone."
 msgstr "Esta acción descartará todos los cambios no guardados y restaurará la configuración original. Esto no se puede deshacer."
@@ -5284,16 +5284,16 @@ msgid "Unlock PRO Features"
 msgstr "Desbloquear funciones PRO"
 
 msgid "Your PRO license has expired. Please renew or enter a new license key."
-msgstr "Tu licencia PRO ha caducado. Por favor, renuévala o introduce una nueva clave de licencia."
+msgstr "Su licencia PRO ha caducado. Por favor, renuévela o introduzca una nueva clave de licencia."
 
 msgid "Your PRO license was deactivated. Please reactivate to restore PRO features."
-msgstr "Tu licencia PRO fue desactivada. Por favor, reactívala para restaurar las funciones PRO."
+msgstr "Su licencia PRO fue desactivada. Por favor, reactívela para restaurar las funciones PRO."
 
 msgid "Your license was revoked. Please contact support if you believe this is an error."
-msgstr "Tu licencia fue revocada. Por favor, contacta con el soporte si crees que esto es un error."
+msgstr "Su licencia fue revocada. Por favor, contacte con el soporte si considera que esto es un error."
 
 msgid "Your settings have been exported. You can now copy the JSON or download the file."
-msgstr "Tu configuración ha sido exportada. Ahora puedes copiar el JSON o descargar el archivo."
+msgstr "Su configuración ha sido exportada. Ahora puede copiar el JSON o descargar el archivo."
 
 msgid "and"
 msgstr "y"
@@ -5359,7 +5359,7 @@ msgid "DeepSeek does not support embeddings. Configure an OpenAI key for indexin
 msgstr "DeepSeek no admite embeddings. Configure una clave de OpenAI para la indexación."
 
 msgid "Embedding model for content vectorization. Embeddings always use OpenAI."
-msgstr "Modelo de incrustación para la vectorización de contenido. Los Embeddings siempre utilizan OpenAI."
+msgstr "Modelo de embeddings para la vectorización de contenido. Los embeddings siempre utilizan OpenAI."
 
 msgid "Enter a valid Anthropic key starting with \\"
 msgstr "Introduzca una clave Anthropic válida que comience con \\"

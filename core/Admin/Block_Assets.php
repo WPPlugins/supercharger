@@ -177,7 +177,7 @@ class Block_Assets {
 		wp_set_script_translations(
 			self::HANDLE,
 			'supercharger',
-			SUPERCHARGER_PLUGIN_DIR . 'languages'
+			SUPERCHARGER_PLUGIN_DIR . 'languages/json'
 		);
 	}
 

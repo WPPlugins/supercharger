@@ -29,7 +29,7 @@
   --sc-rec-heading-color: var(--supercharger-heading-color);
   --sc-rec-title-color: var(--supercharger-text-color);
   --sc-rec-title-hover-color: var(--supercharger-accent-color);
-  --sc-rec-text-color: var(--supercharger-text-color);
+  --sc-rec-text-color: var(--supercharger-secondary-color);
 
   --sc-rec-card-bg: transparent;
   --sc-rec-card-border-color: var(--supercharger-card-border-color, transparent);
@@ -44,7 +44,7 @@
     --sc-rec-heading-color: var(--sc-rec-heading-color-dark, var(--supercharger-heading-color));
     --sc-rec-title-color: var(--sc-rec-title-color-dark, var(--supercharger-text-color));
     --sc-rec-title-hover-color: var(--sc-rec-title-hover-color-dark, var(--supercharger-secondary-color));
-    --sc-rec-text-color: var(--sc-rec-text-color-dark, var(--supercharger-text-color));
+    --sc-rec-text-color: var(--sc-rec-text-color-dark, var(--supercharger-secondary-color));
 
     --sc-rec-card-bg: var(--sc-rec-card-bg-dark, transparent);
     --sc-rec-card-border-color: var(--sc-rec-card-border-color-dark, transparent);

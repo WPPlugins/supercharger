@@ -67,7 +67,7 @@
   --supercharger-layout-bg: var(--supercharger-color-layout);
   --supercharger-heading-color: var(--supercharger-color-primary);
   --supercharger-text-color: var(--supercharger-color-primary);
-  --supercharger-secondary-color: #6a6a6a;
+  --supercharger-secondary-color: #5c5c5c;
   --supercharger-accent-color: #5338ff;
   --supercharger-accent-contrast-color: #fff;
   --supercharger-accent-color-light: #d5d8ff;
@@ -363,7 +363,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .supe
   --supercharger-card-border-color: transparent;
   --supercharger-outline-color: #d6d6d6;
   --supercharger-shadow-color: #12008212;
-  --supercharger-secondary-color: #6a6a6a;
+  --supercharger-secondary-color: #5c5c5c;
   --supercharger-accent-color: #555;
   --supercharger-accent-contrast-color: #fff;
   --supercharger-accent-color-light: #d6d6d6;
@@ -1206,42 +1206,78 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .supe
 }
 .supercharger-ai-badge-outside {
   position: absolute;
-  top: 50%;
-  left: 100%;
   z-index: 1;
-  transform: translateY(-50%) translateX(var(--supercharger-ai-badge-offset));
-  flex-direction: column-reverse;
-  padding: calc(var(--supercharger-spacing-sm) * 0.5) calc(var(--supercharger-spacing-xs) * 0.5);
   background: var(--supercharger-ai-badge-bg);
-  border-start-start-radius: 0;
-  border-end-start-radius: 0;
 }
 @container (min-width: 500px) {
   .supercharger-ai-badge-outside {
     padding: var(--supercharger-spacing-sm) var(--supercharger-spacing-xs);
   }
 }
-.supercharger-ai-badge-outside svg {
-  transform: rotate(-90deg);
+@media (max-width: 1199.98px) {
+  .supercharger-ai-badge-outside {
+    top: 100%;
+    right: var(--supercharger-spacing-lg);
+    transform: translateY(var(--supercharger-ai-badge-offset));
+    padding: calc(var(--supercharger-spacing-xs) * 0.5) calc(var(--supercharger-spacing-sm) * 0.5);
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+  }
 }
-.supercharger-ai-badge-outside span {
-  writing-mode: sideways-lr;
+@media (min-width: 1200px) {
+  .supercharger-ai-badge-outside {
+    top: 50%;
+    left: 100%;
+    transform: translateY(-50%) translateX(var(--supercharger-ai-badge-offset));
+    padding: calc(var(--supercharger-spacing-sm) * 0.5) calc(var(--supercharger-spacing-xs) * 0.5);
+    flex-direction: column-reverse;
+    border-start-start-radius: 0;
+    border-end-start-radius: 0;
+  }
+  .supercharger-ai-badge-outside svg {
+    transform: rotate(-90deg);
+  }
+  .supercharger-ai-badge-outside span {
+    writing-mode: sideways-lr;
+  }
 }
-[dir=rtl] .supercharger-ai-badge-outside {
-  left: unset;
-  right: 100%;
-  transform: translateY(-50%) translateX(calc(var(--supercharger-ai-badge-offset) * -1));
-  flex-direction: column;
+@media (max-width: 1199.98px) {
+  [dir=rtl] .supercharger-ai-badge-outside {
+    top: 100%;
+    left: var(--supercharger-spacing-lg);
+    right: unset;
+    transform: translateY(var(--supercharger-ai-badge-offset));
+    padding: calc(var(--supercharger-spacing-xs) * 0.5) calc(var(--supercharger-spacing-sm) * 0.5);
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+  }
 }
-[dir=rtl] .supercharger-ai-badge-outside svg {
-  transform: rotate(90deg);
-}
-[dir=rtl] .supercharger-ai-badge-outside span {
-  writing-mode: sideways-rl;
+@media (min-width: 1200px) {
+  [dir=rtl] .supercharger-ai-badge-outside {
+    left: unset;
+    right: 100%;
+    transform: translateY(-50%) translateX(calc(var(--supercharger-ai-badge-offset) * -1));
+    flex-direction: column;
+  }
+  [dir=rtl] .supercharger-ai-badge-outside svg {
+    transform: rotate(90deg);
+  }
+  [dir=rtl] .supercharger-ai-badge-outside span {
+    writing-mode: sideways-rl;
+  }
 }
 
 .supercharger-module {
   box-sizing: border-box;
+}
+.supercharger-module:last-child {
+  --supercharger-widget-margin-block: 2.5rem 0;
+}
+.supercharger-module:first-child {
+  --supercharger-widget-margin-block: 0 2.5rem;
+}
+.supercharger-module:first-child:last-child {
+  --supercharger-widget-margin-block: 0;
 }
 .supercharger-module *,
 .supercharger-module *::before,

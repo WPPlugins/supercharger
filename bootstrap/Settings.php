@@ -516,7 +516,7 @@ class Settings {
 							'type'     => 'color',
 							'variable' => '--supercharger-secondary-color',
 							'title'    => __( 'Secondary Text', 'supercharger' ),
-							'default'  => '#6a6a6a',
+							'default'  => '#5c5c5c',
 							'dark'     => '#cbcbcb',
 							'help'     => __( 'Muted and secondary text color.', 'supercharger' ),
 						)

@@ -8,6 +8,7 @@
  */
 .ai-quote-puller--minimal {
   --sc-quote-icon-size: 2rem;
+  --sc-quote-icon-opacity: 1;
   --sc-quote-bg: var(--supercharger-layout-bg);
   --sc-quote-text-color: var(--supercharger-text-color);
   --sc-quote-icon-color-start: var(--supercharger-color-primary);
@@ -16,6 +17,7 @@
   --sc-quote-shadow-color: var(--supercharger-shadow-color);
 }
 :where(html[data-scheme=dark], html[data-theme=dark]) .ai-quote-puller--minimal[data-dark-mode=auto] {
+  --sc-quote-icon-opacity: 0.5;
   --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
   --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
   --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -24,6 +26,7 @@
   --sc-quote-shadow-color: var(--sc-quote-shadow-color-dark, var(--supercharger-shadow-color));
 }
 :where(body[data-scheme=dark], body[data-theme=dark]) .ai-quote-puller--minimal[data-dark-mode=auto] {
+  --sc-quote-icon-opacity: 0.5;
   --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
   --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
   --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -33,6 +36,7 @@
 }
 @media (prefers-color-scheme: dark) {
   :where(body[data-scheme=auto]) .ai-quote-puller--minimal[data-dark-mode=auto] {
+    --sc-quote-icon-opacity: 0.5;
     --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
     --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
     --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -41,6 +45,7 @@
     --sc-quote-shadow-color: var(--sc-quote-shadow-color-dark, var(--supercharger-shadow-color));
   }
   :where(html[data-scheme=auto], html[data-theme=auto]) .ai-quote-puller--minimal[data-dark-mode=auto] {
+    --sc-quote-icon-opacity: 0.5;
     --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
     --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
     --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -49,6 +54,7 @@
     --sc-quote-shadow-color: var(--sc-quote-shadow-color-dark, var(--supercharger-shadow-color));
   }
   :where(html:not([data-scheme]):not([data-theme])) body:not([data-scheme=light]):not([data-scheme=dark]):not([data-scheme=default]) .ai-quote-puller--minimal[data-dark-mode=auto] {
+    --sc-quote-icon-opacity: 0.5;
     --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
     --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
     --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -60,6 +66,7 @@
 :where(html.dark:not([data-scheme=light]),
 html.dark-mode:not([data-scheme=light]),
 html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-quote-puller--minimal[data-dark-mode=auto] {
+  --sc-quote-icon-opacity: 0.5;
   --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
   --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
   --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -68,6 +75,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-q
   --sc-quote-shadow-color: var(--sc-quote-shadow-color-dark, var(--supercharger-shadow-color));
 }
 :where(body.dark:not([data-scheme=light])) .ai-quote-puller--minimal[data-dark-mode=auto] {
+  --sc-quote-icon-opacity: 0.5;
   --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
   --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
   --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));
@@ -77,6 +85,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-q
 }
 @media (prefers-color-scheme: dark) {
   html:not([data-scheme=light]):not([data-theme=light]):not(:has(body[data-scheme=light])) .ai-quote-puller--minimal[data-dark-mode=system] {
+    --sc-quote-icon-opacity: 0.5;
     --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
     --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
     --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));

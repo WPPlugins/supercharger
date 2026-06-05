@@ -51,7 +51,7 @@ msgstr "Vous ne disposez pas des autorisations suffisantes pour accéder à cett
 #: bootstrap/Plugin.php:438
 #, php-format
 msgid "Supercharger initialization error: %s"
-msgstr "Erreur d'initialisation de Supercharger: %s"
+msgstr "Erreur d'initialisation de Supercharger : %s"
 
 #: bootstrap/Plugin.php:457
 msgid "Supercharger could not be activated due to system requirements not being met."
@@ -192,7 +192,7 @@ msgstr "Modèle LLM"
 
 #: bootstrap/Settings.php:136
 msgid "Choose the language model. Prices: input/output per 1M tokens."
-msgstr "Choisissez le modèle de langage. Prix: entrée/sortie par 1M tokens."
+msgstr "Choisissez le modèle de langage. Prix : entrée/sortie par 1M jetons."
 
 #: bootstrap/Settings.php:140
 msgid "GPT-5 ($1.25/$10)"
@@ -212,7 +212,7 @@ msgstr "GPT-4.1 ($2/$8)"
 
 #: bootstrap/Settings.php:145
 msgid "GPT-4.1 Mini - Recommended ($0.40/$1.60)"
-msgstr "GPT-4.1 Mini - Recommended ($0.40/$1.60)"
+msgstr "GPT-4.1 Mini - Recommandé ($0.40/$1.60)"
 
 #: bootstrap/Settings.php:146
 msgid "GPT-4.1 Nano ($0.10/$0.40)"
@@ -236,19 +236,19 @@ msgstr "Contrôle la profondeur du raisonnement. Des valeurs plus basses accél�
 
 #: bootstrap/Settings.php:166
 msgid "None - Fastest (No reasoning tokens) ⚡"
-msgstr "Aucun — Le plus rapide (sans jetons de raisonnement) ⚡"
+msgstr "Aucun - Le plus rapide (sans jetons de raisonnement) ⚡"
 
 #: bootstrap/Settings.php:167
 msgid "Low - Fast with light reasoning"
-msgstr "Faible — Rapide avec raisonnement léger"
+msgstr "Faible - Rapide avec raisonnement léger"
 
 #: bootstrap/Settings.php:168
 msgid "Medium - Balanced"
-msgstr "Moyen — Équilibré"
+msgstr "Moyen - Équilibré"
 
 #: bootstrap/Settings.php:169
 msgid "High - Deep reasoning (Slowest, may timeout) 🐢"
-msgstr "Élevé — Raisonnement approfondi (Le plus lent, peut expirer) 🐢"
+msgstr "Élevé - Raisonnement approfondi (Le plus lent, peut expirer) 🐢"
 
 #: bootstrap/Settings.php:187
 msgid "Daily Spending Limit ($)"
@@ -300,19 +300,19 @@ msgstr "Sélectionnez les statuts d'articles à traiter."
 
 #: bootstrap/Settings.php:248
 msgid "Published"
-msgstr "Published"
+msgstr "Publié"
 
 #: bootstrap/Settings.php:249
 msgid "Scheduled"
-msgstr "Scheduled"
+msgstr "Planifié"
 
 #: bootstrap/Settings.php:250
 msgid "Draft"
-msgstr "Draft"
+msgstr "Brouillon"
 
 #: bootstrap/Settings.php:251
 msgid "Private"
-msgstr "Private"
+msgstr "Privé"
 
 #: bootstrap/Settings.php:257
 msgid "Auto-process on Change"
@@ -356,7 +356,7 @@ msgstr "Toutes les 45 minutes"
 
 #: bootstrap/Settings.php:286
 msgid "Hourly"
-msgstr "Hourly"
+msgstr "Toutes les heures"
 
 #: bootstrap/Settings.php:287
 msgid "Twice Daily"
@@ -364,11 +364,11 @@ msgstr "Deux fois par jour"
 
 #: bootstrap/Settings.php:288
 msgid "Daily"
-msgstr "Daily"
+msgstr "Quotidien"
 
 #: bootstrap/Settings.php:289
 msgid "Weekly"
-msgstr "Weekly"
+msgstr "Hebdomadaire"
 
 #: bootstrap/Settings.php:302
 msgid "Batch Size"
@@ -391,11 +391,11 @@ msgstr "Jetons de conception globaux partagés entre tous les modules. Ils défi
 #: modules/ai-quote-puller/interface.php:243
 #: modules/ai-recommendations/interface.php:683
 msgid "Colors"
-msgstr "Colors"
+msgstr "Couleurs"
 
 #: bootstrap/Settings.php:349
 msgid "Background"
-msgstr "Background"
+msgstr "Arrière-plan"
 
 #: bootstrap/Settings.php:352
 msgid "Primary background color used across widgets."
@@ -469,7 +469,7 @@ msgstr "Couleur de fond du bouton."
 #: bootstrap/Settings.php:439
 #: modules/ai-paragraph-highlights/interface.php:419
 msgid "Border"
-msgstr "Border"
+msgstr "Bordure"
 
 #: bootstrap/Settings.php:442
 msgid "Default border color."
@@ -692,7 +692,7 @@ msgstr "Configurez les paramètres de performance pour optimiser la vitesse du p
 
 #: bootstrap/Settings.php:677
 msgid "Assets"
-msgstr "Assets"
+msgstr "Ressources"
 
 #: bootstrap/Settings.php:681
 msgid "Combine Module Assets"
@@ -848,7 +848,7 @@ msgstr "Options de configuration avancées pour les développeurs et les utilisa
 
 #: bootstrap/Settings.php:900
 msgid "Logging"
-msgstr "Logging"
+msgstr "Journalisation"
 
 #: bootstrap/Settings.php:904
 msgid "Enable Logging"
@@ -997,16 +997,16 @@ msgstr "Statut Supercharger"
 
 #: core/Admin/Post_Column_Manager.php:229
 msgid "Complete"
-msgstr "Complete"
+msgstr "Terminé"
 
 #: core/Admin/Post_Column_Manager.php:230
 #: core/Admin/Post_Column_Manager.php:360
 msgid "Override"
-msgstr "Override"
+msgstr "Remplacer"
 
 #: core/Admin/Post_Column_Manager.php:231
 msgid "Partial"
-msgstr "Partial"
+msgstr "Partiel"
 
 #: core/Admin/Post_Column_Manager.php:232
 msgid "Pending"
@@ -1017,7 +1017,7 @@ msgstr "En attente"
 #: assets/src/editor/post-sidebar/components/StatusSection.js:131
 #: assets/src/editor/post-sidebar/components/StatusSection.js:156
 msgid "Excluded"
-msgstr "Excluded"
+msgstr "Exclu"
 
 #: core/Admin/Post_Column_Manager.php:234
 msgid "Partially Excluded"
@@ -1029,7 +1029,7 @@ msgstr "Partiellement exclu"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:71
 #: assets/src/editor/post-sidebar/components/StatusSection.js:139
 msgid "Skipped"
-msgstr "Skipped"
+msgstr "Ignoré"
 
 #: core/Admin/Post_Column_Manager.php:273
 #: core/Admin/Post_Column_Manager.php:361
@@ -1049,7 +1049,7 @@ msgstr "Exclu de la génération"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:252
 #: assets/src/editor/post-sidebar/components/StatusSection.js:187
 msgid "Indexing"
-msgstr "Indexing"
+msgstr "Indexation"
 
 #: core/Admin/Post_Column_Manager.php:291
 #: core/Admin/Post_Column_Manager.php:331
@@ -1057,7 +1057,7 @@ msgstr "Indexing"
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:285
 #: assets/src/editor/post-sidebar/components/StatusSection.js:197
 msgid "Generation"
-msgstr "Generation"
+msgstr "Génération"
 
 #: core/Admin/Post_Column_Manager.php:322
 msgid "Close"
@@ -1089,7 +1089,7 @@ msgstr "Système d'indexation non disponible"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:134
 msgid "Indexed"
-msgstr "Indexed"
+msgstr "Indexé"
 
 #: core/Admin/Post_Status_Provider.php:130
 #: assets/build/editor/index.js:1
@@ -1125,7 +1125,7 @@ msgstr "Utilisation du remplacement manuel"
 
 #: core/Admin/Post_Status_Provider.php:248
 msgid "Generated"
-msgstr "Generated"
+msgstr "Généré"
 
 #: core/Admin/Post_Status_Provider.php:275
 #: assets/build/editor/index.js:1
@@ -1262,7 +1262,7 @@ msgstr "Contenu généré automatiquement pour l'article %d lors de l'enregistre
 
 #: core/Helpers/post-meta.php:107
 msgid "ago"
-msgstr "ago"
+msgstr "il y a"
 
 #. translators: %d: reading time in minutes
 #: core/Helpers/post-meta.php:491
@@ -1313,7 +1313,7 @@ msgstr "Pas assez de données de trafic pour des tendances significatives. Conti
 #: core/Helpers/stats.php:546
 #: core/Rest/Controllers/Stats_Controller.php:709
 msgid "today"
-msgstr "today"
+msgstr "aujourd'hui"
 
 #: core/Helpers/stats.php:547
 msgid "this week"
@@ -1511,7 +1511,7 @@ msgstr[1] "%d minutes"
 
 #: core/Helpers/style-presets.php:59
 msgid "None - I will style it myself (no CSS loaded)"
-msgstr "Aucun — Je le stylerai moi-même (aucun CSS chargé)"
+msgstr "Aucun - Style manuel (aucun CSS chargé)"
 
 #: core/Helpers/style-presets.php:72
 msgid "Style Preset"
@@ -1531,15 +1531,15 @@ msgstr "Comment détecter et appliquer les styles du mode sombre"
 
 #: core/Helpers/style-presets.php:98
 msgid "None - Disable dark mode support"
-msgstr "Aucun — Désactiver la prise en charge du mode sombre"
+msgstr "Aucun - Désactiver la prise en charge du mode sombre"
 
 #: core/Helpers/style-presets.php:99
 msgid "System - Use system preference (prefers-color-scheme)"
-msgstr "Système — Utiliser la préférence système (prefers-color-scheme)"
+msgstr "Système - Utiliser la préférence système (prefers-color-scheme)"
 
 #: core/Helpers/style-presets.php:100
 msgid "Auto - Smart detection (attribute + media + class)"
-msgstr "Auto — Détection intelligente (attribut + média + classe)"
+msgstr "Auto - Détection intelligente (attribut + média + classe)"
 
 #: core/Helpers/utilities.php:276
 msgid "Content does not meet indexing requirements (too short or empty)"
@@ -2430,7 +2430,7 @@ msgstr "Aucune donnée enregistrée pour cette métrique dans l'une ou l'autre p
 
 #: core/Rest/Controllers/Stats_Controller.php:806
 msgid "New"
-msgstr "New"
+msgstr "Nouveau"
 
 #. translators: %s: previous period date range
 #: core/Rest/Controllers/Stats_Controller.php:809
@@ -2614,7 +2614,7 @@ msgstr "Permet au widget d'apparaître plus large que les blocs de contenu habit
 #: modules/ai-quote-puller/interface.php:192
 #: modules/ai-recommendations/interface.php:585
 msgid "Typography"
-msgstr "Typography"
+msgstr "Typographie"
 
 #: modules/ai-paragraph-highlights/interface.php:149
 #: modules/ai-quote-puller/interface.php:193
@@ -2676,7 +2676,7 @@ msgstr "Ajuster les marges supérieure et inférieure du conteneur du widget"
 #: modules/ai-quote-puller/interface.php:415
 #: modules/ai-recommendations/interface.php:907
 msgid "Padding"
-msgstr "Padding"
+msgstr "Rembourrage"
 
 #: modules/ai-paragraph-highlights/interface.php:322
 msgid "Adjust the inner padding of the highlighted paragraphs"
@@ -2765,7 +2765,7 @@ msgstr "Couleur de l'ombre du conteneur du widget"
 #: modules/ai-paragraph-highlights/module.php:32
 #: modules/ai-paragraph-highlights/module.php:57
 msgid "AI Paragraph Highlights"
-msgstr "Mises en évidence de paragraphes par IA"
+msgstr "Paragraphes mis en valeur par IA"
 
 #: modules/ai-paragraph-highlights/module.php:33
 #: modules/ai-paragraph-highlights/module.php:66
@@ -3016,11 +3016,11 @@ msgstr "Filtrer par période"
 
 #: modules/ai-recommendations/interface.php:216
 msgid "Show only posts from a specific time period. Examples: \"2 months\", \"14 days\", \"1 year\""
-msgstr "Afficher uniquement les articles d'une période spécifique. Exemples: \"2 mois\", \"14 jours\", \"1 an\""
+msgstr "Afficher uniquement les articles d'une période spécifique. Exemples : \"2 mois\", \"14 jours\", \"1 an\""
 
 #: modules/ai-recommendations/interface.php:218
 msgid "e.g., 2 months"
-msgstr "p. ex., 2 months"
+msgstr "ex. : 2 mois"
 
 #: modules/ai-recommendations/interface.php:250
 msgid "Display Settings"
@@ -3130,7 +3130,7 @@ msgstr "Sélectionner l'orientation des vignettes des articles"
 
 #: modules/ai-recommendations/interface.php:325
 msgid "Square"
-msgstr "Square"
+msgstr "Carré"
 
 #: modules/ai-recommendations/interface.php:326
 msgid "Landscape 4:3"
@@ -3222,19 +3222,19 @@ msgstr "Par défaut WordPress"
 
 #: modules/ai-recommendations/interface.php:401
 msgid "Relative (e.g., 2 days ago)"
-msgstr "Relative (p. ex., il y a 2 jours)"
+msgstr "Relative (ex. : il y a 2 jours)"
 
 #: modules/ai-recommendations/interface.php:402
 msgid "Short (e.g., Jan 15)"
-msgstr "Courte (p. ex., 15 jan.)"
+msgstr "Courte (ex. : 15 jan.)"
 
 #: modules/ai-recommendations/interface.php:403
 msgid "Long (e.g., January 15, 2024)"
-msgstr "Longue (p. ex., 15 janvier 2024)"
+msgstr "Longue (ex. : 15 janvier 2024)"
 
 #: modules/ai-recommendations/interface.php:404
 msgid "Numeric (e.g., 01/15/2024)"
-msgstr "Numérique (p. ex., 15/01/2024)"
+msgstr "Numérique (ex. : 15/01/2024)"
 
 #: modules/ai-recommendations/interface.php:405
 msgid "Custom Format"
@@ -3284,15 +3284,15 @@ msgstr "Sélectionner les informations méta supplémentaires à afficher pour c
 
 #: modules/ai-recommendations/interface.php:483
 msgid "Author"
-msgstr "Author"
+msgstr "Auteur"
 
 #: modules/ai-recommendations/interface.php:484
 msgid "Categories"
-msgstr "Categories"
+msgstr "Catégories"
 
 #: modules/ai-recommendations/interface.php:485
 msgid "Tags"
-msgstr "Tags"
+msgstr "Étiquettes"
 
 #: modules/ai-recommendations/interface.php:486
 msgid "Comment Count"
@@ -3314,12 +3314,12 @@ msgstr "Badge"
 #: modules/ai-recommendations/interface.php:523
 #: modules/ai-recommendations/interface.php:546
 msgid "Label"
-msgstr "Label"
+msgstr "Libellé"
 
 #: modules/ai-recommendations/interface.php:524
 #: modules/ai-recommendations/interface.php:547
 msgid "Header"
-msgstr "Header"
+msgstr "En-tête"
 
 #: modules/ai-recommendations/interface.php:602
 msgid "Widget Heading"
@@ -3547,12 +3547,12 @@ msgstr "Utiliser le paramètre global"
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:101
 msgid "List"
-msgstr "List"
+msgstr "Liste"
 
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:102
 msgid "Grid"
-msgstr "Grid"
+msgstr "Grille"
 
 #: assets/build/blocks/index.js:1
 #: modules/ai-recommendations/blocks/widget/edit.js:116
@@ -3579,7 +3579,7 @@ msgstr "Aucune citation mise en exergue disponible pour cet article pour l'insta
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:77
 msgid "Clear"
-msgstr "Clear"
+msgstr "Effacer"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/StatusSection.js:58
@@ -3713,7 +3713,7 @@ msgstr "Générer maintenant"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:307
 msgid "Regenerate"
-msgstr "Regenerate"
+msgstr "Régénérer"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/ActionsSection.js:318
@@ -3755,7 +3755,7 @@ msgstr "Question"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:94
 msgid "Answer"
-msgstr "Answer"
+msgstr "Réponse"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:335
@@ -3770,7 +3770,7 @@ msgstr "Déplacer vers le bas"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:350
 msgid "Remove"
-msgstr "Remove"
+msgstr "Supprimer"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/RepeaterOverride.js:386
@@ -3780,12 +3780,12 @@ msgstr "Ajouter un élément"
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
 msgid "Collapse"
-msgstr "Collapse"
+msgstr "Réduire"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:149
 msgid "Expand"
-msgstr "Expand"
+msgstr "Développer"
 
 #: assets/build/editor/index.js:1
 #: assets/src/editor/post-sidebar/components/OverrideSection/OverrideItem.js:156
@@ -3825,7 +3825,7 @@ msgstr "Erreur lors du chargement du statut :"
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:83
 msgid "Summary"
-msgstr "Summary"
+msgstr "Résumé"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-content-summarizer/blocks/widget/edit.js:67
@@ -3852,7 +3852,7 @@ msgstr "Nombre de puces"
 #: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:66
 #: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:102
 msgid "AI Continue Reading Chips"
-msgstr "Puces de lecture continue par IA"
+msgstr "Suggestions de lecture par IA"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-continue-reading-chips/blocks/widget/edit.js:103
@@ -3894,7 +3894,7 @@ msgstr "Aucun moment clé disponible pour cet article pour l'instant."
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-key-questions/blocks/widget/edit.js:82
 msgid "Questions Answered"
-msgstr "Questions traitées"
+msgstr "Questions répondues"
 
 #: pro/assets-build/blocks/index.js:1
 #: pro/modules/ai-key-questions/blocks/widget/edit.js:66
@@ -5359,7 +5359,7 @@ msgid "DeepSeek does not support embeddings. Configure an OpenAI key for indexin
 msgstr "DeepSeek ne prend pas en charge les embeddings. Configurez une clé OpenAI pour l'indexation."
 
 msgid "Embedding model for content vectorization. Embeddings always use OpenAI."
-msgstr "Modèle d'incorporation pour la vectorisation du contenu. Les Embeddings utilisent toujours OpenAI."
+msgstr "Modèle d'incorporation pour la vectorisation du contenu. Les embeddings utilisent toujours OpenAI."
 
 msgid "Enter a valid Anthropic key starting with \\"
 msgstr "Saisissez une clé Anthropic valide commençant par \\"
@@ -5395,7 +5395,7 @@ msgid "Maximum daily spending on AI API calls across all providers to prevent un
 msgstr "Dépense journalière maximale pour les appels à l'API d'IA auprès de tous les fournisseurs afin d'éviter des frais imprévus."
 
 msgid "Model slug, e.g. anthropic/claude-sonnet-4.6 or openai/gpt-4.1-mini. See openrouter.ai/models."
-msgstr "Slug du modèle, p. ex. anthropic/claude-sonnet-4.6 ou openai/gpt-4.1-mini. Voir openrouter.ai/models."
+msgstr "Slug du modèle, ex. : anthropic/claude-sonnet-4.6 ou openai/gpt-4.1-mini. Voir openrouter.ai/models."
 
 msgid "OpenAI"
 msgstr "OpenAI"
@@ -5416,7 +5416,7 @@ msgid "OpenRouter does not support embeddings here. Configure an OpenAI key for 
 msgstr "OpenRouter ne prend pas en charge les embeddings ici. Configurez une clé OpenAI pour l'indexation."
 
 msgid "Provider used for content generation. Embeddings (semantic indexing) always use OpenAI, configured above."
-msgstr "Fournisseur utilisé pour la génération de contenu. Les Embeddings (indexation sémantique) utilisent toujours OpenAI, configuré ci-dessus."
+msgstr "Fournisseur utilisé pour la génération de contenu. Les embeddings (indexation sémantique) utilisent toujours OpenAI, configuré ci-dessus."
 
 msgid "Used to authenticate requests to Anthropic (Claude)."
 msgstr "Utilisée pour authentifier les requêtes adressées à Anthropic (Claude)."

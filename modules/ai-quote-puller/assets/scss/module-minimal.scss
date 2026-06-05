@@ -13,6 +13,7 @@
 .ai-quote-puller--minimal {
   // ICON
   --sc-quote-icon-size: 2rem;
+  --sc-quote-icon-opacity: 1;
 
   // COLORS
   --sc-quote-bg: var(--supercharger-layout-bg);
@@ -24,6 +25,7 @@
 
   // DARK MODE
   @include dark.dark-mode($add-data-attr: true) {
+    --sc-quote-icon-opacity: 0.5;
     --sc-quote-bg: var(--sc-quote-bg-dark, var(--supercharger-widget-bg));
     --sc-quote-text-color: var(--sc-quote-text-color-dark, var(--supercharger-text-color));
     --sc-quote-icon-color-start: var(--sc-quote-icon-color-start-dark, var(--supercharger-color-primary));

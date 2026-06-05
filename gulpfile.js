@@ -17,6 +17,7 @@
 import fs from 'fs';
 import path from 'path';
 import https from 'https';
+import crypto from 'crypto';
 import gulp from 'gulp';
 import gulpNotify from 'gulp-notify';
 import gulpPlumber from 'gulp-plumber';
@@ -31,7 +32,7 @@ import terser from 'gulp-terser';
 import babel from 'gulp-babel';
 import sort from 'gulp-sort';
 import wpPot from 'gulp-wp-pot';
-import { exec } from 'child_process';
+import { exec, execSync } from 'child_process';
 import concat from 'gulp-concat';
 import { rollup } from 'rollup';
 import rollupBabel from '@rollup/plugin-babel';
@@ -627,6 +628,113 @@ gulp.task('translate', function (done) {
     done();
   });
 });
+
+// =============================================================================
+// SCRIPT TRANSLATIONS (Gutenberg editor / blocks JSON)
+// =============================================================================
+
+/**
+ * Registered scripts that call wp_set_script_translations(), mapped to the
+ * built bundle path (relative to the plugin root) that appears in the .po
+ * references. WordPress loads `{domain}-{locale}-{handle}.json` from
+ * languages/json/ for each handle, so we emit handle-named files: stable and
+ * readable, independent of the bundle's md5.
+ *
+ * Keep these handles in sync with the wp_set_script_translations() calls in
+ * core/Admin/Editor_Assets.php and core/Admin/Block_Assets.php.
+ */
+const SCRIPT_TRANSLATION_BUNDLES = {
+  'supercharger-post-sidebar': 'assets/build/editor/index.js',
+  'supercharger-blocks': 'assets/build/blocks/index.js',
+};
+
+/**
+ * Regenerate .mo files from every locale .po (PHP gettext).
+ *
+ * Uses GNU gettext `msgfmt`, not `wp i18n make-mo`: msgfmt reproduces the
+ * committed .mo byte-for-byte (so re-running leaves a clean tree) and tolerates
+ * lenient .po formatting that wp-cli's parser mis-handles (it silently drops an
+ * entry when two records are not separated by a blank line).
+ */
+gulp.task('i18n:mo', function (done) {
+  try {
+    execSync('msgfmt --version', { stdio: 'ignore' });
+  } catch (e) {
+    done(new Error('msgfmt (GNU gettext) not found on PATH — required to compile .mo files'));
+    return;
+  }
+
+  const poFiles = fs
+    .readdirSync('languages')
+    .filter((f) => /^supercharger-.+\.po$/.test(f));
+
+  for (const po of poFiles) {
+    const mo = po.replace(/\.po$/, '.mo');
+    execSync(`msgfmt -o languages/${mo} languages/${po}`, { stdio: 'pipe' });
+    console.log(`  ${po} -> ${mo}`);
+  }
+
+  done();
+});
+
+/**
+ * Regenerate Gutenberg JS translation JSON into languages/json/.
+ *
+ * `wp i18n make-json` emits one md5-named file per source reference, but only
+ * the registered bundle's file is ever requested at runtime. We pick those out
+ * (by md5 of the bundle path) and rewrite them under handle-based names, then
+ * drop everything else so the folder stays at one file per script per locale.
+ */
+gulp.task('i18n:json', function (done) {
+  const domain = packageJson.textDomain; // 'supercharger'
+  const outDir = 'languages/json';
+  const tmpDir = 'languages/.json-tmp';
+
+  fs.mkdirSync(outDir, { recursive: true });
+
+  // Clear previous output (keep the index.php silence stub) so removed strings
+  // and dropped locales do not linger.
+  for (const f of fs.readdirSync(outDir)) {
+    if (f.endsWith('.json')) fs.unlinkSync(path.join(outDir, f));
+  }
+
+  const poFiles = fs
+    .readdirSync('languages')
+    .filter((f) => /^supercharger-.+\.po$/.test(f));
+
+  for (const po of poFiles) {
+    const locale = po.replace(/^supercharger-/, '').replace(/\.po$/, '');
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+    fs.mkdirSync(tmpDir, { recursive: true });
+
+    execSync(`wp i18n make-json languages/${po} ${tmpDir} --no-purge`, { stdio: 'pipe' });
+
+    for (const [handle, bundlePath] of Object.entries(SCRIPT_TRANSLATION_BUNDLES)) {
+      const md5 = crypto.createHash('md5').update(bundlePath).digest('hex');
+      const src = path.join(tmpDir, `${domain}-${locale}-${md5}.json`);
+      if (!fs.existsSync(src)) {
+        console.warn(`  ${locale}: no strings for ${handle} (${bundlePath}) — skipped`);
+        continue;
+      }
+      const dest = path.join(outDir, `${domain}-${locale}-${handle}.json`);
+      fs.copyFileSync(src, dest);
+      console.log(`  ${locale}: ${handle} -> ${path.basename(dest)}`);
+    }
+
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+
+  done();
+});
+
+/**
+ * Regenerate all compiled translations (.mo + Gutenberg JSON) from the .po
+ * files. Run after editing translations:
+ *   npm run build && npm run translate   (refresh .pot)
+ *   ...translate languages/supercharger-<locale>.po...
+ *   npm run i18n                          (compile .mo + JSON)
+ */
+gulp.task('i18n', gulp.series('i18n:mo', 'i18n:json'));
 
 // =============================================================================
 // BUILD TASKS

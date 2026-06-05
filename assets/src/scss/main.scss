@@ -50,6 +50,18 @@
 .supercharger-module {
   box-sizing: border-box;
 
+  &:last-child {
+    --supercharger-widget-margin-block: 2.5rem 0;
+  }
+
+  &:first-child {
+    --supercharger-widget-margin-block: 0 2.5rem;
+
+    &:last-child {
+      --supercharger-widget-margin-block: 0;
+    }
+  }
+
   *,
   *::before,
   *::after {
