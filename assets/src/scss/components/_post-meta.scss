@@ -12,11 +12,24 @@
   flex-wrap: wrap;
   gap: var(--supercharger-post-meta-gap, var(--supercharger-spacing-sm));
   margin-top: var(--supercharger-post-meta-margin-top, 0);
-  color: var(--supercharger-post-meta-color, inherit);
+  color: var(
+    --supercharger-custom-post-meta-color,
+    var(--supercharger-global-post-meta-color, var(--supercharger-post-meta-color, inherit))
+  );
   font-size: var(--supercharger-post-meta-font-size, 0.75em);
 
   &:empty {
     display: none;
+  }
+
+  @include dark.dark-mode($add-data-attr: true, $data-attr-scope: "ancestor") {
+    --supercharger-custom-post-meta-color: var(--supercharger-custom-post-meta-color-dark);
+    --supercharger-custom-post-meta-icon-color: var(--supercharger-custom-post-meta-icon-color-dark);
+    --supercharger-custom-post-meta-link-hover-color: var(--supercharger-custom-post-meta-link-hover-color-dark);
+
+    --supercharger-global-post-meta-color: var(--supercharger-global-post-meta-color-dark);
+    --supercharger-global-post-meta-icon-color: var(--supercharger-global-post-meta-icon-color-dark);
+    --supercharger-global-post-meta-link-hover-color: var(--supercharger-global-post-meta-link-hover-color-dark);
   }
 
   .supercharger-post-meta__item {
@@ -33,7 +46,10 @@
   flex-wrap: wrap;
   gap: var(--supercharger-post-meta-gap, var(--supercharger-spacing-sm));
   margin-top: var(--supercharger-post-meta-margin-top, 0);
-  color: var(--supercharger-post-meta-color, inherit);
+  color: var(
+    --supercharger-custom-post-meta-color,
+    var(--supercharger-global-post-meta-color, var(--supercharger-post-meta-color, inherit))
+  );
   font-size: var(--supercharger-post-meta-font-size, 0.875em);
 
   &:first-child {
@@ -41,8 +57,14 @@
   }
 
   // Dark mode
-  @include dark.dark-mode() {
-    color: var(--supercharger-post-meta-color-dark, var(--supercharger-post-meta-color, inherit));
+  @include dark.dark-mode($add-data-attr: true, $data-attr-scope: "ancestor") {
+    --supercharger-custom-post-meta-color: var(--supercharger-custom-post-meta-color-dark);
+    --supercharger-custom-post-meta-icon-color: var(--supercharger-custom-post-meta-icon-color-dark);
+    --supercharger-custom-post-meta-link-hover-color: var(--supercharger-custom-post-meta-link-hover-color-dark);
+
+    --supercharger-global-post-meta-color: var(--supercharger-global-post-meta-color-dark);
+    --supercharger-global-post-meta-icon-color: var(--supercharger-global-post-meta-icon-color-dark);
+    --supercharger-global-post-meta-link-hover-color: var(--supercharger-global-post-meta-link-hover-color-dark);
   }
 
   .supercharger-post-meta__item {
@@ -58,7 +80,10 @@
             )
         );
         border-radius: 50%;
-        background: var(--supercharger-post-meta-color, inherit);
+        background: var(
+          --supercharger-custom-post-meta-color,
+          var(--supercharger-global-post-meta-color, var(--supercharger-post-meta-color, inherit))
+        );
       }
     }
   }
@@ -85,7 +110,10 @@
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  color: var(--supercharger-post-meta-icon-color, currentColor);
+  color: var(
+    --supercharger-custom-post-meta-icon-color,
+    var(--supercharger-global-post-meta-icon-color, var(--supercharger-post-meta-icon-color, currentColor))
+  );
   font-size: 1rem;
 
   svg {
@@ -108,7 +136,13 @@
 
   &:hover,
   &:focus {
-    color: var(--supercharger-post-meta-link-hover-color, var(--supercharger-accent-color));
+    color: var(
+      --supercharger-custom-post-meta-link-hover-color,
+      var(
+        --supercharger-global-post-meta-link-hover-color,
+        var(--supercharger-post-meta-link-hover-color, var(--supercharger-accent-color))
+      )
+    );
   }
 }
 
@@ -117,8 +151,14 @@
   display: inline-flex;
   align-items: center;
   padding: var(--supercharger-post-meta-badge-padding, 0.125em 0.5em);
-  background-color: var(--supercharger-post-meta-badge-bg, #f3f2ff);
-  color: var(--supercharger-post-meta-badge-color, #5338ff);
+  background-color: var(
+    --supercharger-custom-post-meta-badge-bg,
+    var(--supercharger-global-post-meta-badge-bg, var(--supercharger-post-meta-badge-bg, #f3f2ff))
+  );
+  color: var(
+    --supercharger-custom-post-meta-badge-color,
+    var(--supercharger-global-post-meta-badge-color, var(--supercharger-post-meta-badge-color, #5338ff))
+  );
   border-radius: var(--supercharger-post-meta-badge-radius, var(--supercharger-border-radius-sm, 4px));
 
   // Badge style variations
@@ -138,9 +178,11 @@
   }
 
   // Dark mode
-  @include dark.dark-mode() {
-    background-color: var(--supercharger-post-meta-badge-bg-dark, var(--supercharger-post-meta-badge-bg, #3a3a3a));
-    color: var(--supercharger-post-meta-badge-color-dark, var(--supercharger-post-meta-badge-color, #cbcbcb));
+  @include dark.dark-mode($add-data-attr: true, $data-attr-scope: "ancestor") {
+    --supercharger-custom-post-meta-badge-bg: var(--supercharger-custom-post-meta-badge-bg-dark);
+    --supercharger-custom-post-meta-badge-color: var(--supercharger-custom-post-meta-badge-color-dark);
+    --supercharger-global-post-meta-badge-bg: var(--supercharger-global-post-meta-badge-bg-dark);
+    --supercharger-global-post-meta-badge-color: var(--supercharger-global-post-meta-badge-color-dark);
 
     &--default {
       background-color: var(--supercharger-post-meta-badge-bg-dark, #3a3a3a);

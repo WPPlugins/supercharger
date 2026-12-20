@@ -18,9 +18,12 @@
 /// @param {String} $selector       - Optional selector to wrap (default: current selector)
 /// @param {String} $method         - Detection method ('all', 'attribute', 'media', 'class', 'system')
 /// @param {Boolean} $add-data-attr - Whether to add data-dark-mode attribute to selector
+/// @param {String} $data-attr-scope - Where data-dark-mode is: "self" (on the selector itself, a module root) or
+///                                    "ancestor" (on the module root around it, for shared components such as the
+///                                    post meta or the AI badge, so they follow their module's Dark Mode setting)
 ///
 /// @output Dark mode wrapper selector
-@mixin dark-mode($selector: null, $method: "all", $add-data-attr: false) {
+@mixin dark-mode($selector: null, $method: "all", $add-data-attr: false, $data-attr-scope: "self") {
   // Define final selectors
   $auto-selector: "&";
   @if $selector {
@@ -29,7 +32,10 @@
   $system-selector: $auto-selector;
 
   // Add data-dark-mode only if explicitly requested
-  @if $add-data-attr {
+  @if $add-data-attr and $data-attr-scope == "ancestor" {
+    $auto-selector: ':where([data-dark-mode="auto"]) #{$auto-selector}';
+    $system-selector: ':where([data-dark-mode="system"]) #{$system-selector}';
+  } @else if $add-data-attr {
     $auto-selector: '#{$auto-selector}[data-dark-mode="auto"]';
     $system-selector: '#{$system-selector}[data-dark-mode="system"]';
   }

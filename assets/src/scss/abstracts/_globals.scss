@@ -10,13 +10,13 @@
   --supercharger-thumbnail-ratio: 16/9;
 
   // Border radius
-  --supercharger-widget-corner: 10px;
-  --supercharger-card-corner: 10px;
-  --supercharger-thumbnail-corner: 6px;
+  --supercharger-widget-corner: var(--supercharger-global-widget-corner, 10px);
+  --supercharger-card-corner: var(--supercharger-global-card-corner, 10px);
+  --supercharger-thumbnail-corner: var(--supercharger-global-thumbnail-corner, 6px);
   --supercharger-button-corner: 6px;
 
   // Misc
-  --supercharger-border-width: 1px;
+  --supercharger-border-width: var(--supercharger-global-border-width, 1px);
   --supercharger-border-style: solid;
   --supercharger-card-border-width: 0;
   --supercharger-outline-width: 2px;
@@ -36,30 +36,32 @@
   --supercharger-ai-badge-offset: 1px;
 
   // Colors
-  --supercharger-color-background: #fff;
-  --supercharger-color-layout: #f6f6ff;
-  --supercharger-color-primary: #000;
+  // Saved global colours (Settings > Styles) feed the base tokens, as they did in 1.0.3: presets pick the token.
+  --supercharger-color-background: var(--supercharger-global-color-background, #fff);
+  --supercharger-color-layout: var(--supercharger-global-color-layout, #f6f6ff);
+  --supercharger-color-primary: var(--supercharger-global-color-primary, #000);
 
-  --supercharger-widget-bg: var(--supercharger-color-background);
-  --supercharger-layout-bg: var(--supercharger-color-layout);
-  --supercharger-heading-color: var(--supercharger-color-primary);
-  --supercharger-text-color: var(--supercharger-color-primary);
-  --supercharger-secondary-color: #5c5c5c;
-  --supercharger-accent-color: #5338ff;
-  --supercharger-accent-contrast-color: #fff;
-  --supercharger-accent-color-light: #d5d8ff;
-  --supercharger-button-color: #5338ff;
-  --supercharger-button-bg: #fff;
+  --supercharger-widget-bg: var(--supercharger-global-color-background, var(--supercharger-color-background));
+  --supercharger-layout-bg: var(--supercharger-global-color-layout, var(--supercharger-color-layout));
+  --supercharger-heading-color: var(--supercharger-global-color-primary, var(--supercharger-color-primary));
+  --supercharger-text-color: var(--supercharger-global-color-primary, var(--supercharger-color-primary));
+  --supercharger-secondary-color: var(--supercharger-global-secondary-color, #5c5c5c);
+  --supercharger-accent-color: var(--supercharger-global-accent-color, #5338ff);
+  --supercharger-accent-contrast-color: var(--supercharger-global-accent-contrast-color, #fff);
+  --supercharger-accent-color-light: var(--supercharger-global-accent-color-light, #d5d8ff);
+  --supercharger-button-color: var(--supercharger-global-button-color, #5338ff);
+  --supercharger-button-bg: var(--supercharger-global-button-bg, #fff);
 
-  --supercharger-border-color: #d5d8ff;
+  --supercharger-border-color: var(--supercharger-global-border-color, #d5d8ff);
   --supercharger-card-border-color: transparent;
   --supercharger-outline-color: #d5d8ff;
-  --supercharger-shadow-color: #12008212;
+  --supercharger-shadow-color: var(--supercharger-global-shadow-color, #12008212);
 
-  --supercharger-gradient-start-color: #6c79ff;
-  --supercharger-gradient-end-color: #efa2ff;
-  --supercharger-gradient-contrast: #fff;
+  --supercharger-gradient-start-color: var(--supercharger-global-gradient-start-color, #6c79ff);
+  --supercharger-gradient-end-color: var(--supercharger-global-gradient-end-color, #efa2ff);
+  --supercharger-gradient-contrast: var(--supercharger-global-gradient-contrast, #fff);
   --supercharger-gradient-secondary-contrast: rgba(255, 255, 255, 0.7);
+  // Panel background of the AI Content Summarizer presets (Standard, Flat, Sharp); themes may set it too.
   --supercharger-gradient-bg-start-color: #f8f8ff;
   --supercharger-gradient-bg-end-color: #fff;
 
@@ -70,29 +72,65 @@
   --supercharger-ai-badge-bg: #f2eaff;
 
   @include dark.dark-mode($add-data-attr: true) {
-    --supercharger-color-background: var(--supercharger-color-background-dark, #222);
-    --supercharger-color-layout: var(--supercharger-color-layout-dark, #3f3f3f);
-    --supercharger-color-primary: var(--supercharger-color-primary-dark, #fff);
+    --supercharger-color-background: var(
+      --supercharger-global-color-background,
+      var(--supercharger-color-background-dark, #222)
+    );
+    --supercharger-color-layout: var(
+      --supercharger-global-color-layout,
+      var(--supercharger-color-layout-dark, #3f3f3f)
+    );
+    --supercharger-color-primary: var(
+      --supercharger-global-color-primary,
+      var(--supercharger-color-primary-dark, #fff)
+    );
 
     --supercharger-widget-bg: var(--supercharger-color-layout);
     --supercharger-layout-bg: var(--supercharger-color-background);
     --supercharger-heading-color: var(--supercharger-heading-color-dark, var(--supercharger-color-primary));
     --supercharger-text-color: var(--supercharger-text-color-dark, var(--supercharger-color-primary));
-    --supercharger-secondary-color: var(--supercharger-secondary-color-dark, #cbcbcb);
-    --supercharger-accent-color: var(--supercharger-accent-color-dark, #fff);
-    --supercharger-accent-contrast-color: var(--supercharger-accent-contrast-color-dark, #222);
-    --supercharger-accent-color-light: var(--supercharger-accent-color-light-dark, #cbcbcb);
-    --supercharger-button-color: var(--supercharger-button-color-dark, #5338ff);
-    --supercharger-button-bg: var(--supercharger-button-bg-dark, #fff);
+    --supercharger-secondary-color: var(
+      --supercharger-global-secondary-color,
+      var(--supercharger-secondary-color-dark, #cbcbcb)
+    );
+    --supercharger-accent-color: var(--supercharger-global-accent-color, var(--supercharger-accent-color-dark, #fff));
+    --supercharger-accent-contrast-color: var(
+      --supercharger-global-accent-contrast-color,
+      var(--supercharger-accent-contrast-color-dark, #222)
+    );
+    --supercharger-accent-color-light: var(
+      --supercharger-global-accent-color-light,
+      var(--supercharger-accent-color-light-dark, #cbcbcb)
+    );
+    --supercharger-button-color: var(
+      --supercharger-global-button-color,
+      var(--supercharger-button-color-dark, #5338ff)
+    );
+    --supercharger-button-bg: var(--supercharger-global-button-bg, var(--supercharger-button-bg-dark, #fff));
 
-    --supercharger-border-color: var(--supercharger-border-color-dark, #3f3f3f);
+    --supercharger-border-color: var(
+      --supercharger-global-border-color,
+      var(--supercharger-border-color-dark, #3f3f3f)
+    );
     --supercharger-card-border-color: var(--supercharger-card-border-color-dark, transparent);
     --supercharger-outline-color: var(--supercharger-outline-color-dark, #3f3f3f);
-    --supercharger-shadow-color: var(--supercharger-shadow-color-dark, #00000024);
+    --supercharger-shadow-color: var(
+      --supercharger-global-shadow-color,
+      var(--supercharger-shadow-color-dark, #00000024)
+    );
 
-    --supercharger-gradient-start-color: var(--supercharger-gradient-start-color-dark, #6c79ff);
-    --supercharger-gradient-end-color: var(--supercharger-gradient-end-color-dark, #efa2ff);
-    --supercharger-gradient-contrast: var(--supercharger-gradient-contrast-dark, #fff);
+    --supercharger-gradient-start-color: var(
+      --supercharger-global-gradient-start-color,
+      var(--supercharger-gradient-start-color-dark, #6c79ff)
+    );
+    --supercharger-gradient-end-color: var(
+      --supercharger-global-gradient-end-color,
+      var(--supercharger-gradient-end-color-dark, #efa2ff)
+    );
+    --supercharger-gradient-contrast: var(
+      --supercharger-global-gradient-contrast,
+      var(--supercharger-gradient-contrast-dark, #fff)
+    );
     --supercharger-gradient-secondary-contrast: var(
       --supercharger-gradient-secondary-contrast-dark,
       rgba(255, 255, 255, 0.7)
@@ -105,5 +143,21 @@
 
     --supercharger-ai-badge-color: var(--supercharger-ai-badge-color-dark, #cbcbcb);
     --supercharger-ai-badge-bg: var(--supercharger-ai-badge-bg-dark, #292929);
+
+    // GLOBAL COLORS
+    --supercharger-global-color-background: var(--supercharger-global-color-background-dark);
+    --supercharger-global-color-layout: var(--supercharger-global-color-layout-dark);
+    --supercharger-global-color-primary: var(--supercharger-global-color-primary-dark);
+    --supercharger-global-secondary-color: var(--supercharger-global-secondary-color-dark);
+    --supercharger-global-accent-color: var(--supercharger-global-accent-color-dark);
+    --supercharger-global-accent-contrast-color: var(--supercharger-global-accent-contrast-color-dark);
+    --supercharger-global-accent-color-light: var(--supercharger-global-accent-color-light-dark);
+    --supercharger-global-button-color: var(--supercharger-global-button-color-dark);
+    --supercharger-global-button-bg: var(--supercharger-global-button-bg-dark);
+    --supercharger-global-border-color: var(--supercharger-global-border-color-dark);
+    --supercharger-global-shadow-color: var(--supercharger-global-shadow-color-dark);
+    --supercharger-global-gradient-start-color: var(--supercharger-global-gradient-start-color-dark);
+    --supercharger-global-gradient-end-color: var(--supercharger-global-gradient-end-color-dark);
+    --supercharger-global-gradient-contrast: var(--supercharger-global-gradient-contrast-dark);
   }
 }

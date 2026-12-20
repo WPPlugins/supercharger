@@ -41,8 +41,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 						</g>
 						<defs>
 							<linearGradient id="quoteGradient" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="32" y2="31">
-								<stop offset="0" stop-color="var(--sc-quote-icon-color-start)" />
-								<stop offset="1" stop-color="var(--sc-quote-icon-color-end)" />
+								<stop offset="0" stop-color="var(--sc-quote-icon-gradient-start)" />
+								<stop offset="1" stop-color="var(--sc-quote-icon-gradient-end)" />
 							</linearGradient>
 						</defs>
 					</svg>

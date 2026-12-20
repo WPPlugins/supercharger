@@ -224,7 +224,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-bg',
+					'variable' => '--sc-custom-highlight-bg',
 				),
 			),
 			'conditional_logic' => array(
@@ -249,7 +249,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-text-color',
+					'variable' => '--sc-custom-highlight-text-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -451,7 +451,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-border-width',
+					'variable' => '--sc-custom-highlight-border-width',
 				),
 			),
 			'conditional_logic' => array(
@@ -481,7 +481,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-border-color',
+					'variable' => '--sc-custom-highlight-border-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -551,7 +551,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-border-gradient-start',
+					'variable' => '--sc-custom-highlight-border-gradient-start',
 				),
 			),
 			'conditional_logic' => array(
@@ -591,7 +591,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-border-gradient-end',
+					'variable' => '--sc-custom-highlight-border-gradient-end',
 				),
 			),
 			'conditional_logic' => array(
@@ -631,7 +631,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-border-radius',
+					'variable' => '--sc-custom-highlight-border-radius',
 				),
 			),
 			'conditional_logic' => array(
@@ -710,7 +710,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '.ai-highlight',
-					'variable' => '--sc-highlight-shadow-color',
+					'variable' => '--sc-custom-highlight-shadow-color',
 				),
 			),
 			'conditional_logic' => array(

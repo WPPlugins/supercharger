@@ -129,6 +129,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-r
 }
 .ai-recommendations--flat {
   --supercharger-ai-badge-offset: var(--sc-rec-border-width);
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-rec-border-width);
 }
 .ai-recommendations--flat .ai-recommendations__inner {
   --sc-rec-padding: var(--supercharger-widget-padding-sm);

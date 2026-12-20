@@ -4,7 +4,7 @@ Contributors: codesupplyco
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -135,6 +135,15 @@ When a module uses a Google-hosted font, the visitor's browser loads it directly
 5. Visual design tools for fonts, colors, shadows and presets.
 
 == Changelog ==
+
+= 1.0.5 =
+Improvements
+* Settings in the global Styles tab now reach every module and preset, and a module's own Design tab settings take priority over them. Corner radius, border width, colors, gradients and shadows all follow this order, so a saved corner radius or border width now also applies to presets that set their own (for example the square corners of the Sharp preset).
+* New post meta settings in the Styles tab: Meta Text Color, Meta Icon Color and Meta Link Hover Color, for the date, author, reading time and comment count shown with recommended posts.
+* The post meta badge settings in the Styles tab are renamed Similarity Badge Text Background and Similarity Badge Text Color: they color the "% match" badge.
+* AI Recommendations has a new Background Color setting in its Design tab.
+* The AI badge now keeps its distance from the module edge when the border width is changed in the Styles tab or in a module's Design tab.
+* The Secondary Gradient Contrast setting is removed from the Styles tab: muted text on gradient backgrounds now always uses 70% white, and a value saved there no longer applies.
 
 = 1.0.4 =
 Improvements

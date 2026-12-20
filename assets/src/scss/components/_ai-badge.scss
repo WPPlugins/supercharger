@@ -4,14 +4,20 @@
 //
 
 @use "../shared" as supercharger;
+@use "../abstracts/dark-mode" as dark;
 
 .supercharger-ai-badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: var(--supercharger-spacing-xs);
-  color: var(--supercharger-ai-badge-color);
+  color: var(--supercharger-global-ai-badge-color, var(--supercharger-ai-badge-color));
   border-radius: var(--supercharger-ai-badge-corner);
+
+  @include dark.dark-mode($add-data-attr: true, $data-attr-scope: "ancestor") {
+    --supercharger-global-ai-badge-bg: var(--supercharger-global-ai-badge-bg-dark);
+    --supercharger-global-ai-badge-color: var(--supercharger-global-ai-badge-color-dark);
+  }
 
   span {
     font-size: var(--supercharger-ai-badge-font-size, 0.6875em);
@@ -24,7 +30,7 @@
 
   &-header {
     padding: var(--supercharger-spacing-xs) var(--supercharger-spacing-sm);
-    background: var(--supercharger-ai-badge-bg);
+    background: var(--supercharger-global-ai-badge-bg, var(--supercharger-ai-badge-bg));
   }
 
   &-inside {
@@ -46,7 +52,7 @@
   &-outside {
     position: absolute;
     z-index: 1;
-    background: var(--supercharger-ai-badge-bg);
+    background: var(--supercharger-global-ai-badge-bg, var(--supercharger-ai-badge-bg));
 
     @include supercharger.container-query("larger") {
       padding: var(--supercharger-spacing-sm) var(--supercharger-spacing-xs);
@@ -55,7 +61,12 @@
     @media (max-width: 1199.98px) {
       top: 100%;
       right: var(--supercharger-spacing-lg);
-      transform: translateY(var(--supercharger-ai-badge-offset));
+      transform: translateY(
+        var(
+          --supercharger-custom-ai-badge-offset,
+          var(--supercharger-global-border-width, var(--supercharger-ai-badge-offset))
+        )
+      );
       padding: calc(var(--supercharger-spacing-xs) * 0.5) calc(var(--supercharger-spacing-sm) * 0.5);
       border-start-start-radius: 0;
       border-start-end-radius: 0;
@@ -64,7 +75,13 @@
     @media (min-width: 1200px) {
       top: 50%;
       left: 100%;
-      transform: translateY(-50%) translateX(var(--supercharger-ai-badge-offset));
+      transform: translateY(-50%)
+        translateX(
+          var(
+            --supercharger-custom-ai-badge-offset,
+            var(--supercharger-global-border-width, var(--supercharger-ai-badge-offset))
+          )
+        );
       padding: calc(var(--supercharger-spacing-sm) * 0.5) calc(var(--supercharger-spacing-xs) * 0.5);
       flex-direction: column-reverse;
       border-start-start-radius: 0;
@@ -84,7 +101,12 @@
         top: 100%;
         left: var(--supercharger-spacing-lg);
         right: unset;
-        transform: translateY(var(--supercharger-ai-badge-offset));
+        transform: translateY(
+          var(
+            --supercharger-custom-ai-badge-offset,
+            var(--supercharger-global-border-width, var(--supercharger-ai-badge-offset))
+          )
+        );
         padding: calc(var(--supercharger-spacing-xs) * 0.5) calc(var(--supercharger-spacing-sm) * 0.5);
         border-start-start-radius: 0;
         border-start-end-radius: 0;
@@ -92,7 +114,13 @@
       @media (min-width: 1200px) {
         left: unset;
         right: 100%;
-        transform: translateY(-50%) translateX(calc(var(--supercharger-ai-badge-offset) * -1));
+        // The badge sits on the left in RTL: a margin pushes it outward. Unlike a negated calc(), it also takes
+        // the unitless 0 some presets set as the offset.
+        margin-right: var(
+          --supercharger-custom-ai-badge-offset,
+          var(--supercharger-global-border-width, var(--supercharger-ai-badge-offset))
+        );
+        transform: translateY(-50%);
         flex-direction: column;
 
         svg {

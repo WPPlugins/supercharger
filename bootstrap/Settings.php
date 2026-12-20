@@ -484,7 +484,7 @@ class Settings {
 					'styles_color_background'        => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-color-background',
+							'variable' => '--supercharger-global-color-background',
 							'title'    => __( 'Background', 'supercharger' ),
 							'default'  => '#ffffff',
 							'dark'     => '#222222',
@@ -494,7 +494,7 @@ class Settings {
 					'styles_color_layout'            => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-color-layout',
+							'variable' => '--supercharger-global-color-layout',
 							'title'    => __( 'Surface', 'supercharger' ),
 							'default'  => '#f6f6ff',
 							'dark'     => '#3f3f3f',
@@ -504,7 +504,7 @@ class Settings {
 					'styles_color_primary'           => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-color-primary',
+							'variable' => '--supercharger-global-color-primary',
 							'title'    => __( 'Text & Headings', 'supercharger' ),
 							'default'  => '#000000',
 							'dark'     => '#ffffff',
@@ -514,7 +514,7 @@ class Settings {
 					'styles_color_secondary'         => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-secondary-color',
+							'variable' => '--supercharger-global-secondary-color',
 							'title'    => __( 'Secondary Text', 'supercharger' ),
 							'default'  => '#5c5c5c',
 							'dark'     => '#cbcbcb',
@@ -524,7 +524,7 @@ class Settings {
 					'styles_color_accent'            => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-accent-color',
+							'variable' => '--supercharger-global-accent-color',
 							'title'    => __( 'Accent', 'supercharger' ),
 							'default'  => '#5338ff',
 							'dark'     => '#ffffff',
@@ -534,7 +534,7 @@ class Settings {
 					'styles_color_accent_contrast'   => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-accent-contrast-color',
+							'variable' => '--supercharger-global-accent-contrast-color',
 							'title'    => __( 'Accent Contrast', 'supercharger' ),
 							'default'  => '#ffffff',
 							'dark'     => '#222222',
@@ -544,7 +544,7 @@ class Settings {
 					'styles_color_accent_light'      => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-accent-color-light',
+							'variable' => '--supercharger-global-accent-color-light',
 							'title'    => __( 'Accent Tint', 'supercharger' ),
 							'default'  => '#d5d8ff',
 							'dark'     => '#cbcbcb',
@@ -554,7 +554,7 @@ class Settings {
 					'styles_color_button'            => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-button-color',
+							'variable' => '--supercharger-global-button-color',
 							'title'    => __( 'Button Text', 'supercharger' ),
 							'default'  => '#5338ff',
 							'dark'     => '#5338ff',
@@ -564,7 +564,7 @@ class Settings {
 					'styles_color_button_bg'         => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-button-bg',
+							'variable' => '--supercharger-global-button-bg',
 							'title'    => __( 'Button Background', 'supercharger' ),
 							'default'  => '#ffffff',
 							'dark'     => '#ffffff',
@@ -574,7 +574,7 @@ class Settings {
 					'styles_color_border'            => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-border-color',
+							'variable' => '--supercharger-global-border-color',
 							'title'    => __( 'Border', 'supercharger' ),
 							'default'  => '#d5d8ff',
 							'dark'     => '#3f3f3f',
@@ -585,7 +585,7 @@ class Settings {
 					'styles_color_gradient_start'    => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-gradient-start-color',
+							'variable' => '--supercharger-global-gradient-start-color',
 							'title'    => __( 'Accent Gradient Start', 'supercharger' ),
 							'default'  => '#6c79ff',
 							'dark'     => '#6c79ff',
@@ -595,7 +595,7 @@ class Settings {
 					'styles_color_gradient_end'      => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-gradient-end-color',
+							'variable' => '--supercharger-global-gradient-end-color',
 							'title'    => __( 'Accent Gradient End', 'supercharger' ),
 							'default'  => '#efa2ff',
 							'dark'     => '#efa2ff',
@@ -605,47 +605,67 @@ class Settings {
 					'styles_color_gradient_contrast' => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-gradient-contrast',
+							'variable' => '--supercharger-global-gradient-contrast',
 							'title'    => __( 'Gradient Contrast', 'supercharger' ),
 							'default'  => '#fff',
 							'dark'     => '#fff',
 							'help'     => __( 'Text and icon color shown on top of the accent gradients.', 'supercharger' ),
 						)
 					),
-					'styles_color_gradient_secondary_contrast' => $this->style_field(
+					'styles_color_meta_text'         => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-gradient-secondary-contrast',
-							'title'    => __( 'Secondary Gradient Contrast', 'supercharger' ),
-							'default'  => 'rgba(255, 255, 255, 0.7)',
-							'dark'     => 'rgba(255, 255, 255, 0.7)',
-							'help'     => __( 'Muted text color shown on top of accent gradients.', 'supercharger' ),
+							'variable' => '--supercharger-global-post-meta-color',
+							'title'    => __( 'Meta Text Color', 'supercharger' ),
+							'default'  => '#6a6a6a',
+							'dark'     => '#cbcbcb',
+							'help'     => __( 'Default color for meta information text', 'supercharger' ),
+						)
+					),
+					'styles_color_meta_icon'         => $this->style_field(
+						array(
+							'type'     => 'color',
+							'variable' => '--supercharger-global-post-meta-icon-color',
+							'title'    => __( 'Meta Icon Color', 'supercharger' ),
+							'default'  => '',
+							'dark'     => '',
+							'help'     => __( 'Default color for meta icons (leave empty to inherit from text)', 'supercharger' ),
+						)
+					),
+					'styles_color_meta_hover'        => $this->style_field(
+						array(
+							'type'     => 'color',
+							'variable' => '--supercharger-global-post-meta-link-hover-color',
+							'title'    => __( 'Meta Link Hover Color', 'supercharger' ),
+							'default'  => '#5338ff',
+							'dark'     => '#5338ff',
+							'help'     => __( 'Default color for meta links hover', 'supercharger' ),
 						)
 					),
 					'styles_color_meta_badge_bg'     => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-post-meta-badge-bg',
-							'title'    => __( 'Post Meta Badge Background', 'supercharger' ),
+							'variable' => '--supercharger-global-post-meta-badge-bg',
+							'title'    => __( 'Similarity Badge Text Background', 'supercharger' ),
 							'default'  => '#f3f2ff',
 							'dark'     => '#3a3a3a',
-							'help'     => __( 'Default background for post meta badges.', 'supercharger' ),
+							'help'     => __( 'Default background for similarity score badges.', 'supercharger' ),
 						)
 					),
 					'styles_color_meta_badge'        => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-post-meta-badge-color',
-							'title'    => __( 'Post Meta Badge Text', 'supercharger' ),
+							'variable' => '--supercharger-global-post-meta-badge-color',
+							'title'    => __( 'Similarity Badge Text Color', 'supercharger' ),
 							'default'  => '#5338ff',
 							'dark'     => '#cbcbcb',
-							'help'     => __( 'Default color for post meta badges.', 'supercharger' ),
+							'help'     => __( 'Default color for similarity score badges.', 'supercharger' ),
 						)
 					),
 					'styles_color_ai_badge_bg'       => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-ai-badge-bg',
+							'variable' => '--supercharger-global-ai-badge-bg',
 							'title'    => __( 'AI Badge Background', 'supercharger' ),
 							'default'  => '#f2eaff',
 							'dark'     => '#292929',
@@ -655,7 +675,7 @@ class Settings {
 					'styles_color_ai_badge'          => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-ai-badge-color',
+							'variable' => '--supercharger-global-ai-badge-color',
 							'title'    => __( 'AI Badge Text', 'supercharger' ),
 							'default'  => '#5338ff',
 							'dark'     => '#cbcbcb',
@@ -670,7 +690,7 @@ class Settings {
 					'styles_radius_widget'           => $this->style_field(
 						array(
 							'type'     => 'dimension',
-							'variable' => '--supercharger-widget-corner',
+							'variable' => '--supercharger-global-widget-corner',
 							'title'    => __( 'Widget Radius', 'supercharger' ),
 							'default'  => '10px',
 							'help'     => __( 'Corner radius of widget containers.', 'supercharger' ),
@@ -679,7 +699,7 @@ class Settings {
 					'styles_radius_card'             => $this->style_field(
 						array(
 							'type'     => 'dimension',
-							'variable' => '--supercharger-card-corner',
+							'variable' => '--supercharger-global-card-corner',
 							'title'    => __( 'Card Radius', 'supercharger' ),
 							'default'  => '10px',
 							'help'     => __( 'Corner radius of cards.', 'supercharger' ),
@@ -688,7 +708,7 @@ class Settings {
 					'styles_radius_thumbnail'        => $this->style_field(
 						array(
 							'type'     => 'dimension',
-							'variable' => '--supercharger-thumbnail-corner',
+							'variable' => '--supercharger-global-thumbnail-corner',
 							'title'    => __( 'Thumbnail Radius', 'supercharger' ),
 							'default'  => '6px',
 							'help'     => __( 'Corner radius of images and thumbnails.', 'supercharger' ),
@@ -752,7 +772,7 @@ class Settings {
 					'styles_border_width'            => $this->style_field(
 						array(
 							'type'     => 'dimension',
-							'variable' => '--supercharger-border-width',
+							'variable' => '--supercharger-global-border-width',
 							'title'    => __( 'Border Width', 'supercharger' ),
 							'default'  => '1px',
 							'help'     => __( 'Default border thickness.', 'supercharger' ),
@@ -761,7 +781,7 @@ class Settings {
 					'styles_shadow_color'            => $this->style_field(
 						array(
 							'type'     => 'color',
-							'variable' => '--supercharger-shadow-color',
+							'variable' => '--supercharger-global-shadow-color',
 							'title'    => __( 'Shadow Color', 'supercharger' ),
 							'default'  => '#12008212',
 							'dark'     => '#00000024',

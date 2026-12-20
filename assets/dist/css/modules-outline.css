@@ -362,6 +362,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-r
 }
 .ai-recommendations--outline {
   --supercharger-ai-badge-offset: var(--sc-rec-border-width);
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-rec-border-width);
 }
 .ai-recommendations--outline .ai-recommendations__inner {
   --sc-rec-padding: var(--supercharger-widget-padding-sm);
@@ -506,10 +507,21 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-c
 .ai-content-summarizer--outline .ai-content-summarizer__header-icon {
   --sc-summary-icon-bg: linear-gradient(
     82.69deg,
-    var(--sc-summary-gradient-start) 2.96%,
-    var(--sc-summary-gradient-end) 100.26%
+    var(
+        --sc-custom-summary-gradient-start,
+        var(--supercharger-global-gradient-start-color, var(--sc-summary-gradient-start))
+      )
+      2.96%,
+    var(
+        --sc-custom-summary-gradient-end,
+        var(--supercharger-global-gradient-end-color, var(--sc-summary-gradient-end))
+      )
+      100.26%
   );
-  --sc-summary-icon-color: var(--sc-summary-gradient-contrast);
+  --sc-summary-icon-color: var(
+    --sc-custom-summary-gradient-contrast,
+    var(--supercharger-global-gradient-contrast, var(--sc-summary-gradient-contrast))
+  );
 }
 .ai-content-summarizer--outline .ai-content-summarizer__heading {
   font-size: var(--sc-summary-heading-size, 1.225em);
@@ -646,6 +658,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-c
 }
 .ai-continue-reading-chips--outline {
   --supercharger-ai-badge-offset: var(--sc-chips-border-width);
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-chips-border-width);
 }
 .ai-continue-reading-chips--outline .ai-continue-reading-chips__inner {
   --sc-chips-padding: var(--supercharger-widget-padding-sm);
@@ -672,8 +685,8 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-c
 .ai-excerpt--outline {
   --sc-excerpt-icon-color: linear-gradient(
     82.69deg,
-    var(--supercharger-gradient-start-color) 2.96%,
-    var(--supercharger-gradient-end-color) 100.26%
+    var(--sc-custom-excerpts-icon-gradient-start, var(--supercharger-gradient-start-color)) 2.96%,
+    var(--sc-custom-excerpts-icon-gradient-end, var(--supercharger-gradient-end-color)) 100.26%
   );
   --sc-excerpts-text-color: inherit;
 }
@@ -1035,6 +1048,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-f
 }
 .ai-footer-recirculation--outline {
   --supercharger-ai-badge-offset: 0px;
+  --supercharger-custom-ai-badge-offset: 0;
 }
 .ai-footer-recirculation--outline .ai-footer-recirculation__inner {
   --sc-footer-rec-padding: var(--supercharger-widget-padding-sm);
@@ -1158,6 +1172,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-i
 }
 .ai-inline-recommendations--outline {
   --supercharger-ai-badge-offset: var(--sc-inline-rec-border-width);
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-inline-rec-border-width);
 }
 .ai-inline-recommendations--outline .ai-inline-recommendations__inner {
   --sc-inline-rec-padding: var(--supercharger-widget-padding-sm);
@@ -1181,6 +1196,12 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-i
  * @package Supercharger\Modules\AiKeyMoments
  */
 .ai-key-moments--outline {
+  --sc-moments-max-width: var(--supercharger-content-max-width);
+  --sc-moments-padding-sm: var(--supercharger-widget-padding-sm);
+  --sc-moments-padding: var(--supercharger-widget-padding);
+  --sc-moments-initial-padding-sm: var(--supercharger-spacing-md);
+  --sc-moments-initial-padding: var(--supercharger-spacing-md) var(--supercharger-spacing-xxl);
+  --sc-moments-gap: var(--supercharger-spacing-md);
   --sc-moments-border-width: var(--supercharger-border-width);
   --sc-moments-border-radius: var(--supercharger-widget-corner);
   --sc-moments-bg: var(--supercharger-widget-bg);
@@ -1374,6 +1395,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-k
 }
 .ai-key-moments--outline {
   --supercharger-ai-badge-offset: var(--sc-moments-border-width);
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-moments-border-width);
 }
 .ai-key-moments--outline .ai-key-moments__inner {
   --sc-moments-padding: var(--supercharger-widget-padding-sm);
@@ -1602,6 +1624,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-k
 }
 .ai-key-questions--outline {
   --supercharger-ai-badge-offset: var(--sc-questions-border-width);
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-questions-border-width);
 }
 .ai-key-questions--outline .ai-key-questions__inner {
   --sc-questions-padding: var(--supercharger-widget-padding-sm);
@@ -1754,6 +1777,7 @@ html.is-dark-theme:not([data-scheme=light])) body:not([data-scheme=light]) .ai-s
 }
 .ai-smart-up-next--outline {
   --supercharger-ai-badge-offset: 0px;
+  --supercharger-custom-ai-badge-offset: var(--sc-custom-up-next-border-width);
 }
 
 

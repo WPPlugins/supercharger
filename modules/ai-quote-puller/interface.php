@@ -268,7 +268,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-bg',
+					'variable' => '--sc-custom-quote-bg',
 				),
 			),
 			'conditional_logic' => array(
@@ -293,7 +293,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-text-color',
+					'variable' => '--sc-custom-quote-text-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -318,7 +318,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-icon-color-start',
+					'variable' => '--sc-custom-quote-icon-color-start',
 				),
 			),
 			'conditional_logic' => array(
@@ -343,7 +343,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-icon-color-end',
+					'variable' => '--sc-custom-quote-icon-color-end',
 				),
 			),
 			'conditional_logic' => array(
@@ -552,7 +552,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-border-width',
+					'variable' => '--sc-custom-quote-border-width',
 				),
 			),
 			'conditional_logic' => array(
@@ -592,7 +592,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-border-color',
+					'variable' => '--sc-custom-quote-border-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -627,7 +627,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-border-radius',
+					'variable' => '--sc-custom-quote-border-radius',
 				),
 			),
 			'conditional_logic' => array(
@@ -706,7 +706,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-quote-shadow-color',
+					'variable' => '--sc-custom-quote-shadow-color',
 				),
 			),
 			'conditional_logic' => array(

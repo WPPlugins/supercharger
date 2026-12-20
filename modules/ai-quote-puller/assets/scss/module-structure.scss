@@ -8,6 +8,7 @@
  */
 
 @use "../../../../assets/src/scss/shared" as supercharger;
+@use "../../../../assets/src/scss/abstracts/dark-mode" as dark;
 
 // =============================================================================
 // QUOTE CONTAINER
@@ -15,22 +16,52 @@
 .ai-quote-puller--structure {
   @include supercharger.container-context;
 
+  @include dark.dark-mode($add-data-attr: true) {
+    --sc-custom-quote-bg: var(--sc-custom-quote-bg-dark);
+    --sc-custom-quote-text-color: var(--sc-custom-quote-text-color-dark);
+    --sc-custom-quote-border-color: var(--sc-custom-quote-border-color-dark);
+    --sc-custom-quote-shadow-color: var(--sc-custom-quote-shadow-color-dark);
+    --sc-custom-quote-icon-color-start: var(--sc-custom-quote-icon-color-start-dark);
+    --sc-custom-quote-icon-color-end: var(--sc-custom-quote-icon-color-end-dark);
+  }
+
+  // Computed gradient values used by the SVG template.
+  // Full chain: per-module custom → global → preset default.
+  --sc-quote-icon-gradient-start: var(
+    --sc-custom-quote-icon-color-start,
+    var(--supercharger-global-gradient-start-color, var(--sc-quote-icon-color-start))
+  );
+  --sc-quote-icon-gradient-end: var(
+    --sc-custom-quote-icon-color-end,
+    var(--supercharger-global-gradient-end-color, var(--sc-quote-icon-color-end))
+  );
+
   position: relative;
   margin-block: var(--sc-quote-margin, var(--supercharger-widget-margin-block)) !important;
   padding: 0;
-  background: var(--sc-quote-bg, transparent);
-  border-radius: var(--sc-quote-border-radius, var(--supercharger-widget-corner));
+  background: var(--sc-custom-quote-bg, var(--sc-quote-bg, transparent));
+  border-radius: var(
+    --sc-custom-quote-border-radius,
+    var(--supercharger-global-widget-corner, var(--sc-quote-border-radius, var(--supercharger-widget-corner)))
+  );
 
   &[data-preset="outline"],
   &[data-border="true"] {
-    border-width: var(--sc-quote-border-width, var(--supercharger-border-width));
+    border-width: var(
+      --sc-custom-quote-border-width,
+      var(--supercharger-global-border-width, var(--sc-quote-border-width, var(--supercharger-border-width)))
+    );
     border-style: var(--supercharger-border-style);
-    border-color: var(--sc-quote-border-color);
+    border-color: var(
+      --sc-custom-quote-border-color,
+      var(--supercharger-global-border-color, var(--sc-quote-border-color))
+    );
   }
 
   &[data-shadow="true"] {
     box-shadow: var(--supercharger-shadow-h-offset) var(--supercharger-shadow-v-offset) var(--supercharger-shadow-blur)
-      var(--supercharger-shadow-spread) var(--sc-quote-shadow-color);
+      var(--supercharger-shadow-spread)
+      var(--sc-custom-quote-shadow-color, var(--supercharger-global-shadow-color, var(--sc-quote-shadow-color)));
   }
 
   &.alignwide {
@@ -93,7 +124,7 @@
     display: block;
     margin: 0;
     font-size: var(--sc-quote-font-size, 1em);
-    color: var(--sc-quote-text-color);
+    color: var(--sc-custom-quote-text-color, var(--supercharger-global-color-primary, var(--sc-quote-text-color)));
   }
 }
 

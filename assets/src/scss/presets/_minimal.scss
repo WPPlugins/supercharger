@@ -24,9 +24,9 @@
     --supercharger-accent-color-light: #d6d6d6;
     --supercharger-button-color: #000;
     --supercharger-button-bg: #fff;
-    --supercharger-gradient-start-color: #000;
-    --supercharger-gradient-end-color: #000;
-    --supercharger-gradient-contrast: #fff;
+    --supercharger-gradient-start-color: var(--supercharger-global-gradient-start-color, #000);
+    --supercharger-gradient-end-color: var(--supercharger-global-gradient-end-color, #000);
+    --supercharger-gradient-contrast: var(--supercharger-global-gradient-contrast, #fff);
     --supercharger-gradient-secondary-contrast: rgba(255, 255, 255, 0.7);
 
     --supercharger-post-meta-badge-color: #555;
@@ -36,9 +36,19 @@
     --supercharger-ai-badge-bg: #eaeaea;
 
     @include dark.dark-mode($add-data-attr: true) {
-      --supercharger-color-background: var(--supercharger-color-background-dark, #222);
-      --supercharger-color-layout: var(--supercharger-color-layout-dark, #3f3f3f);
-      --supercharger-color-primary: var(--supercharger-color-primary-dark, #fff);
+      // Saved dark colours (Settings > Styles) apply here as they did in 1.0.3.
+      --supercharger-color-background: var(
+        --supercharger-global-color-background,
+        var(--supercharger-color-background-dark, #222)
+      );
+      --supercharger-color-layout: var(
+        --supercharger-global-color-layout,
+        var(--supercharger-color-layout-dark, #3f3f3f)
+      );
+      --supercharger-color-primary: var(
+        --supercharger-global-color-primary,
+        var(--supercharger-color-primary-dark, #fff)
+      );
 
       --supercharger-widget-bg: var(--supercharger-color-layout);
       --supercharger-layout-bg: var(--supercharger-color-background);
@@ -46,15 +56,33 @@
       --supercharger-text-color: var(--supercharger-text-color-dark, var(--supercharger-color-primary));
       --supercharger-border-color: var(--supercharger-border-color-dark, #3f3f3f);
       --supercharger-shadow-color: var(--supercharger-shadow-color-dark, #00000024);
-      --supercharger-secondary-color: var(--supercharger-secondary-color-dark, #cbcbcb);
-      --supercharger-accent-color: var(--supercharger-accent-color-dark, #fff);
-      --supercharger-accent-contrast-color: var(--supercharger-accent-contrast-color-dark, #222);
-      --supercharger-accent-color-light: var(--supercharger-accent-color-light-dark, #cbcbcb);
-      --supercharger-button-color: var(--supercharger-button-color-dark, #fff);
-      --supercharger-button-bg: var(--supercharger-button-bg-dark, #222);
-      --supercharger-gradient-start-color: var(--supercharger-gradient-start-color-dark, #3f3f3f);
-      --supercharger-gradient-end-color: var(--supercharger-gradient-end-color-dark, #3f3f3f);
-      --supercharger-gradient-contrast: var(--supercharger-gradient-contrast-dark, #fff);
+      --supercharger-secondary-color: var(
+        --supercharger-global-secondary-color,
+        var(--supercharger-secondary-color-dark, #cbcbcb)
+      );
+      --supercharger-accent-color: var(--supercharger-global-accent-color, var(--supercharger-accent-color-dark, #fff));
+      --supercharger-accent-contrast-color: var(
+        --supercharger-global-accent-contrast-color,
+        var(--supercharger-accent-contrast-color-dark, #222)
+      );
+      --supercharger-accent-color-light: var(
+        --supercharger-global-accent-color-light,
+        var(--supercharger-accent-color-light-dark, #cbcbcb)
+      );
+      --supercharger-button-color: var(--supercharger-global-button-color, var(--supercharger-button-color-dark, #fff));
+      --supercharger-button-bg: var(--supercharger-global-button-bg, var(--supercharger-button-bg-dark, #222));
+      --supercharger-gradient-start-color: var(
+        --supercharger-global-gradient-start-color,
+        var(--supercharger-gradient-start-color-dark, #3f3f3f)
+      );
+      --supercharger-gradient-end-color: var(
+        --supercharger-global-gradient-end-color,
+        var(--supercharger-gradient-end-color-dark, #3f3f3f)
+      );
+      --supercharger-gradient-contrast: var(
+        --supercharger-global-gradient-contrast,
+        var(--supercharger-gradient-contrast-dark, #fff)
+      );
       --supercharger-gradient-secondary-contrast: var(
         --supercharger-gradient-secondary-contrast-dark,
         rgba(255, 255, 255, 0.7)

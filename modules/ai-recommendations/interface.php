@@ -695,6 +695,31 @@ return array(
 			),
 			'tab'               => 'design',
 		),
+		'background_color'           => array(
+			'type'              => 'color',
+			'title'             => __( 'Background Color', 'supercharger' ),
+			'help'              => __( 'Background color for the widget container', 'supercharger' ),
+			'default'           => '#f8fafc',
+			'default_dark'      => '#222',
+			'attributes'        => array(
+				'allow_global'   => true,
+				'global_default' => true,
+			),
+			'output'            => array(
+				array(
+					'selector' => '{{module_selector}}',
+					'variable' => '--sc-custom-rec-bg',
+				),
+			),
+			'conditional_logic' => array(
+				array(
+					'setting'  => 'style_preset',
+					'operator' => '!=',
+					'value'    => 'none',
+				),
+			),
+			'tab'               => 'design',
+		),
 		'heading_color'              => array(
 			'type'              => 'color',
 			'title'             => __( 'Widget Heading Color', 'supercharger' ),
@@ -708,7 +733,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-heading-color',
+					'variable' => '--sc-custom-rec-heading-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -744,7 +769,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-title-color',
+					'variable' => '--sc-custom-rec-title-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -769,7 +794,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-title-hover-color',
+					'variable' => '--sc-custom-rec-title-hover-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -794,7 +819,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-text-color',
+					'variable' => '--sc-custom-rec-text-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1103,7 +1128,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--supercharger-post-meta-color',
+					'variable' => '--supercharger-custom-post-meta-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1128,7 +1153,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--supercharger-post-meta-icon-color',
+					'variable' => '--supercharger-custom-post-meta-icon-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1153,7 +1178,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--supercharger-post-meta-link-hover-color',
+					'variable' => '--supercharger-custom-post-meta-link-hover-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1178,7 +1203,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--supercharger-post-meta-badge-bg',
+					'variable' => '--supercharger-custom-post-meta-badge-bg',
 				),
 			),
 			'conditional_logic' => array(
@@ -1203,7 +1228,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--supercharger-post-meta-badge-color',
+					'variable' => '--supercharger-custom-post-meta-badge-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1281,7 +1306,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-border-width',
+					'variable' => '--sc-custom-rec-border-width',
 				),
 			),
 			'conditional_logic' => array(
@@ -1321,7 +1346,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-border-color',
+					'variable' => '--sc-custom-rec-border-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1356,7 +1381,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-border-radius',
+					'variable' => '--sc-custom-rec-border-radius',
 				),
 			),
 			'conditional_logic' => array(
@@ -1435,7 +1460,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-shadow-color',
+					'variable' => '--sc-custom-rec-shadow-color',
 				),
 			),
 			'conditional_logic' => array(
@@ -1491,7 +1516,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-card-border-width',
+					'variable' => '--sc-custom-rec-card-border-width',
 				),
 			),
 			'conditional_logic' => array(
@@ -1541,7 +1566,7 @@ return array(
 			'output'            => array(
 				array(
 					'selector' => '{{module_selector}}',
-					'variable' => '--sc-rec-card-border-radius',
+					'variable' => '--sc-custom-rec-card-border-radius',
 				),
 			),
 			'conditional_logic' => array(

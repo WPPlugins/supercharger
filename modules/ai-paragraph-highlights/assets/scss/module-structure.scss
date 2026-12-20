@@ -8,6 +8,7 @@
  */
 
 @use "../../../../assets/src/scss/shared" as supercharger;
+@use "../../../../assets/src/scss/abstracts/dark-mode" as dark;
 
 // =============================================================================
 // HIGHLIGHT ELEMENT
@@ -15,9 +16,22 @@
 .ai-highlight--structure {
   position: relative;
   display: block;
+
+  @include dark.dark-mode($add-data-attr: true) {
+    --sc-custom-highlight-bg: var(--sc-custom-highlight-bg-dark);
+    --sc-custom-highlight-text-color: var(--sc-custom-highlight-text-color-dark);
+    --sc-custom-highlight-border-color: var(--sc-custom-highlight-border-color-dark);
+    --sc-custom-highlight-shadow-color: var(--sc-custom-highlight-shadow-color-dark);
+    --sc-custom-highlight-border-gradient-start: var(--sc-custom-highlight-border-gradient-start-dark);
+    --sc-custom-highlight-border-gradient-end: var(--sc-custom-highlight-border-gradient-end-dark);
+  }
+
   margin-block: var(--sc-highlight-margin, var(--supercharger-widget-margin-block)) !important;
-  background: var(--sc-highlight-bg, transparent);
-  border-radius: var(--sc-highlight-border-radius, var(--supercharger-widget-corner));
+  background: var(--sc-custom-highlight-bg, var(--sc-highlight-bg, transparent));
+  border-radius: var(
+    --sc-custom-highlight-border-radius,
+    var(--supercharger-global-widget-corner, var(--sc-highlight-border-radius, var(--supercharger-widget-corner)))
+  );
 
   // RESPONSIVE PADDING.
   padding: var(--sc-highlight-padding, var(--supercharger-widget-padding-sm));
@@ -39,8 +53,16 @@
       height: 100%;
       background: linear-gradient(
         131.6deg,
-        var(--sc-highlight-border-gradient-start) 0%,
-        var(--sc-highlight-border-gradient-end) 47.03%
+        var(
+            --sc-custom-highlight-border-gradient-start,
+            var(--supercharger-global-gradient-start-color, var(--sc-highlight-border-gradient-start))
+          )
+          0%,
+        var(
+            --sc-custom-highlight-border-gradient-end,
+            var(--supercharger-global-gradient-end-color, var(--sc-highlight-border-gradient-end))
+          )
+          47.03%
       );
 
       [dir="rtl"] & {
@@ -52,14 +74,17 @@
 
   &[data-preset="outline"],
   &[data-border="border"] {
-    border-width: var(--sc-highlight-border-width, var(--supercharger-border-width));
+    border-width: var(
+      --sc-custom-highlight-border-width,
+      var(--supercharger-global-border-width, var(--sc-highlight-border-width, var(--supercharger-border-width)))
+    );
     border-style: var(--supercharger-border-style);
-    border-color: var(--sc-highlight-border-color);
+    border-color: var(--sc-custom-highlight-border-color, var(--supercharger-global-border-color, var(--sc-highlight-border-color)));
   }
 
   &[data-shadow="true"] {
     box-shadow: var(--supercharger-shadow-h-offset) var(--supercharger-shadow-v-offset) var(--supercharger-shadow-blur)
-      var(--supercharger-shadow-spread) var(--sc-highlight-shadow-color);
+      var(--supercharger-shadow-spread) var(--sc-custom-highlight-shadow-color, var(--supercharger-global-shadow-color, var(--sc-highlight-shadow-color)));
   }
 
   &.alignwide {
@@ -78,7 +103,7 @@
     margin-inline: auto;
     padding: 0;
     font-size: var(--sc-highlight-text-size, inherit);
-    color: var(--sc-highlight-text-color, inherit);
+    color: var(--sc-custom-highlight-text-color, var(--supercharger-global-color-primary, var(--sc-highlight-text-color, inherit)));
   }
 }
 
