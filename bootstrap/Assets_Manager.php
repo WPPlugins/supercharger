@@ -343,10 +343,9 @@ class Assets_Manager {
 					}
 				}
 
-				$handle   = sprintf( 'supercharger-module-%s-structure', $slug );
-				$relative = str_replace( $this->plugin_dir, '', $structure_file_to_use );
+				$handle = sprintf( 'supercharger-module-%s-structure', $slug );
 
-				$this->enqueue_module_style( $handle, $relative, array( 'supercharger-main' ) );
+				$this->enqueue_module_file_style( $handle, $structure_file_to_use, array( 'supercharger-main' ) );
 			}
 
 			$last_handle = '';
@@ -371,7 +370,6 @@ class Assets_Manager {
 				}
 
 				$handle       = sprintf( 'supercharger-module-%s-%s', $slug, $preset );
-				$relative     = str_replace( $this->plugin_dir, '', $css_file_to_use );
 				$dependencies = array( 'supercharger-main' );
 
 				// Add structure as dependency if it exists.
@@ -379,7 +377,7 @@ class Assets_Manager {
 					$dependencies[] = sprintf( 'supercharger-module-%s-structure', $slug );
 				}
 
-				$this->enqueue_module_style( $handle, $relative, $dependencies );
+				$this->enqueue_module_file_style( $handle, $css_file_to_use, $dependencies );
 
 				$last_handle = $handle;
 			}
@@ -482,8 +480,7 @@ class Assets_Manager {
 
 			if ( file_exists( $js_path ) ) {
 				$module_handle = sprintf( 'supercharger-module-%s', $slug );
-				$relative      = str_replace( $this->plugin_dir, '', $js_path );
-				$this->enqueue_module_script( $module_handle, $relative, array() );
+				$this->enqueue_module_file_script( $module_handle, $js_path, array() );
 			}
 		}
 	}
@@ -497,23 +494,7 @@ class Assets_Manager {
 	 * @param string $media         Media attribute.
 	 */
 	public function enqueue_module_style( string $handle, string $relative_path, array $deps = array(), string $media = 'all' ): void {
-		$relative_path = ltrim( $relative_path, '/' );
-		$file_path     = wp_normalize_path( $this->plugin_dir . $relative_path );
-		$style_url     = $this->plugin_url . $relative_path;
-
-		if ( ! file_exists( $file_path ) ) {
-			return;
-		}
-
-		$version = (string) filemtime( $file_path );
-
-		wp_enqueue_style(
-			$handle,
-			$style_url,
-			$deps,
-			$version,
-			$media
-		);
+		$this->enqueue_module_file_style( $handle, $this->plugin_dir . ltrim( $relative_path, '/' ), $deps, $media );
 	}
 
 	/**
@@ -525,23 +506,84 @@ class Assets_Manager {
 	 * @param bool   $in_footer     Whether to enqueue in footer.
 	 */
 	public function enqueue_module_script( string $handle, string $relative_path, array $deps = array(), bool $in_footer = true ): void {
-		$relative_path = ltrim( $relative_path, '/' );
-		$file_path     = wp_normalize_path( $this->plugin_dir . $relative_path );
-		$script_url    = $this->plugin_url . $relative_path;
+		$this->enqueue_module_file_script( $handle, $this->plugin_dir . ltrim( $relative_path, '/' ), $deps, $in_footer );
+	}
 
-		if ( ! file_exists( $file_path ) ) {
+	/**
+	 * Enqueue a module's CSS file, given its full path in this plugin or in Supercharger Pro.
+	 *
+	 * @param string $handle    Style handle.
+	 * @param string $file_path Full path of the file.
+	 * @param array  $deps      Optional dependencies.
+	 * @param string $media     Media attribute.
+	 */
+	private function enqueue_module_file_style( string $handle, string $file_path, array $deps = array(), string $media = 'all' ): void {
+		$file_path = wp_normalize_path( $file_path );
+		$style_url = $this->get_module_file_url( $file_path );
+
+		if ( null === $style_url || ! file_exists( $file_path ) ) {
 			return;
 		}
 
-		$version = (string) filemtime( $file_path );
+		wp_enqueue_style(
+			$handle,
+			$style_url,
+			$deps,
+			(string) filemtime( $file_path ),
+			$media
+		);
+	}
+
+	/**
+	 * Enqueue a module's JavaScript file, given its full path in this plugin or in Supercharger Pro.
+	 *
+	 * @param string $handle    Script handle.
+	 * @param string $file_path Full path of the file.
+	 * @param array  $deps      Optional dependencies.
+	 * @param bool   $in_footer Whether to enqueue in footer.
+	 */
+	private function enqueue_module_file_script( string $handle, string $file_path, array $deps = array(), bool $in_footer = true ): void {
+		$file_path  = wp_normalize_path( $file_path );
+		$script_url = $this->get_module_file_url( $file_path );
+
+		if ( null === $script_url || ! file_exists( $file_path ) ) {
+			return;
+		}
 
 		wp_enqueue_script(
 			$handle,
 			$script_url,
 			$deps,
-			$version,
+			(string) filemtime( $file_path ),
 			$in_footer
 		);
+	}
+
+	/**
+	 * Get the URL of a module file from its full path.
+	 *
+	 * Module files live in this plugin or, for the Pro modules, in the Supercharger Pro
+	 * plugin, which has a folder and URL of its own.
+	 *
+	 * @param string $file_path Full, normalized path of the file.
+	 * @return string|null The file's URL, or null when it is in neither plugin.
+	 */
+	private function get_module_file_url( string $file_path ): ?string {
+		$roots = array( $this->plugin_dir => $this->plugin_url );
+
+		if ( defined( 'SUPERCHARGER_PRO_DIR' ) && defined( 'SUPERCHARGER_PRO_URL' ) ) {
+			$roots[ SUPERCHARGER_PRO_DIR ] = SUPERCHARGER_PRO_URL;
+		}
+
+		foreach ( $roots as $root_dir => $root_url ) {
+			$root_dir = trailingslashit( wp_normalize_path( $root_dir ) );
+
+			if ( str_starts_with( $file_path, $root_dir ) ) {
+				return trailingslashit( $root_url ) . substr( $file_path, strlen( $root_dir ) );
+			}
+		}
+
+		return null;
 	}
 
 	/**

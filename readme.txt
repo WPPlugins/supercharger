@@ -2,9 +2,9 @@
 Tags: ai, content, recommendations, engagement, openai
 Contributors: codesupplyco
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -135,6 +135,22 @@ When a module uses a Google-hosted font, the visitor's browser loads it directly
 5. Visual design tools for fonts, colors, shadows and presets.
 
 == Changelog ==
+
+= 1.0.4 =
+Improvements
+* Much lower server load on sites with many indexed posts: recommendations no longer scan the whole AI index on every page view. Each post's similar posts are now found once, cached for 12 hours and shared by every recommendation module on the page.
+* Plugin settings now load with one database query per group instead of one query per setting.
+
+Bug Fixes
+* Fixed post pages failing with a memory error ("Allowed memory size exhausted") on large sites with recommendations enabled.
+* Fixed recommendation modules set to two or more post types (for example posts and pages) showing no recommendations.
+* Fixed recommendation modules showing no recommendations when a time frame is set.
+* Fixed contextual recommendations on the home page and archives suggesting posts that the page already lists.
+* Fixed Supercharger AI Pro modules getting no styles or scripts when "Combine module assets" is turned off.
+* (Pro) Fixed the AI Smart Up-Next close (×) button not closing the widget after it was shown and hidden in quick succession, which could leave the widget over the page footer.
+* (Pro) The AI Smart Up-Next widget no longer catches clicks or keyboard focus after it is hidden.
+* (Pro) Fixed the AI Smart Up-Next widget never showing, or hiding too early, on pages with comments or a Latest Comments block: it now watches the page's own footer.
+* (Pro) Exit Intent Recirculation widget now correctly stretches to full page width, ensuring proper layout across all themes.
 
 = 1.0.3 =
 Improvements

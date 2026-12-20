@@ -49,6 +49,28 @@ class Indexing {
 	private const CRON_HOOK_BASE = 'supercharger_content_indexing_cron';
 
 	/**
+	 * Cache group of the per-post similarity pools.
+	 */
+	private const SIMILARITY_CACHE_GROUP = 'similar_posts';
+
+	/**
+	 * How many nearest chunks a cached similarity pool keeps.
+	 */
+	private const SIMILARITY_POOL_SIZE = 100;
+
+	/**
+	 * Default lifetime of a cached similarity pool, in seconds.
+	 */
+	private const SIMILARITY_CACHE_TTL = 12 * HOUR_IN_SECONDS;
+
+	/**
+	 * Similarity pools already read in this request, by cache key.
+	 *
+	 * @var array<string, array{items: array<array{0: string, 1: float}>, complete: bool}>
+	 */
+	private array $similarity_pools = array();
+
+	/**
 	 * Content Processor instance.
 	 *
 	 * @var Content_Processor|null
@@ -1143,6 +1165,9 @@ class Indexing {
 			// Delete all vectors.
 			supercharger_db()->wpdb()->query( "TRUNCATE TABLE {$vectors_table}" );
 
+			// Cached similarity pools point at the deleted vectors.
+			$this->clear_similarity_pools();
+
 			// Delete all cached hashes and skip-related meta.
 			$meta_keys = array(
 				self::META_HASH_KEY,
@@ -1523,26 +1548,17 @@ class Indexing {
 	 * @return array Array of similar post data with similarity scores.
 	 */
 	public function get_similar_posts( int $post_id, int $limit = 5, array $args = array() ): array {
-		// Get Vector Store instance.
-		$vector_store = supercharger_db()->vector_store();
+		// Read the post's first chunk without its embedding: the first chunk is the
+		// query vector, and it is only decoded when the similarity pool is rebuilt.
+		$source_vector = supercharger_db()->vector_store()->get_post_vector_signature( $post_id );
 
-		// Get vectors for the current post.
-		$current_post_vectors = $vector_store->get_post_vectors( $post_id );
-
-		if ( empty( $current_post_vectors ) ) {
-			return array();
-		}
-
-		// Use the first vector chunk as the query vector.
-		$query_vector = $current_post_vectors[0]['embedding'];
-
-		if ( empty( $query_vector ) ) {
+		if ( null === $source_vector ) {
 			return array();
 		}
 
 		// Restrict candidates to the source post's language so multilingual sites
 		// don't mix languages in recommendations. Pass same_language=false to disable.
-		$source_language = (string) ( $current_post_vectors[0]['language'] ?? '' );
+		$source_language = $source_vector['language'];
 		$match_language  = isset( $args['same_language'] ) ? (bool) $args['same_language'] : true;
 		$language_filter = ( $match_language && '' !== $source_language ) ? $source_language : '';
 
@@ -1608,8 +1624,8 @@ class Indexing {
 					)
 				);
 
-				// Store time frame posts for filtering later.
-				$args['_time_frame_posts'] = $posts_in_time_frame;
+				// Store time frame posts for filtering later (as integers: the vector rows' IDs are cast to match).
+				$args['_time_frame_posts'] = array_map( 'intval', $posts_in_time_frame );
 			}
 		}
 
@@ -1627,12 +1643,13 @@ class Indexing {
 			$args
 		);
 
-		// Find similar vectors.
-		$similar_vectors = $vector_store->find_similar_vectors(
-			$query_vector,
-			$query_args['limit'],
-			$query_args['exclude_post_ids'],
-			implode( ',', $query_args['post_types'] ),
+		// Find similar vectors (from the post's cached similarity pool).
+		$similar_vectors = $this->find_similar_vectors_cached(
+			$post_id,
+			$source_vector,
+			(int) $query_args['limit'],
+			(array) $query_args['exclude_post_ids'],
+			(array) $query_args['post_types'],
 			$language_filter
 		);
 
@@ -1648,7 +1665,7 @@ class Indexing {
 
 			// Filter by time frame if specified.
 			if ( isset( $args['_time_frame_posts'] ) && is_array( $args['_time_frame_posts'] ) ) {
-				if ( ! in_array( $vector_post_id, $args['_time_frame_posts'], true ) ) {
+				if ( ! in_array( (int) $vector_post_id, $args['_time_frame_posts'], true ) ) {
 					continue;
 				}
 			}
@@ -1676,5 +1693,151 @@ class Indexing {
 
 		// Return only the requested number of results.
 		return array_slice( $results, 0, $limit );
+	}
+
+	/**
+	 * Find the chunks most similar to a post, served from its similarity pool.
+	 *
+	 * Gives the same result as Vector_Store::find_similar_vectors() for the post's
+	 * first chunk, without scanning the whole index on every page view: the pool
+	 * (the post's nearest chunks) is computed once and cached, and each call only
+	 * applies its own exclusions to it. When the exclusions remove so much that the
+	 * pool runs short, this call falls back to a full scan.
+	 *
+	 * @param int                                                          $post_id          Source post ID.
+	 * @param array{content_hash: string, model: string, language: string} $source_vector    Source post's first chunk.
+	 * @param int                                                          $limit            Maximum number of chunks.
+	 * @param array<int|string>                                            $exclude_post_ids Post IDs to exclude.
+	 * @param array<string>                                                $post_types       Post type filter (empty = any type).
+	 * @param string                                                       $language         Language filter (empty = any language).
+	 * @return array<array{post_id: string, similarity: float}> Matching chunks, best first.
+	 */
+	private function find_similar_vectors_cached( int $post_id, array $source_vector, int $limit, array $exclude_post_ids, array $post_types, string $language ): array {
+		if ( $limit <= 0 ) {
+			return array();
+		}
+
+		$pool = $this->get_similarity_pool( $post_id, $source_vector, $post_types, $language );
+
+		// Posts may have lost their vectors (deleted, unpublished) since the pool was cached.
+		$live_post_ids = array_flip(
+			supercharger_db()->vector_store()->filter_post_ids_with_vectors( array_column( $pool['items'], 0 ) )
+		);
+		$excluded      = array_flip( array_map( 'intval', $exclude_post_ids ) );
+
+		$results = array();
+		foreach ( $pool['items'] as $item ) {
+			$candidate_id = (int) $item[0];
+
+			if ( isset( $excluded[ $candidate_id ] ) || ! isset( $live_post_ids[ $candidate_id ] ) ) {
+				continue;
+			}
+
+			$results[] = array(
+				'post_id'    => $item[0],
+				'similarity' => $item[1],
+			);
+
+			if ( count( $results ) >= $limit ) {
+				return $results;
+			}
+		}
+
+		if ( $pool['complete'] ) {
+			return $results;
+		}
+
+		// The pool ran short: scan the whole index for this call (not cached).
+		return supercharger_db()->vector_store()->find_similar_vectors(
+			supercharger_db()->vector_store()->get_first_post_embedding( $post_id ),
+			$limit,
+			$exclude_post_ids,
+			$post_types,
+			$language
+		);
+	}
+
+	/**
+	 * Get a post's similarity pool: its nearest chunks across the index.
+	 *
+	 * Computing it means scanning every vector, so it is cached in the plugin's
+	 * cache table (for 12 hours by default; filter supercharger_similar_posts_cache_ttl)
+	 * and shared by every module on the page. The cache key holds the post's content
+	 * hash and model, so re-indexing the post gives it a fresh pool; clearing the
+	 * index clears every pool. Posts indexed later join other posts' pools when
+	 * those expire.
+	 *
+	 * @param int                                                          $post_id       Source post ID.
+	 * @param array{content_hash: string, model: string, language: string} $source_vector Source post's first chunk.
+	 * @param array<string>                                                $post_types    Post type filter (empty = any type).
+	 * @param string                                                       $language      Language filter (empty = any language).
+	 * @return array{items: array<array{0: string, 1: float}>, complete: bool} Nearest chunks as [post_id, similarity], best first;
+	 *                                                                          complete is true when the pool holds every candidate.
+	 */
+	private function get_similarity_pool( int $post_id, array $source_vector, array $post_types, string $language ): array {
+		// The site ID keeps the in-request memo apart across switch_to_blog() on multisite.
+		$cache_key = 'pool_' . $post_id . '_' . md5(
+			implode(
+				'|',
+				array( get_current_blog_id(), $source_vector['content_hash'], $source_vector['model'], wp_json_encode( array_values( $post_types ) ), $language, self::SIMILARITY_POOL_SIZE )
+			)
+		);
+
+		if ( isset( $this->similarity_pools[ $cache_key ] ) ) {
+			return $this->similarity_pools[ $cache_key ];
+		}
+
+		$cached = supercharger_cache()->get( $cache_key, self::SIMILARITY_CACHE_GROUP );
+		if ( is_array( $cached ) && isset( $cached['items'], $cached['complete'] ) && is_array( $cached['items'] ) ) {
+			$this->similarity_pools[ $cache_key ] = $cached;
+			return $cached;
+		}
+
+		// Ask for one more chunk than the pool keeps, to know whether it holds them all.
+		$nearest = supercharger_db()->vector_store()->find_similar_vectors(
+			supercharger_db()->vector_store()->get_first_post_embedding( $post_id ),
+			self::SIMILARITY_POOL_SIZE + 1,
+			array( $post_id ),
+			$post_types,
+			$language
+		);
+
+		$pool = array(
+			'items'    => array(),
+			'complete' => count( $nearest ) <= self::SIMILARITY_POOL_SIZE,
+		);
+
+		foreach ( array_slice( $nearest, 0, self::SIMILARITY_POOL_SIZE ) as $match ) {
+			$pool['items'][] = array( $match['post_id'], $match['similarity'] );
+		}
+
+		/**
+		 * Filters how long a post's similarity pool stays cached, in seconds.
+		 *
+		 * Lower it for newly indexed posts to reach other posts' recommendations
+		 * sooner, at the cost of more full index scans. 0 disables the cache.
+		 *
+		 * @param int $ttl     Lifetime in seconds.
+		 * @param int $post_id Source post ID.
+		 */
+		$ttl = (int) apply_filters( 'supercharger_similar_posts_cache_ttl', self::SIMILARITY_CACHE_TTL, $post_id );
+
+		if ( $ttl > 0 ) {
+			supercharger_cache()->set( $cache_key, $pool, self::SIMILARITY_CACHE_GROUP, $ttl );
+		}
+
+		$this->similarity_pools[ $cache_key ] = $pool;
+
+		return $pool;
+	}
+
+	/**
+	 * Drop every cached similarity pool.
+	 *
+	 * @return void
+	 */
+	private function clear_similarity_pools(): void {
+		$this->similarity_pools = array();
+		supercharger_cache()->clear_group( self::SIMILARITY_CACHE_GROUP );
 	}
 }

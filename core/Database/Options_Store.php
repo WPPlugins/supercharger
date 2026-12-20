@@ -25,6 +25,11 @@ class Options_Store {
 	private const CACHE_EXPIRY = 3600;
 
 	/**
+	 * Object cache marker for an option that has no row in the table.
+	 */
+	private const MISSING_MARKER = '__supercharger_option_missing__';
+
+	/**
 	 * Valid option types
 	 */
 	private const VALID_TYPES = array( 'plugin', 'settings', 'module', 'extension' );
@@ -146,12 +151,28 @@ class Options_Store {
 		}
 
 		// Check object cache.
-		$cached = wp_cache_get( $cache_key, self::CACHE_GROUP );
-		if ( false !== $cached ) {
+		$found  = false;
+		$cached = wp_cache_get( $cache_key, self::CACHE_GROUP, false, $found );
+		if ( $found ) {
+			if ( self::MISSING_MARKER === $cached ) {
+				return $this->apply_type_filter( $type, $fallback, $key, $filter );
+			}
+
 			return $this->apply_type_filter( $type, $cached, $key, $filter );
 		}
 
-		// Load from database.
+		// Look the option up in its group (all rows of this type and filter, one query).
+		$group = $this->get_group( $type, $filter );
+
+		if ( ! isset( $group[ $key ] ) ) {
+			return $this->apply_type_filter( $type, $fallback, $key, $filter );
+		}
+
+		if ( $group[ $key ]['autoload'] ) {
+			return $this->apply_type_filter( $type, $group[ $key ]['value'], $key, $filter );
+		}
+
+		// Not autoloaded: the group holds only its name, so load its value on its own.
 		$table_name = supercharger_schema()->get_options_table_name();
 
 		$row = supercharger_db()->wpdb()->get_row(
@@ -166,6 +187,9 @@ class Options_Store {
 
 		// If record doesn't exist in database - return fallback.
 		if ( null === $row ) {
+			// Remember the miss instead of querying for it again on the next read.
+			wp_cache_set( $cache_key, self::MISSING_MARKER, self::CACHE_GROUP, self::CACHE_EXPIRY );
+
 			return $this->apply_type_filter( $type, $fallback, $key, $filter );
 		}
 
@@ -358,6 +382,66 @@ class Options_Store {
 	private function clear_cache( string $type, string $key, string $filter ): void {
 		$cache_key = $this->get_cache_key( $type, $key, $filter );
 		wp_cache_delete( $cache_key, self::CACHE_GROUP );
+		wp_cache_delete( $this->get_group_cache_key( $type, $filter ), self::CACHE_GROUP );
+	}
+
+	/**
+	 * Get every option of a type and filter, loaded with one query and cached.
+	 *
+	 * Settings are read one key at a time (a few hundred keys per page), so
+	 * loading them per key cost one query each on every page view. Values of
+	 * options that are not autoloaded (such as the activity log) are left out:
+	 * the group only records that they exist.
+	 *
+	 * @param string $type   Option type.
+	 * @param string $filter Option filter.
+	 * @return array<string, array{autoload: bool, value: mixed}> Options by name.
+	 */
+	private function get_group( string $type, string $filter ): array {
+		$group_key = $this->get_group_cache_key( $type, $filter );
+
+		$found = false;
+		$group = wp_cache_get( $group_key, self::CACHE_GROUP, false, $found );
+		if ( $found && is_array( $group ) ) {
+			return $group;
+		}
+
+		$table_name = supercharger_schema()->get_options_table_name();
+
+		$rows = supercharger_db()->wpdb()->get_results(
+			supercharger_db()->wpdb()->prepare(
+				"SELECT option_name, autoload, IF( autoload = 'yes', option_value, NULL ) AS option_value FROM {$table_name} WHERE option_type = %s AND option_filter = %s",
+				$type,
+				$filter
+			),
+			ARRAY_A
+		);
+
+		$group = array();
+		foreach ( (array) $rows as $row ) {
+			$autoload                     = 'yes' === $row['autoload'];
+			$group[ $row['option_name'] ] = array(
+				'autoload' => $autoload,
+				'value'    => $autoload ? maybe_unserialize( $row['option_value'] ) : null,
+			);
+		}
+
+		wp_cache_set( $group_key, $group, self::CACHE_GROUP, self::CACHE_EXPIRY );
+
+		return $group;
+	}
+
+	/**
+	 * Get the object cache key of an option group.
+	 *
+	 * Option keys start with their type, so this key cannot clash with them.
+	 *
+	 * @param string $type   Option type.
+	 * @param string $filter Option filter.
+	 * @return string Cache key.
+	 */
+	private function get_group_cache_key( string $type, string $filter ): string {
+		return sprintf( '__group:%s:%s', $type, $filter );
 	}
 
 	/**
@@ -368,6 +452,8 @@ class Options_Store {
 	 * @return void
 	 */
 	private function clear_type_cache( string $type, string $filter ): void {
+		wp_cache_delete( $this->get_group_cache_key( $type, $filter ), self::CACHE_GROUP );
+
 		// Clear autoload cache for this type/filter.
 		foreach ( self::$autoload_cache as $cache_key => $value ) {
 			if ( strpos( $cache_key, "{$type}:{$filter}:" ) === 0 ) {

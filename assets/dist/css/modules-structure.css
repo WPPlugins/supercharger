@@ -879,7 +879,7 @@
   pointer-events: none;
 }
 .ai-exit-intent-recirculation--structure .ai-exit-intent-recirculation__container {
-  max-width: var(--sc-exit-max-width, var(--supercharger-global-content-max-width, 100%));
+  max-width: var(--sc-exit-max-width, 100%);
   padding: var(--sc-exit-padding);
   margin-inline-start: var(--supercharger-spacing-xl);
   display: flex;

@@ -965,6 +965,27 @@
    * @package Supercharger\Modules\AiSmartUpNext
    */
 
+  var FOOTER_SELECTOR = 'footer, .footer, #footer, [role="contentinfo"]';
+
+  // A footer inside one of these belongs to a post, a comment, a widget or a dialog, not to the page.
+  var NOT_PAGE_FOOTER_SELECTOR = ['article', 'aside', 'main', 'nav', 'dialog', '[role="dialog"]', '.comment', '.comments-area', '#comments', '.widget', '.wp-block-latest-comments'].join(', ');
+
+  /**
+   * Find the page's own footer: a rendered footer that is not part of a post, a comment or a widget.
+   * The site footer (body > footer, #colophon, [role="contentinfo"]) wins; otherwise the last one on the page.
+   *
+   * @param {Element} widget The Up Next widget, never taken for the footer.
+   * @return {Element|null} The page footer, or null when the page has none.
+   */
+  function findPageFooter(widget) {
+    var candidates = Array.from(document.querySelectorAll(FOOTER_SELECTOR)).filter(function (el) {
+      return !widget.contains(el) && !(el.parentElement && el.parentElement.closest(NOT_PAGE_FOOTER_SELECTOR)) && el.getClientRects().length > 0;
+    });
+    var siteFooter = candidates.find(function (el) {
+      return el.matches('body > footer, #colophon, [role="contentinfo"]');
+    });
+    return siteFooter || candidates[candidates.length - 1] || null;
+  }
   function initScrollThreshold() {
     var widget = document.querySelector('.ai-smart-up-next');
     if (!widget) {
@@ -972,39 +993,71 @@
     }
     var threshold = parseInt(widget.dataset.scrollThreshold, 10) || 80;
     var closeBtn = widget.querySelector('.ai-smart-up-next__close');
-    var footer = document.querySelector('footer, .footer, #footer, [role="contentinfo"]');
+    var footer = findPageFooter(widget);
     var isVisible = false;
     var isDismissed = false;
     var scrollTicking = false;
+    var showFrame = 0;
+    var hideTimer = 0;
     function getScrollPercent() {
       var docHeight = document.documentElement.scrollHeight - window.innerHeight;
       return docHeight > 0 ? window.scrollY / docHeight * 100 : 0;
     }
+
+    // The page footer is in view: up to 100 px of it (all of a shorter one) are above the viewport's bottom,
+    // and it is not entirely above the viewport.
     function isFooterVisible() {
       if (!footer) {
         return false;
       }
       var footerRect = footer.getBoundingClientRect();
-      return footerRect.top < window.innerHeight - 100;
+      return footerRect.top < window.innerHeight - Math.min(100, footerRect.height) && footerRect.bottom > 0;
+    }
+
+    // Longest transition on the widget, in ms (computed values are always in seconds).
+    function getTransitionTime() {
+      var style = window.getComputedStyle(widget);
+      var durations = style.transitionDuration.split(',');
+      var delays = style.transitionDelay.split(',');
+      return durations.reduce(function (longest, duration, index) {
+        var delay = delays[index % delays.length];
+        return Math.max(longest, (parseFloat(duration) + parseFloat(delay)) * 1000 || 0);
+      }, 0);
     }
     function showWidget() {
       if (isVisible || isDismissed) {
         return;
       }
+      if (hideTimer) {
+        clearTimeout(hideTimer);
+        hideTimer = 0;
+      }
       widget.removeAttribute('hidden');
-      requestAnimationFrame(function () {
-        requestAnimationFrame(function () {
+      showFrame = requestAnimationFrame(function () {
+        showFrame = requestAnimationFrame(function () {
+          showFrame = 0;
           widget.dataset.visible = 'true';
         });
       });
       isVisible = true;
     }
     function hideWidget() {
+      // A show still waiting for its frames must not reveal the widget after this hide:
+      // the widget would stay on screen with isVisible false, and the close button would do nothing.
+      if (showFrame) {
+        cancelAnimationFrame(showFrame);
+        showFrame = 0;
+      }
       if (!isVisible) {
         return;
       }
       widget.dataset.visible = 'false';
       isVisible = false;
+      // Once faded out, hide it for real: an invisible widget must not catch clicks or keep its links in the tab order.
+      hideTimer = setTimeout(function () {
+        hideTimer = 0;
+        widget.setAttribute('hidden', 'hidden');
+      }, getTransitionTime());
     }
     function updateVisibility() {
       scrollTicking = false;

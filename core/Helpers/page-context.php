@@ -244,6 +244,7 @@ if ( ! function_exists( 'supercharger_get_contextual_recommendations' ) ) {
 		$all_recommendations = array();
 		$processed_ids       = array();
 		$reference_posts     = array_slice( $context['post_ids'], 0, 3 );
+		$listed_ids          = array_map( 'intval', $context['post_ids'] );
 
 		foreach ( $reference_posts as $post_id ) {
 			$recommendations = $indexing->get_similar_posts( $post_id, $count, $args );
@@ -251,7 +252,8 @@ if ( ! function_exists( 'supercharger_get_contextual_recommendations' ) ) {
 			foreach ( $recommendations as $rec ) {
 				$rec_id = $rec['post_id'];
 
-				if ( isset( $processed_ids[ $rec_id ] ) || in_array( $rec_id, $context['post_ids'], true ) ) {
+				// Recommendation IDs come from the database as strings: compare them as integers.
+				if ( isset( $processed_ids[ $rec_id ] ) || in_array( (int) $rec_id, $listed_ids, true ) ) {
 					continue;
 				}
 
